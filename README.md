@@ -145,6 +145,15 @@ oncology-database/
 
 ## 更新日志
 
+### 2026.Q4.1（证据截止 2026-12-03）
+
+- **增量更新**：在2026.Q4基础上补入2026-11-13至2026-12-03的进展；各章“关键进展（截至2026-12-03）”小节的事件表新增行，并增加“2026-11-13至2026-12-03增补”分析段落，过时表述（PDUFA待决、审评中等）已按实际结果改写。
+- **FDA决定（第13章）**：新增5项肿瘤批准——durvalumab+enfortumab vedotin围手术期MIBC（VOLGA，11-13）、giredestrant联合依维莫司（evERA，11-16）及辅助单药（lidERA，11-23）、neladalkib加速批准（ALKOVE-1，11-17）、bezuclastinib+舒尼替尼GIST（PEAK，11-24）；ivonescimab美国BLA收到CRL（Summit 11-15公告，HARMONi的OS未达统计学显著）；补录上一版遗漏的pimicotinib批准（2026-11-10）与lurbinectedin二线SCLC加速批准撤回（2026-09-30）；新增FDA领导层、CNPV状态与早期IND指南草案等政策事件。
+- **临床与交易**：cretostimogene III期PIVOT-006阳性、TroFuse-015达OS终点、sonesitatug vedotin获优先审评；Pfizer–Starna体内CAR-T、Bayer–翰森HS-20122、Lilly–Calytrix、Isomorphic Labs融资及与Merck合作等交易。
+- **支付政策（第15章）**：CMS公布IPAY 2028谈判价格（2026-11-23，Erleada、Kisqali、Verzenio、Lenvima降43%–51%）；中国2026年版国家医保目录与商保创新药目录（2026-11-14，首个CAR-T进入基本医保）。
+- **数据表**：FDA批准记录143条，药物84条、管线90条、公司76条、术语179条。
+- **待决事项**：anito-cel（PDUFA 2026-12-23）、tirabrutinib R/R PCNSL（PDUFA 2026-12-18）、zanzalintinib+atezolizumab（2027-03-03）、camrelizumab+rivoceranib（2027-04-09）；ASH 2026年会（2026-12-12至15）与SABCS 2026晚于本次截止日，未纳入。
+
 ### 2026.Q4（证据截止 2026-11-12）
 
 - **全部16章**：版本头尾更新为 2026.Q4；各章末新增“2025下半年—2026年关键进展（截至2026-11-12）”小节（事件表 + 分析段落 + 新增参考来源），并就地更新原有表格中的批准状态、临床阶段和公司归属。
@@ -156,7 +165,7 @@ oncology-database/
 
 ## 数据口径与责任边界
 
-- 内容版本：2026.Q4（证据截止 2026-11-12）；各章新增“2025下半年—2026年关键进展”小节，数据表同步更新至 2026-11-12。
+- 内容版本：2026.Q4.1（证据截止 2026-12-03）；各章“2025下半年—2026年关键进展”小节与数据表同步更新至 2026-12-03。
 - 药物、临床试验、FDA 批准和公司信息优先参考 FDA、ClinicalTrials.gov、公司公告、NEJM、Nature、Lancet、JCO 等来源。
 - 本项目仅供教育和研究使用，不构成医疗建议、投资建议或监管意见。
 

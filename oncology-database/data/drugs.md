@@ -7,12 +7,12 @@
 | 字段 | 值 |
 | --- | --- |
 | title | OncoAtlas 药物数据库 |
-| version | 2026.Q4 |
-| last_verified | 2026-11-12 |
+| version | 2026.Q4.1 |
+| last_verified | 2026-12-03 |
 | primary_source | https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications |
 | disclaimer | 适应症为教学性摘要，临床使用须以最新FDA标签和当地监管批准为准。 |
 
-## 数据表（共 80 条）
+## 数据表（共 84 条）
 
 | ID | 通用名 | 商品名 | 开发代码 | 类别 | 靶点 | 药物类型 | 公司 | FDA首次批准 | 适应症 | 生物标志物 | 关键试验 | 黑框警告 | 机制摘要 | 章节 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@
 | nivolumab | 纳武利尤单抗 | Opdivo | BMS-936558 | ICI | PD-1 | Monoclonal Antibody | Bristol Myers Squibb | 2014-12-22 | 黑色素瘤；NSCLC；RCC；cHL；胃癌；初治III–IV期cHL联合AVD（2026-03） | 依适应症而定 | CheckMate-057；CheckMate-214；CheckMate-649；SWOG S1826 | 否 | 人源IgG4抗体阻断PD-1抑制性信号。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | ipilimumab | 伊匹木单抗 | Yervoy | MDX-010 | ICI | CTLA-4 | Monoclonal Antibody | Bristol Myers Squibb | 2011-03-25 | 黑色素瘤；RCC联合治疗；CRC联合治疗；NSCLC联合治疗 | 部分适应症需MSI-H/dMMR | MDX010-20；CheckMate-214；CheckMate-227 | 否 | 阻断CTLA-4，增强T细胞启动和克隆扩增。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | atezolizumab | 阿替利珠单抗 | Tecentriq | MPDL3280A | ICI | PD-L1 | Monoclonal Antibody | Roche/Genentech | 2016-05-18 | NSCLC；SCLC；HCC；黑色素瘤；ES-SCLC联合lurbinectedin维持（2025-10）；III期dMMR结肠癌辅助（2026-10）；ctDNA阳性MIBC辅助（2026-05） | 依适应症使用SP142/SP263；dMMR（结肠癌辅助） | IMpower110；IMpower133；IMbrave150；IMforte；ATOMIC；IMvigor011 | 否 | 阻断PD-L1与PD-1及B7.1相互作用。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
-| durvalumab | 度伐利尤单抗 | Imfinzi | MEDI4736 | ICI | PD-L1 | Monoclonal Antibody | AstraZeneca | 2017-05-01 | III期NSCLC巩固；SCLC；胆道癌；HCC；围手术期胃/GEJ癌联合FLOT（2025-11）；BCG初治高危NMIBC联合BCG（2026-05） | 多数适应症不强制 | PACIFIC；CASPIAN；TOPAZ-1；HIMALAYA；MATTERHORN；POTOMAC | 否 | 高亲和力结合PD-L1并保留PD-L2信号。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
+| durvalumab | 度伐利尤单抗 | Imfinzi | MEDI4736 | ICI | PD-L1 | Monoclonal Antibody | AstraZeneca | 2017-05-01 | III期NSCLC巩固；SCLC；胆道癌；HCC；围手术期胃/GEJ癌联合FLOT（2025-11）；BCG初治高危NMIBC联合BCG（2026-05）；不适合/拒绝顺铂的MIBC围手术期联合enfortumab vedotin（2026-11，VOLGA） | 多数适应症不强制 | PACIFIC；CASPIAN；TOPAZ-1；HIMALAYA；MATTERHORN；POTOMAC；VOLGA | 否 | 高亲和力结合PD-L1并保留PD-L2信号。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | avelumab | 阿维鲁单抗 | Bavencio | MSB0010718C | ICI | PD-L1 | Monoclonal Antibody | Merck KGaA/Pfizer | 2017-03-23 | Merkel细胞癌；尿路上皮癌维持；RCC联合治疗 | 非普遍强制 | JAVELIN Merkel 200；JAVELIN Bladder 100；JAVELIN Renal 101 | 否 | 阻断PD-L1并保留Fc介导效应潜力。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | cemiplimab | 西米普利单抗 | Libtayo | REGN2810 | ICI | PD-1 | Monoclonal Antibody | Regeneron | 2018-09-28 | 皮肤鳞癌；基底细胞癌；NSCLC；高危CSCC手术+放疗后辅助（2025-10） | NSCLC单药依PD-L1 | EMPOWER-CSCC-1；EMPOWER-Lung 1；C-POST | 否 | 阻断PD-1受体介导的免疫抑制。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | dostarlimab | 多塔利单抗 | Jemperli | TSR-042 | ICI | PD-1 | Monoclonal Antibody | GSK | 2021-04-22 | dMMR子宫内膜癌；dMMR实体瘤；子宫内膜癌联合化疗；初治II–III期dMMR/MSI-H局部晚期直肠癌（2026-10加速批准） | dMMR/MSI-H或依标签 | GARNET；RUBY；AZUR-1 | 否 | PD-1阻断抗体，恢复效应T细胞功能。 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
@@ -37,7 +37,7 @@
 | ado-trastuzumab-emtansine | 恩美曲妥珠单抗 | Kadcyla | T-DM1 | ADC | HER2 | Antibody-drug Conjugate | Roche/Genentech | 2013-02-22 | HER2阳性乳腺癌 | HER2 IHC/ISH | EMILIA；KATHERINE | 是 | 曲妥珠单抗经不可裂解连接子偶联DM1，平均DAR约3.5。 | [04-adc.md](../chapters/04-adc.md) |
 | fam-trastuzumab-deruxtecan | 德曲妥珠单抗 | Enhertu | DS-8201a | ADC | HER2 | Antibody-drug Conjugate | Daiichi Sankyo/AstraZeneca | 2019-12-20 | HER2阳性/低表达乳腺癌；HER2突变NSCLC；HER2阳性胃癌；HER2阳性实体瘤；一线HER2阳性MBC联合帕妥珠单抗（2025-12）；HER2阳性II–III期早期乳腺癌新辅助及新辅助后残留病灶辅助（2026-05） | HER2 IHC/ISH或突变 | DESTINY-Breast03；DESTINY-Breast04；DESTINY-Lung02；DESTINY-Breast09；DESTINY-Breast11；DESTINY-Breast05 | 是 | 可裂解四肽连接子偶联拓扑异构酶I抑制剂DXd，DAR约8。 | [04-adc.md](../chapters/04-adc.md) |
 | sacituzumab-govitecan | 戈沙妥珠单抗 | Trodelvy | IMMU-132 | ADC | TROP-2 | Antibody-drug Conjugate | Gilead/Immunomedics | 2020-04-22 | 三阴性乳腺癌；HR+/HER2-乳腺癌；一线mTNBC：PD-L1 CPS≥10联合帕博利珠单抗，或不适合PD-(L)1抑制剂者单药（2026-06） | 无强制TROP-2检测；一线联合方案需PD-L1 CPS≥10 | ASCENT；TROPiCS-02；ASCENT-04/KEYNOTE-D19；ASCENT-03 | 是 | 水解型连接子偶联SN-38，具旁观者效应。 | [04-adc.md](../chapters/04-adc.md) |
-| enfortumab-vedotin | 维恩妥尤单抗 | Padcev | ASG-22ME | ADC | Nectin-4 | Antibody-drug Conjugate | Astellas/Seagen | 2019-12-18 | 局部晚期或转移性尿路上皮癌；MIBC新辅助+术后辅助联合帕博利珠单抗（2025-11不适合顺铂；2026-07适合顺铂） | 无强制CDx | EV-201；EV-301；EV-302；KEYNOTE-905/EV-303；KEYNOTE-B15/EV-304 | 是 | 蛋白酶可裂解连接子偶联MMAE。 | [04-adc.md](../chapters/04-adc.md) |
+| enfortumab-vedotin | 维恩妥尤单抗 | Padcev | ASG-22ME | ADC | Nectin-4 | Antibody-drug Conjugate | Astellas/Seagen | 2019-12-18 | 局部晚期或转移性尿路上皮癌；MIBC新辅助+术后辅助联合帕博利珠单抗（2025-11不适合顺铂；2026-07适合顺铂）；不适合/拒绝顺铂的MIBC围手术期联合度伐利尤单抗（2026-11） | 无强制CDx | EV-201；EV-301；EV-302；KEYNOTE-905/EV-303；KEYNOTE-B15/EV-304；VOLGA | 是 | 蛋白酶可裂解连接子偶联MMAE。 | [04-adc.md](../chapters/04-adc.md) |
 | brentuximab-vedotin | 维布妥昔单抗 | Adcetris | SGN-35 | ADC | CD30 | Antibody-drug Conjugate | Seagen/Takeda | 2011-08-19 | 经典霍奇金淋巴瘤；系统性间变性大细胞淋巴瘤；CD30阳性PTCL | CD30表达 | ECHELON-1；ECHELON-2 | 是 | CD30抗体经vc-PABC连接子偶联MMAE。 | [04-adc.md](../chapters/04-adc.md) |
 | polatuzumab-vedotin | 维泊妥珠单抗 | Polivy | DCDS4501A | ADC | CD79b | Antibody-drug Conjugate | Roche/Genentech | 2019-06-10 | DLBCL | B细胞表型 | GO29365；POLARIX | 否 | CD79b抗体偶联MMAE，靶向B细胞受体复合体。 | [04-adc.md](../chapters/04-adc.md) |
 | inotuzumab-ozogamicin | 奥加伊妥珠单抗 | Besponsa | CMC-544 | ADC | CD22 | Antibody-drug Conjugate | Pfizer | 2017-08-17 | 复发/难治B细胞前体ALL | CD22阳性 | INO-VATE ALL | 是 | CD22抗体偶联calicheamicin，诱导DNA双链断裂。 | [04-adc.md](../chapters/04-adc.md) |
@@ -79,6 +79,10 @@
 | daraxonrasib | [待核实] | Rasonque | RMC-6236 | Targeted Small Molecule | RAS(ON)（多突变及野生型） | Tri-complex RAS(ON) inhibitor | Revolution Medicines | 2026-08-26 | 既往治疗的转移性胰腺导管腺癌 | 无需伴随诊断 | RASolute 302 | [待核实] | 与亲环素A形成三元复合物，阻断活化态RAS与效应蛋白结合。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | camizestrant | [待核实] | Etcamah | AZD9833 | Targeted Small Molecule | ER | Oral SERD | AstraZeneca | 2026-09-04 | ctDNA检出ESR1突变的HR+/HER2−晚期乳腺癌（联合CDK4/6i） | ESR1突变（Guardant360 CDx，ctDNA监测） | SERENA-6 | [待核实] | 口服SERD；在影像进展前按ctDNA耐药突变换药。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | lirafugratinib | [待核实] | Lyrfigtu | RLY-4008 | Targeted Small Molecule | FGFR2 | FGFR2-selective inhibitor | Elevar Therapeutics | 2026-09-23 | 经治FGFR2融合/重排胆管癌 | FGFR2融合/重排 | REFOCUS | [待核实] | FGFR2高选择性抑制剂，覆盖FGFR2融合驱动胆管癌。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| giredestrant | [待核实] | Wilserdly | GDC-9545 | Targeted Small Molecule | ER | Oral SERD | Roche/Genentech | 2026-11-16 | ESR1突变ER+/HER2−晚期乳腺癌联合依维莫司（evERA）；中高复发风险ER+/HER2− I–III期早期乳腺癌辅助单药（2026-11-23，lidERA） | ESR1突变（FoundationOne Liquid CDx，仅晚期适应症） | evERA；lidERA | [待核实] | 口服选择性雌激素受体拮抗与降解；首个同时覆盖早期与晚期乳腺癌的口服SERD。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| neladalkib | [待核实] | Nelkarmi | NVL-655 | Targeted Small Molecule | ALK | ALK TKI | Nuvalent (GSK) | 2026-11-17 | ALK TKI经治的ALK阳性局部晚期/转移性NSCLC（加速批准） | ALK融合 | ALKOVE-1 | [待核实] | 脑穿透、TRK节省型ALK选择性抑制剂，设计覆盖ALK单一及复合耐药突变（如G1202R）。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| bezuclastinib | [待核实] | Ekitna | CGT9486 | Targeted Small Molecule | KIT | KIT TKI | Cogent Biosciences | 2026-11-24 | 联合舒尼替尼治疗伊马替尼经治的晚期GIST | 无强制伴随诊断[待核实] | PEAK | 是（肝毒性，据二手报道）[待核实] | 选择性KIT抑制剂（主要覆盖外显子17/18激活环突变），与舒尼替尼（覆盖外显子13/14）互补以扩大耐药突变覆盖。 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| pimicotinib | 匹米替尼 | Pimjetmi | ABSK021 | Targeted Small Molecule | CSF1R | CSF1R TKI | Abbisko/Merck KGaA (EMD Serono) | 2026-11-10 | 手术可能导致功能恶化或严重并发症的症状性腱鞘巨细胞瘤（TGCT） | 无 | MANEUVER | [待核实] | 高选择性CSF1R抑制剂，阻断CSF1驱动的巨噬细胞募集（TGCT的主要驱动机制）。 | [10-tumor-microenv.md](../chapters/10-tumor-microenv.md) |
 | olaparib | 奥拉帕利 | Lynparza | AZD2281 | Targeted Small Molecule | PARP1/2 | PARP inhibitor | AstraZeneca/Merck | 2014-12-19 | 卵巢癌；乳腺癌；胰腺癌；前列腺癌 | BRCA1/2或HRR/HRD依适应症 | SOLO-1；OlympiAD；POLO；PROfound | 否 | 抑制PARP催化活性并捕获PARP-DNA复合物，在HRD细胞中造成合成致死。 | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |
 | tazemetostat | 他泽美司他 | Tazverik | EPZ-6438 | Epigenetic | EZH2 | Methyltransferase inhibitor | Ipsen/Epizyme | 2020-01-23 | 上皮样肉瘤；滤泡性淋巴瘤 | EZH2突变用于部分FL人群 | EZH-202 | 否 | 竞争性抑制EZH2甲基转移酶，降低H3K27me3。 | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |
 | dordaviprone | [待核实] | Modeyso | ONC201 | Targeted Small Molecule | ClpP；DRD2/3 | Imipridone | Jazz Pharmaceuticals | 2025-08-06 | 既往治疗后进展的H3 K27M突变弥漫性中线胶质瘤（≥1岁） | H3 K27M | 5项开放标签研究汇总；ACTION（确证） | [待核实] | 激活线粒体蛋白酶ClpP并拮抗多巴胺D2/3受体。 | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |

@@ -1,6 +1,6 @@
 # 第13章：FDA政策与监管框架
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -55,7 +55,7 @@ PD-(L)1药物在2010年代获得多个单臂加速批准。随着一线标准变
 
 确认试验不一定必须OS作为唯一终点，但应直接验证预期临床获益，且人群、剂量和机制与加速批准有足够关联。若只在更早线、不同组合中得到阳性结果，能否确认原标签要具体判断。阴性试验也可能因设计、交叉或统计功效失败，监管决定综合全部证据和风险，而非机械地看p值。
 
-2025—2026年的实践显示，加速批准的两个“出口”都在提速。转换方面，tarlatamab（DeLLphi-304）、pirtobrutinib（BRUIN CLL-321）、daratumumab皮下制剂AL淀粉样变性、rucaparib（TRITON3）、encorafenib组合（BREAKWATER）、teclistamab单药、nivolumab复发/难治cHL、brexucabtagene autoleucel套细胞淋巴瘤、selpercatinib组织不限RET融合实体瘤和pembrolizumab TMB-H实体瘤先后转为传统批准；撤回方面，selinexor的DLBCL适应症（2026-04）和adagrasib联合cetuximab的KRAS G12C结直肠癌适应症（2026-09-01，确认性III期KRYSTAL-10未达主要终点）退出标签。与此同时，OCE于2025-08-19发布指南草案《Approaches to Assessment of Overall Survival in Oncology Clinical Trials》，建议随机试验即使不以OS为主要终点，也应预设OS数据收集和分析，以识别潜在生存损害。
+2025—2026年的实践显示，加速批准的两个“出口”都在提速。转换方面，tarlatamab（DeLLphi-304）、pirtobrutinib（BRUIN CLL-321）、daratumumab皮下制剂AL淀粉样变性、rucaparib（TRITON3）、encorafenib组合（BREAKWATER）、teclistamab单药、nivolumab复发/难治cHL、brexucabtagene autoleucel套细胞淋巴瘤、selpercatinib组织不限RET融合实体瘤和pembrolizumab TMB-H实体瘤先后转为传统批准；撤回方面，selinexor的DLBCL适应症（2026-04）、adagrasib联合cetuximab的KRAS G12C结直肠癌适应症（2026-09-01，确认性III期KRYSTAL-10未达主要终点）和lurbinectedin铂后二线SCLC单药适应症（2026-09-30，确认性III期LAGOON未显示OS获益）退出标签。与此同时，OCE于2025-08-19发布指南草案《Approaches to Assessment of Overall Survival in Oncology Clinical Trials》，建议随机试验即使不以OS为主要终点，也应预设OS数据收集和分析，以识别潜在生存损害；2026-11 ivonescimab因HARMONi的OS未达统计学显著而收到CRL，显示OS已成为审评中的实质门槛。
 
 > **图示：加速批准到传统批准或撤回的监管路径**
 > 加速批准是有条件的上市路径；确认试验的及时启动和可执行性是制度信用核心。
@@ -103,6 +103,7 @@ PD-(L)1药物在2010年代获得多个单臂加速批准。随着一线标准变
 | Sacituzumab govitecan | 铂+ICI后尿路上皮癌 | 2024 | 确认试验未达OS | 乳腺癌标签保留 |
 | Selinexor | 复发/难治DLBCL | 2026-04 | 经补充申请删除加速批准适应症（原因细节[待核实]） | 多发性骨髓瘤标签保留 |
 | Adagrasib+cetuximab | KRAS G12C mCRC | 2026-09-01 | 确认性III期KRYSTAL-10未达主要终点 | NSCLC标签保留 |
+| Lurbinectedin | 铂类化疗中或后进展的转移性SCLC（单药） | 2026-09-30 | 确认性III期LAGOON未显示OS获益 | ES-SCLC联合atezolizumab维持标签保留 |
 
 > **临床/研究亮点：** **Pepaxto展示FDA可在企业不同意时完成撤回。**确认试验未验证临床获益并出现风险争议后，FDA于2024年完成最终撤回决定，说明加速批准不是永久权利。
 
@@ -149,7 +150,7 @@ CAR-T的CMC即产品本身。起始细胞、载体、培养时间、冻存和放
 
 异体CAR-T增加供者筛选、移植物抗宿主病、宿主排斥和多重编辑风险。CRISPR产品需评估脱靶、染色体易位与克隆扩增；整合载体需长期监测插入相关肿瘤。监管路径仍可使用IND/BLA框架，但产品特异风险决定额外检测，不存在一条自动较短的“通用CAR-T通道”。
 
-2025下半年至2026年，生物制品评价与研究中心（CBER）的肿瘤决定呈现“老产品扩展多、新产品少且争议大”的特点。Breyanzi在2025-12-04获批复发/难治边缘区淋巴瘤，Tecartus的MCL适应症在2026-04-02转为常规批准；但窗口期内没有新的CAR-T产品获FDA批准，BCMA CAR-T anito-cel的PDUFA日期为2026-12-23。溶瘤病毒RP1（vusolimogene oderparepvec）在2025-07首次收到CRL、前后共经两次CRL（见[第8章](08-gene-therapy.md)）并重新提交后，于2026-08-06获加速批准联合nivolumab用于抗PD-1后进展的黑色素瘤；同种异体EBV特异T细胞tabelecleucel则在2026-01再次收到CRL，FDA认为单臂ALLELE研究不足以支持批准。单臂试验在细胞与基因治疗中的证据边界，因此成为2026年CBER决策的核心争议。
+2025下半年至2026年，生物制品评价与研究中心（CBER）的肿瘤决定呈现“老产品扩展多、新产品少且争议大”的特点。Breyanzi在2025-12-04获批复发/难治边缘区淋巴瘤，Tecartus的MCL适应症在2026-04-02转为常规批准；但窗口期内没有新的CAR-T产品获FDA批准，BCMA CAR-T anito-cel的PDUFA日期为2026-12-23（截至2026-12-03尚无FDA决定）。溶瘤病毒RP1（vusolimogene oderparepvec）在2025-07首次收到CRL、前后共经两次CRL（见[第8章](08-gene-therapy.md)）并重新提交后，于2026-08-06获加速批准联合nivolumab用于抗PD-1后进展的黑色素瘤；同种异体EBV特异T细胞tabelecleucel则在2026-01再次收到CRL，FDA认为单臂ALLELE研究不足以支持批准。单臂试验在细胞与基因治疗中的证据边界，因此成为2026年CBER决策的核心争议。
 
 ### 表13-6：主要CAR-T/工程细胞产品风险管理要求
 
@@ -237,11 +238,11 @@ CAR-T的CMC即产品本身。起始细胞、载体、培养时间、冻存和放
 
 > **临床/研究亮点：** **Telisotuzumab vedotin把IHC阈值变成ADC伴随选择。**其加速批准要求非鳞NSCLC中至少50%肿瘤细胞呈强3+ c-Met染色，并依赖FDA批准检测，显示ADC也正从“靶点阳性”走向量化CDx。
 
-## 13.6 2026年FDA肿瘤学批准回顾（截至2026-11-12）
+## 13.6 2026年FDA肿瘤学批准回顾（截至2026-12-03）
 
-2026年1月1日至11月12日，按与表13-5相同口径（新分子、重大新适应症、传统批准转换和重要新剂型；排除仿制药、生物类似药、纯行政标签变更和单独的诊断器械批准），本章汇总49项FDA肿瘤学决定。数据以FDA OCE批准通知为主线，交叉核对AACR季度回顾（第一季度计9项）、OncLive/Targeted Oncology/CURE月度汇总、公司公告和本库其他章节的逐项核查；截至检索日，11月1—12日仅检索到皮下amivantamab头颈鳞癌加速批准一项。个别日期在FDA公告与公司/媒体报道之间相差一天（如Optune Pax为02-11或02-12），以FDA或公司首发公告为准。
+2026年1月1日至12月3日，按与表13-5相同口径（新分子、重大新适应症、传统批准转换和重要新剂型；排除仿制药、生物类似药、纯行政标签变更和单独的诊断器械批准），本章汇总55项FDA肿瘤学决定。数据以FDA OCE批准通知为主线，交叉核对AACR季度回顾（第一季度计9项）、OncLive/Targeted Oncology/CURE月度汇总、公司公告和本库其他章节的逐项核查；11月共检索到7项（含前次更新漏录的11-10 pimicotinib），12月1—3日未检索到新的FDA肿瘤批准通知。个别日期在FDA公告与公司/媒体报道之间相差一天（如Optune Pax为02-11或02-12），以FDA或公司首发公告为准。
 
-### 表13-7：2026年FDA肿瘤学重大批准决定（按季度，截至2026-11-12）
+### 表13-7：2026年FDA肿瘤学重大批准决定（按季度，截至2026-12-03）
 
 **2026年新分子与重大适应症/剂型/转换决定；最终标签以Drugs@FDA为准**
 
@@ -296,22 +297,28 @@ CAR-T的CMC即产品本身。起始细胞、载体、培养时间、冻存和放
 | 10-19 | Q4 | Dostarlimab | PD-1 | II–III期dMMR/MSI-H局部晚期直肠癌（AZUR-1） | 加速批准 |
 | 10-26 | Q4 | Talazoparib+enzalutamide | PARP+ARPI | HRR突变mCSPC | 适应症扩展 |
 | 11-05 | Q4 | Amivantamab皮下制剂 | EGFR×MET双抗 | 铂类及抗PD-(L)1后复发/转移HNSCC（不含HPV相关口咽癌） | 加速批准 |
+| 11-10 | Q4 | Pimicotinib（Pimjetmi） | CSF1R TKI | 手术可能导致功能恶化或严重并发症的症状性TGCT（MANEUVER；前次更新漏录） | 新分子 |
+| 11-13 | Q4 | Durvalumab+enfortumab vedotin（围手术期） | ICI+ADC | 不适合或拒绝顺铂的MIBC：新辅助D+EV→根治性膀胱切除→辅助D（VOLGA） | 适应症扩展 |
+| 11-16 | Q4 | Giredestrant（Wilserdly）+依维莫司 | 口服SERD+mTOR抑制剂 | 内分泌治疗后ESR1突变ER+/HER2−局部晚期/转移性乳腺癌（evERA；同步批准FoundationOne Liquid CDx） | 新分子（早于PDUFA约1个月） |
+| 11-17 | Q4 | Neladalkib（Nelkarmi） | ALK TKI | ALK TKI经治（含alectinib经治或≥2种ALK TKI经治）的ALK阳性局部晚期/转移性NSCLC（ALKOVE-1） | 加速批准（新分子） |
+| 11-23 | Q4 | Giredestrant单药 | 口服SERD | 中高复发风险ER+/HER2− I–III期早期乳腺癌术后辅助（lidERA；不要求ESR1突变） | 适应症扩展 |
+| 11-24 | Q4 | Bezuclastinib（Ekitna）+舒尼替尼 | KIT TKI | 既往伊马替尼治疗的晚期GIST（PEAK） | 新分子 |
 
-> **图示：2026年重大肿瘤批准决定按月份（截至11-12）**
-> 基于表13-7的49项决定：1月1、2月5、3月3、4月1、5月9、6月4、7月6、8月6、9月6、10月7、11月（1—12日）1；Q1 9项、Q2 14项、Q3 18项、Q4（截至11-12）8项。
+> **图示：2026年重大肿瘤批准决定按月份（截至12-03）**
+> 基于表13-7的55项决定：1月1、2月5、3月3、4月1、5月9、6月4、7月6、8月6、9月6、10月7、11月7、12月（1—3日）0；Q1 9项、Q2 14项、Q3 18项、Q4（截至12-03）14项。
 
 > **图示：2026年重大决定按治疗模式与类型**
-> 小分子靶向（含降解剂、SERD与CELMoD）23、ICI 8、ADC 4、双抗/抗体衔接器4、细胞/基因治疗2、放射性配体1、其他（CD38单抗剂型、器械、干扰素、多肽、光动力、IL-15激动剂）7。新分子12项，加速批准9项，传统批准转换6项（含同日转换），新剂型1项；按瘤种以血液肿瘤13项、乳腺癌9项、泌尿生殖肿瘤9项、消化道肿瘤8项居前；经CNPV获批3项（zongertinib一线、teclistamab+daratumumab、daraxonrasib）。
+> 小分子靶向（含降解剂、SERD与CELMoD）28、ICI 9、ADC 4、双抗/抗体衔接器4、细胞/基因治疗2、放射性配体1、其他（CD38单抗剂型、器械、干扰素、多肽、光动力、IL-15激动剂）7。新分子16项，加速批准10项，传统批准转换6项（含同日转换），新剂型1项；按瘤种以血液肿瘤13项、乳腺癌11项、泌尿生殖肿瘤10项、消化道肿瘤（含GIST）9项居前；经CNPV获批3项（zongertinib一线、teclistamab+daratumumab、daraxonrasib）。
 
-**趋势一：乳腺癌成为2026年最密集的批准领域，*ESR1*突变被当作动态标志物。** Vepdegestrant（首个获批PROTAC）、camizestrant、imlunestrant联合abemaciclib和PIK3CA野生型人群的gedatolisib集中在内分泌耐药后线获批；其中camizestrant的SERENA-6在影像进展前按ctDNA检出*ESR1*突变换药，ODAC曾以6:3表达反对，FDA仍给予加速批准，说明“基于分子进展而非影像进展换药”的临床获益仍有争议。HER2阳性与TNBC方向则由T-DXd前移到早期新辅助/辅助、tucatinib和palbociclib进入维持治疗、SG与Dato-DXd分别覆盖可用与不可用免疫治疗的一线TNBC。
+**趋势一：乳腺癌成为2026年最密集的批准领域，*ESR1*突变被当作动态标志物。** Vepdegestrant（首个获批PROTAC）、camizestrant、imlunestrant联合abemaciclib、giredestrant联合依维莫司和PIK3CA野生型人群的gedatolisib集中在内分泌耐药后线获批，giredestrant随后又凭lidERA成为首个获批早期乳腺癌辅助治疗的口服SERD；其中camizestrant的SERENA-6在影像进展前按ctDNA检出*ESR1*突变换药，ODAC曾以6:3表达反对，FDA仍给予加速批准，说明“基于分子进展而非影像进展换药”的临床获益仍有争议。HER2阳性与TNBC方向则由T-DXd前移到早期新辅助/辅助、tucatinib和palbociclib进入维持治疗、SG与Dato-DXd分别覆盖可用与不可用免疫治疗的一线TNBC。
 
 **趋势二：“不可成药”靶点与组织不限路径成熟。** Daraxonrasib以OS获益（RASolute 302）和CNPV审评成为首个获批的RAS(ON)抑制剂；zongertinib一线适应症则是肿瘤领域首个CNPV批准；HER2突变NSCLC的两款TKI（zongertinib、sevabertinib）在2026年均从经治扩展到一线；ROS1（zidesamtinib）和FGFR2（lirafugratinib）再添选择性抑制剂。Selpercatinib组织不限RET和pembrolizumab TMB-H完成传统批准转换，但后者同时收窄了TMB阈值，提示组织不限适应症的“确认”也可能伴随人群重新界定。
 
 **趋势三：治疗前移与器官保留，ctDNA/MRD进入标签。** Dostarlimab在dMMR局部晚期直肠癌获加速批准，代表以免疫治疗替代放化疗和手术的器官保留路线；ATOMIC、POTOMAC、KEYNOTE-B15和IMvigor011则把ICI推向辅助、BCG初治NMIBC和ctDNA选择的辅助场景。血液领域iberdomide以MRD阴性CR率获得加速批准，是ODAC在2024年支持MRD作为多发性骨髓瘤加速批准终点后的代表性落地案例。
 
-**值得关注的CRL、撤回与未决事项。** 2026年的负面决定集中在单臂证据、CMC和确认试验三类问题：tabelecleucel（2026-01）第二次CRL指向单臂ALLELE证据不足；camrelizumab联合rivoceranib一线HCC在2026-07收到第三次CRL后于10-09再次提交；ITM-11（177Lu-edotreotide）于2026-08-07因CMC和第三方生产设施问题收到CRL；ifinatamab deruxtecan（I-DXd）铂后ES-SCLC的加速批准BLA于2026-09-25撤回；selinexor DLBCL和adagrasib结直肠癌加速批准适应症被删除。截至2026-11-12，ivonescimab（PDUFA 2026-11-14）、anito-cel（PDUFA 2026-12-23）和giredestrant联合依维莫司（PDUFA 2026-12-18）仍待决定。
+**值得关注的CRL、撤回与未决事项。** 2026年的负面决定集中在单臂证据、CMC和确认试验三类问题：tabelecleucel（2026-01）第二次CRL指向单臂ALLELE证据不足；camrelizumab联合rivoceranib一线HCC在2026-07收到第三次CRL后于10-09再次提交；ITM-11（177Lu-edotreotide）于2026-08-07因CMC和第三方生产设施问题收到CRL；ifinatamab deruxtecan（I-DXd）铂后ES-SCLC的加速批准BLA于2026-09-25撤回；selinexor DLBCL、adagrasib结直肠癌和lurbinectedin二线SCLC（2026-09-30）加速批准适应症被删除。11月的结果分化：ivonescimab联合化疗（EGFR-TKI后EGFR突变NSCLC，PDUFA 2026-11-14）于11-15公告收到CRL，FDA认为HARMONi的OS未达统计学显著、尚不构成有效性的实质证据；giredestrant联合依维莫司则于11-16提前获批（原PDUFA 2026-12-18）。截至2026-12-03，anito-cel（PDUFA 2026-12-23）仍待决定；camrelizumab联合rivoceranib再提交获PDUFA日期2027-04-09；zanzalintinib联合atezolizumab（mCRC，STELLAR-303）因重大修订审评延长3个月至2027-03-03。
 
-## 13.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 13.7 2025下半年—2026年关键进展（截至2026-12-03）
 
 2025年7月至2026年11月，FDA肿瘤监管的变化不只体现在批准数量，更体现在领导层、审评工具和透明度规则的同时改变。下表汇总与肿瘤药物开发直接相关的政策事件；具体批准见13.5、13.6节，CAR-T REMS细节见[第3章](03-car-t.md)。
 
@@ -332,18 +339,25 @@ CAR-T的CMC即产品本身。起始细胞、载体、培养时间、冻存和放
 | 2025-11-11；2025-12 | Richard Pazdur出任CDER主任，12月初宣布于年底退休 | 领导层 | 报道称与政治干预及对CNPV的保留意见有关；Tracy Beth Høeg任CDER代理主任，R. Angelo de Claro接掌OCE |
 | 2026-01 | Tabelecleucel第二次CRL | 审评决定 | 单臂研究在罕见病细胞治疗中的证据边界受到检验 |
 | 2026-02-26；2026-03-05 | Zongertinib一线与teclistamab+daratumumab经CNPV获批 | 新机制落地 | 分别为首个实体瘤与首个血液肿瘤CNPV批准 |
-| 2026-04-30 | Vinay Prasad第二次离开CBER，Katherine Szarama任代理主任 | 领导层 | 2026-09据报道Karim Mikhail获任CBER主任[待核实] |
+| 2026-04-30 | Vinay Prasad第二次离开CBER，Katherine Szarama任代理主任 | 领导层 | 2026-09-08 HHS宣布Karim Mikhail、Michael Davis分别出任CBER、CDER正式主任 |
 | 2026-04；2026-09-01 | Selinexor DLBCL、adagrasib+cetuximab mCRC加速批准适应症删除 | 加速批准治理 | FDORA后适应症级撤回趋于常态 |
 | 2026-07-22至08-26 | Daraxonrasib NDA受理并纳入CNPV，约一个月后获批 | 新机制落地 | 较用户付费目标日期提前约6.5个月，是CNPV在肿瘤领域的代表案例 |
-| 2026-07-27；2026-09 | Freenome血液CRC筛查检测获批；GRAIL Galleri接受咨询委员会评估 | 筛查器械 | 血液筛查进入PMA审评；Galleri结论[待核实] |
+| 2026-07-27；2026-09 | Freenome血液CRC筛查检测获批；GRAIL Galleri接受咨询委员会评估 | 筛查器械 | 血液筛查进入PMA审评；Galleri获专家组支持（安全性10:0、有效性6:4、获益大于风险7:2、1票弃权），截至2026-12-03 FDA尚未作出PMA决定 |
 | 2026-07-30 | 细胞、组织与基因治疗咨询委员会以10:3支持RP1联合nivolumab的获益风险 | 咨询委员会 | RP1此前经2025-07与2026-04两次CRL；FDA于08-06给予加速批准，但仍指出单臂设计难以区分两药贡献 |
 | 2026-09 | Camizestrant在ODAC 6:3反对后获加速批准；I-DXd加速批准BLA撤回 | 审评决定 | ctDNA换药策略与单臂ADC证据均面临“获益是否足以支持加速批准”的追问 |
+| 2026-11-12 | Reuters报道CNPV试点被实质搁置，CRL公开约3个月未更新 | 新机制/透明度 | 报道称2026-05 Makary辞职后未再发放新券、22个获券药物中12个已获批；FDA/HHS称试点工作仍在进行，正式状态[待核实] |
+| 2026-11-12 | 发布指南草案《Early-Phase IND Protocol Recommendations for Solid Tumors》 | 指南 | OCE联合CDER/CBER发布，意见征集至2027-01-11；RAPS称不适用于血液肿瘤药物 |
+| 2026-11-15 | Ivonescimab+化疗（EGFR-TKI后EGFR突变NSCLC）收到CRL | 审评决定 | HARMONi的PFS获益未伴随统计学显著的OS改善，FDA坚持OS要求；PD-(L)1×VEGF双抗首个美国申请受挫 |
+| 2026-11-17 | 白宫撤回Heidi Overton的FDA局长提名 | 领导层 | 原定11-18参议院HELP委员会表决；Kyle Diamantas继续任代理局长，正式局长人选未定 |
+| 2026-11-17 | FDA启动全球依赖信息披露计划（Global Reliance Disclosure Program） | 国际协作 | 企业可申请少量删节的FDA审评包提交境外监管机构；拟于2027-01扩展至全部新药与新生物制品 |
 
-**领导层与人力变化。** 2025年4月Martin Makary就任FDA局长，同月HHS宣布大规模裁员（FDA约3,500个岗位）；2025-05-06 Vinay Prasad出任生物制品评价与研究中心（CBER）主任，7月底因Elevidys争议离职、8月9日回任，并于2026年4月30日再次离开，由Katherine Szarama代理；2025-11-11，OCE创始主任Richard Pazdur在前任George Tidmarsh离职后出任药品评价与研究中心（CDER）主任，但12月初即宣布于年底退休，报道称其对政治干预和CNPV有所保留。OCE随后由R. Angelo de Claro领导（先为代理，2026年转为正式主任）。对肿瘤学而言，最直接的担忧是跨中心协调和咨询委员会使用方式的变化；但从批准节奏看，2025年第四季度（20项）和2026年第三季度（18项）均处于高位，政府停摆期间在审申请也未出现明显的大面积延误。
+**领导层与人力变化。** 2025年4月Martin Makary就任FDA局长，同月HHS宣布大规模裁员（FDA约3,500个岗位）；2025-05-06 Vinay Prasad出任生物制品评价与研究中心（CBER）主任，7月底因Elevidys争议离职、8月9日回任，并于2026年4月30日再次离开，由Katherine Szarama代理；2025-11-11，OCE创始主任Richard Pazdur在前任George Tidmarsh离职后出任药品评价与研究中心（CDER）主任，但12月初即宣布于年底退休，报道称其对政治干预和CNPV有所保留。OCE随后由R. Angelo de Claro领导（先为代理，2026年转为正式主任）。2026年5月Makary辞去局长职务，Kyle Diamantas以代理局长主持工作；2026-09-08 HHS宣布Michael Davis、Karim Mikhail分别出任CDER、CBER正式主任；8月获提名的Heidi Overton在参议院支持动摇后，于2026-11-17被白宫撤回提名，局长职位仍悬而未决。对肿瘤学而言，最直接的担忧是跨中心协调和咨询委员会使用方式的变化；但从批准节奏看，2025年第四季度（20项）和2026年第三季度（18项）均处于高位，政府停摆期间在审申请也未出现明显的大面积延误。
 
 **速度与透明度并进，但一致性面临检验。** CNPV把“国家优先”变成审评时间优势，Elsa等AI工具进入审评辅助，CRL公开则把企业与FDA之间的分歧放到公众面前。三者都提高了效率或可见度，但也带来可预期性问题：同一时期既有ODAC反对后仍获批（Blenrep、camizestrant），也有单臂证据被拒（tabelecleucel）或申请主动撤回（I-DXd）。对开发者而言，最稳妥的策略仍是在加速批准时确认试验已入组推进、尽早预设OS分析，并把剂量优化（Project Optimus，2024年最终指南）前移到注册试验之前。
 
 **诊断与细胞治疗的“去负担”与“再要求”。** LDT最终规则在2025年3月被法院撤销后，FDA对实验室检测的直接监管扩张暂停；CAR-T和vandetanib的REMS取消降低了实施门槛。与此同时，ctDNA引导治疗（SERENA-6、IMvigor011）、MRD终点（iberdomide）和多癌早检（Galleri）把新的分析效度与临床效用问题带入审评，要求药物、诊断与真实世界随访在标签层面更紧密地衔接。
+
+**2026-11-13至2026-12-03增补：** 窗口期内FDA作出5项肿瘤批准（另补录11-10的pimicotinib），且多项早于PDUFA日期：durvalumab+enfortumab vedotin围手术期方案用于不适合顺铂的MIBC（VOLGA，11-13，据报道提前约6周）、giredestrant在一周内先后获批evERA联合依维莫司（11-16，原PDUFA 12-18）和lidERA辅助单药（11-23）、neladalkib获加速批准（11-17），bezuclastinib+舒尼替尼成为约20年来首个获批的GIST二线新方案（11-24）。负面决定方面，ivonescimab于11-15公告收到CRL，FDA以HARMONi的OS未达统计学显著为由不予批准，与2025-08 OS评估指南草案的思路一致，也推迟了PD-(L)1×VEGF双抗在美国的上市。政策层面，Reuters于11-12报道CNPV试点被实质搁置、CRL公开暂停（FDA/HHS称工作仍在进行），白宫于11-17撤回Overton局长提名，同日FDA启动全球依赖信息披露计划；局长空缺与CNPV停滞并未拖慢常规审评节奏。下一步关注anito-cel（PDUFA 2026-12-23）、zanzalintinib+atezolizumab（2027-03-03）、camrelizumab+rivoceranib（2027-04-09）、Galleri PMA决定以及新的局长提名。
 
 ## 主要参考来源
 
@@ -384,8 +398,31 @@ CAR-T的CMC即产品本身。起始细胞、载体、培养时间、冻存和放
 - BioSpace. Pazdur To Retire Weeks After Taking On Coveted FDA Role. 2025. [BioSpace](https://www.biospace.com/fda/pazdur-to-retire-weeks-after-taking-on-coveted-fda-role)
 - Fierce Pharma. In first interview as FDA oncology chief, Angelo de Claro vows to continue the innovation behind OCE legacy. 2026. [Fierce Pharma](https://www.fiercepharma.com/pharma/first-interview-fda-oncology-chief-angelo-de-claro-vows-continue-innovation-behind-oce)
 - BioCentury. February FDA approvals include second CNPV. 2026. [BioCentury](https://biocentury.com/article/658643/february-fda-approvals-include-second-cnpv)
+- AJMC. November FDA Approvals Bring New Options Across 5 Cancers. 2026. [AJMC](https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers)
+- OncLive. FDA Approves Pimicotinib for Symptomatic TGCT. 2026. [OncLive](https://www.onclive.com/view/fda-approves-pimicotinib-for-symptomatic-tgct)
+- OncLive. FDA Approves Durvalumab Plus Enfortumab Vedotin for Cisplatin-Ineligible MIBC. 2026. [OncLive](https://www.onclive.com/view/fda-approves-durvalumab-plus-enfortumab-vedotin-for-cisplatin-ineligible-mibc)
+- OncLive. FDA Approves Giredestrant Plus Everolimus for ER+/HER2−, ESR1-Mutated Metastatic Breast Cancer. 2026. [OncLive](https://www.onclive.com/view/fda-approves-giredestrant-plus-everolimus-for-er-her2-esr1-mutated-metastatic-breast-cancer)
+- AJMC. FDA Grants Accelerated Approval to Neladalkib for Previously Treated ALK-Positive NSCLC. 2026. [AJMC](https://www.ajmc.com/view/fda-grants-accelerated-approval-to-neladalkib-for-previously-treated-alk-positive-nsclc)
+- ASCO Post. FDA Approves Adjuvant Giredestrant Monotherapy for Early-Stage Breast Cancer. 2026. [ASCO Post](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
+- ASCO Post. FDA Approves Bezuclastinib and Sunitinib for Advanced GIST. 2026. [ASCO Post](https://ascopost.com/articles/2026/11-november/fda-approves-bezuclastinib-and-sunitinib-for-advanced-gist/)
+- Fierce Pharma. Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years. 2026. [Fierce Pharma](https://www.fiercepharma.com/pharma/cogent-secures-2nd-line-approval-rare-stomach-cancer-first-20-years)
+- OncLive. FDA Issues CRL to Ivonescimab Plus Chemo for Locally Advanced or Metastatic NSCLC. 2026. [OncLive](https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc)
+- Fierce Pharma. FDA rejects Summit's ivonescimab, derailing US arrival of much-hyped PD-1xVEGF class. 2026. [Fierce Pharma](https://fiercepharma.com/pharma/fda-rejects-summit-therapeutics-pd-1-vegf-ivonescimab-nsclc)
+- CancerNetwork. FDA Sets PDUFA Date for Rivoceranib/Camrelizumab Resubmission After Third CRL in Unresectable HCC. 2026. [CancerNetwork](https://www.cancernetwork.com/view/fda-sets-pdufa-date-for-rivoceranib-camrelizumab-resubmission-after-third-crl-in-unresectable-hcc)
+- OncLive. FDA Extends Review Period for Zanzalintinib Plus Atezolizumab NDA in Pretreated mCRC. 2026. [OncLive](https://www.onclive.com/view/fda-extends-review-period-for-zanzalintinib-plus-atezolizumab-nda-in-pretreated-mcrc)
+- CURE. FDA Withdraws Zepzelca Approval for Previously Treated Small Cell Lung Cancer. 2026. [CURE](https://www.curetoday.com/view/fda-withdraws-zepzelca-approval-for-previously-treated-small-cell-lung-cancer)
+- Fierce Pharma. FDA appears to pause controversial speedy review program, complete response letter disclosures. 2026. [Fierce Pharma](https://www.fiercepharma.com/pharma/fda-appears-pause-controversial-speedy-review-program-complete-response-letter-disclosures)
+- BioPharm International. FDA Reportedly Shelves National Priority Voucher Pilot and Pauses CRL Publication. 2026. [BioPharm International](https://biopharminternational.com/view/fda-reportedly-shelves-national-priority-voucher-pilot-and-pauses-crl-publication)
+- RAPS. FDA issues draft guidance on early-phase IND studies for solid tumors. 2026. [RAPS](https://www.raps.org/resource/fda-issues-draft-guidance-on-early-phase-ind-studies-for-solid-tumors.html)
+- U.S. Food and Drug Administration. Early-Phase IND Protocol Recommendations for Solid Tumors (Draft Guidance). 2026. [HHS](https://www.hhs.gov/guidance/document/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry)
+- Healio. White House withdraws FDA commissioner nomination for Heidi Overton, MD. 2026. [Healio](https://www.healio.com/news/primary-care/20261118/white-house-withdraws-fda-commissioner-nomination-for-heidi-overton-md)
+- Federal News Network. White House pulls nomination of Dr. Heidi Overton to lead the FDA ahead of high-stakes Senate vote. 2026. [Federal News Network](https://federalnewsnetwork.com/management/2026/11/white-house-pulls-nomination-of-dr-heidi-overton-to-lead-the-fda-ahead-of-high-stakes-senate-vote/)
+- NSF. FDA Launches the Global Reliance Disclosure Program. 2026. [NSF](https://www.nsf.org/life-science-regulatory-news/fda-launches-the-global-reliance-disclosure-program)
+- U.S. Department of Health and Human Services. HHS Announces Key Leadership Selections at FDA. 2026. [HHS](https://www.hhs.gov/press-room/hhs-announces-key-fda-leadership-selections.html)
+- RAPS. FDA names permanent CDER, CBER directors, new deputy commissioner for AI. 2026. [RAPS](https://raps.org/resource/fda-names-permanent-cder-cber-directors-new-deputy-commissioner-for-ai.html)
+- OncLive. FDA MCGP Panel Vote Backs Galleri Multi-Cancer Early Detection Test. 2026. [OncLive](https://www.onclive.com/view/fda-mcgp-panel-vote-backs-galleri-multi-cancer-early-detection-test)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

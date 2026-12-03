@@ -1,6 +1,6 @@
 # 第08章：基因治疗与细胞治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -90,7 +90,7 @@ T细胞受体工程化T细胞（T-cell Receptor-engineered T cell，**TCR-T**）
 
 FDA于2024年8月批准afamitresgene autoleucel（商品名Tecelra），这是美国首个获批的TCR基因治疗。适用于HLA-A*02:01P、A*02:02P、A*02:03P或A*02:06P阳性、MAGE-A4阳性、既往化疗后不可切除或转移性滑膜肉瘤成人。加速批准依据总体缓解率43.2%和中位缓解持续时间6个月；患者选择同时依赖HLA分型和经验证的MAGE-A4检测。
 
-TCR-T的2025—2026年主题是“资产换手”而非“疗效飞跃”。Adaptimmune于2025-07-28签署协议、2025-08-04完成把Tecelra、lete-cel、afami-cel和uza-cel整体出售给US WorldMeds，交易为5,500万美元现金加最高3,000万美元里程碑；约一半美国员工随资产转移，Adaptimmune仅保留临床前PRAME与CD70项目。这说明首个获批TCR-T的商业化难度被低估：窄适应症、HLA加抗原双重筛选和中心化制造共同压缩了商业空间。收购方计划推进lete-cel上市，该产品已于2025-01获FDA突破性疗法认定（用于既往含蒽环类化疗后的不可切除/转移性黏液样/圆细胞脂肪肉瘤），关键II期IGNYTE-ESO在64例接受治疗患者中ORR为42%（滑膜肉瘤14/34，MRCLS 13/30）；截至2026-11-12未检索到FDA批准公告，BLA受理与审评进度`[待核实]`。
+TCR-T的2025—2026年主题是“资产换手”而非“疗效飞跃”。Adaptimmune于2025-07-28签署协议、2025-08-04完成把Tecelra、lete-cel、afami-cel和uza-cel整体出售给US WorldMeds，交易为5,500万美元现金加最高3,000万美元里程碑；约一半美国员工随资产转移，Adaptimmune仅保留临床前PRAME与CD70项目。这说明首个获批TCR-T的商业化难度被低估：窄适应症、HLA加抗原双重筛选和中心化制造共同压缩了商业空间。收购方计划推进lete-cel上市，该产品已于2025-01获FDA突破性疗法认定（用于既往含蒽环类化疗后的不可切除/转移性黏液样/圆细胞脂肪肉瘤），关键II期IGNYTE-ESO在64例接受治疗患者中ORR为42%（滑膜肉瘤14/34，MRCLS 13/30）；截至2026-12-03未检索到FDA批准公告，BLA受理与审评进度`[待核实]`。
 
 另一条晚期管线是Immatics的IMA203（anzu-cel，anzutresgene autoleucel），靶向PRAME肽–HLA-A*02:01，用于二线及以上皮肤黑色素瘤的III期SUPRAME。公司在2026年第二季度更新中表示，由于进展与死亡事件累积慢于建模预期，将取消原定的PFS中期分析，改为按更低的预设事件数进行单次最终分析，顶线数据预计在2027年上半年、BLA提交预计在2027年。这类“把两次分析合并为一次”的调整常被解读为利空，但其直接含义是事件累积慢（可能与人群预后较好或治疗线次有关），需要等最终分析才能判断疗效。
 
@@ -176,7 +176,7 @@ Talimogene laherparepvec（T-VEC，商品名Imlygic）由HSV-1改造：删除与
 
 2026年8月，这一联合逻辑第一次得到监管认可，同时也暴露了它的方法学软肋。FDA于2026-08-06对Replimune的vusolimogene oderparepvec-wtpg（RP1，商品名Tudriqev）联合nivolumab给予加速批准，用于既往抗PD-1治疗后进展的不可切除或转移性（晚期皮肤）黑色素瘤成人，依据为IGNYTE研究的ORR 24.2%与中位缓解持续时间14.1个月，确证研究为正在进行的IGNYTE-3。审批过程历经三轮：FDA分别于2025-07和2026-04发出完全回应函（Complete Response Letter，**CRL**），第三次提交于2026-06-26获受理并定于2026-08-02为目标决定日；细胞、组织与基因治疗咨询委员会在2026-07-30以10票对3票认为获益风险有利。FDA在会上明确指出，单臂设计无法判定缓解来自RP1还是nivolumab——这正是OV联合ICI的核心证据难题，也解释了为何批准是加速而非常规。
 
-另一条接近注册的路线是膀胱癌内灌注。CG Oncology的cretostimogene grenadenorepvec在BOND-003队列C（BCG无应答、含原位癌的高危非肌层浸润性膀胱癌）报告24个月完全缓解率41.8%（46/110）且未出现≥3级治疗相关不良事件，队列P（仅乳头状病变）3/6/9个月高级别无复发生存分别为95.7%、84.6%和80.4%；公司2026年第一季度指引为在完成剩余CMC模块后于2026年第四季度完成BLA提交，因此截至2026-11-12尚未进入审评决定阶段。
+另一条接近注册的路线是膀胱癌内灌注。CG Oncology的cretostimogene grenadenorepvec在BOND-003队列C（BCG无应答、含原位癌的高危非肌层浸润性膀胱癌）报告24个月完全缓解率41.8%（46/110）且未出现≥3级治疗相关不良事件，队列P（仅乳头状病变）3/6/9个月高级别无复发生存分别为95.7%、84.6%和80.4%；公司2026年第一季度曾指引在完成剩余CMC模块后于2026年第四季度完成BLA提交；2026-11-16公布III期PIVOT-006顶线时，公司表示已完成支持两项申请的全部BLA相关生产工作，但将依FDA反馈把BCG无应答适应症的BLA扩大至仅乳头状高级别病变，预计2027年3月底前完成提交，中危/高级别Ta适应症的BLA预计2027年第二季度提交，因此截至2026-12-03尚未进入审评决定阶段。PIVOT-006在美国和加拿大约90个中心入组367例中危或高级别Ta NMIBC患者，经尿道膀胱肿瘤切除术（Transurethral Resection of Bladder Tumor，**TURBT**）后按1:1随机接受辅助cretostimogene或观察；在中位随访17个月时，无复发生存HR为0.32（95% CI 0.23–0.45，p<0.0001），未见≥3级治疗相关不良事件，使该产品在单臂BOND-003之外首次获得随机III期证据。
 
 ### 表8-5：溶瘤病毒主要产品与临床管线
 
@@ -191,7 +191,7 @@ Talimogene laherparepvec（T-VEC，商品名Imlygic）由HSV-1改造：删除与
 | RP2 | Replimune | HSV-1 | 抗CTLA-4样分子 | 实体瘤 | I/II期 |
 | ONCR-177 | Oncorus | HSV-1 | 多免疫载荷 | 实体瘤 | 项目停止 |
 | Adstiladrin | Ferring | 非复制腺病毒 | IFNα2b基因 | 膀胱癌 | 基因治疗获批 |
-| Cretostimogene grenadenorepvec | CG Oncology | 腺病毒（选择性复制） | 瘤内灌注 | BCG无应答高危NMIBC | BLA提交预计2026年第四季度完成 |
+| Cretostimogene grenadenorepvec | CG Oncology | 腺病毒（选择性复制） | 瘤内灌注 | BCG无应答高危NMIBC；中危/高级别Ta NMIBC | III期PIVOT-006阳性（2026-11，RFS HR 0.32）；BCG无应答BLA预计2027-03底前完成提交 |
 | Papzimeos / zopapogene imadenovec | Precigen | 非复制腺病毒 | HPV 6/11融合抗原 | 复发性呼吸道乳头状瘤病（非恶性） | FDA批准（2025-08） |
 | VCN-01 | Theriva Biologics | 腺病毒 | 透明质酸酶PH20 | 胰腺癌等 | II期 |
 | Pexa-Vec / JX-594 | SillaJen/合作方 | 痘苗病毒 | GM-CSF | 肝癌等 | 晚期失败/研究 |
@@ -216,13 +216,13 @@ mRNA也可编码细胞因子、双特异蛋白、肿瘤抑制因子或体内CAR�
 
 > **临床/研究亮点：** **RP1的三轮审评是“单臂联合用药”证据边界的教科书案例。**同一套IGNYTE数据（ORR 24.2%、中位DOR 14.1个月）在2025-07和2026-04两次收到CRL，在2026-07-30的咨询委员会上以10比3获得支持后于2026-08-06获加速批准；FDA同时指出单臂设计无法区分RP1与nivolumab各自的贡献，因此确证研究IGNYTE-3的随机结果才是这一联合策略的最终判决。
 
-## 08.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 08.7 2025下半年—2026年关键进展（截至2026-12-03）
 
 与CAR-T相比，细胞与基因治疗的其他路线在这18个月里更多经历“结构性调整”：首个获批TCR-T整体易主、首个获批TIL在不同监管体系得到相反结论、溶瘤病毒终于拿到首个与ICI联合的加速批准、而个体化mRNA疫苗首次拿出III期阳性结果。下表汇总可核实的关键事件。
 
-### 表8-7：细胞与基因治疗关键进展（2025-07至2026-11）
+### 表8-7：细胞与基因治疗关键进展（2025-07至2026-12）
 
-**十项可核实的监管、临床与交易事件**
+**十一项可核实的监管、临床与交易事件**
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
@@ -236,12 +236,15 @@ mRNA也可编码细胞因子、双特异蛋白、肿瘤抑制因子或体内CAR�
 | 2026-08-06 | FDA加速批准Tudriqev（RP1）联合nivolumab用于抗PD-1后进展的晚期黑色素瘤 | 监管 | ORR 24.2%、中位DOR 14.1个月；确证研究IGNYTE-3 |
 | 2026-08-19 / 2026-10 | INTerpath-001顶线达主要终点，ESMO公布RFS HR 0.58 | 临床 | 个体化mRNA疫苗首个III期阳性结果，详见[第11章](11-neoantigen.md) |
 | 2026-08-28 | BioNTech终止autogene cevumeran在ctDNA阳性切除结直肠癌的II期研究 | 临床 | 依据独立数据安全监查委员会提示的总生存数值失衡 |
+| 2026-11-16 | CG Oncology公布cretostimogene III期PIVOT-006顶线，中危/高级别Ta NMIBC术后辅助灌注达到RFS主要终点 | 临床 | n=367，1:1对比TURBT后观察；RFS HR 0.32（95% CI 0.23–0.45）；无≥3级治疗相关不良事件；BCG无应答BLA延至2027-03底前完成，中危适应症BLA预计2027年第二季度 |
 
 TCR-T与TIL的共同教训是“获批不等于可持续”。Tecelra作为首个FDA批准的TCR基因治疗，在上市不到一年后随整条管线被出售，对价（5,500万美元现金加最高3,000万美元里程碑）远低于其研发投入；Amtagvi虽在美国持续增长（2026年第二季度美国收入约9,100万美元），却在欧盟因剂量合理性与获益风险描述不足而撤回申请，同时在加拿大和澳大利亚获批。这提示个体化细胞治疗的商业模型高度依赖适应症宽度、支付环境和制造规模，而非仅取决于首次获批。
 
-溶瘤病毒的进展把“证据等级”问题摆到了台面上。RP1的加速批准建立在单臂ORR之上，FDA在咨询委员会上直接指出无法区分RP1与nivolumab的贡献；在同一领域，cretostimogene的膀胱内灌注路线选择了相对更清晰的单药场景（BCG无应答NMIBC，24个月完全缓解率41.8%），但其BLA直到2026年第四季度才计划完成提交。换言之，OV领域目前的监管进展更多依赖“没有更好选择”的适应症定位，确证性随机研究（IGNYTE-3、PIVOT-006）仍是分水岭。
+溶瘤病毒的进展把“证据等级”问题摆到了台面上。RP1的加速批准建立在单臂ORR之上，FDA在咨询委员会上直接指出无法区分RP1与nivolumab的贡献；在同一领域，cretostimogene的膀胱内灌注路线选择了相对更清晰的单药场景（BCG无应答NMIBC，24个月完全缓解率41.8%），但其BLA完成时间已由2026年第四季度推迟至2027年3月底前。换言之，OV领域目前的监管进展更多依赖“没有更好选择”的适应症定位，随机研究才是分水岭：cretostimogene的PIVOT-006已于2026-11给出阳性结果（RFS HR 0.32），RP1的确证研究IGNYTE-3仍待读出。
 
 需要特别区分的是Papzimeos：它是腺病毒载体免疫治疗，获批适应症为HPV 6/11驱动的复发性呼吸道乳头状瘤病——一种**非恶性**但高度致残的疾病。把它当作“肿瘤疫苗获批”会造成误读；其真正意义是证明病毒载体表达共享病毒抗原可以消除对反复手术的依赖，并为HPV相关癌前/癌症适应症提供免疫学与制造先例。
+
+**2026-11-13至2026-12-03增补：**窗口期内最重要的新证据来自溶瘤病毒：cretostimogene的III期PIVOT-006在中危/高级别Ta NMIBC中以随机对照把复发或死亡风险降低68%（HR 0.32），且未见≥3级治疗相关不良事件，为膀胱内灌注溶瘤腺病毒提供了单臂ORR之外的随机证据；但其BCG无应答适应症的BLA因按FDA反馈纳入仅乳头状病变而推迟至2027年3月底前完成。TCR-T与TIL在窗口期未见新的监管决定（lete-cel的BLA进度仍`[待核实]`，TILVANCE-301仍在进行）；个体化mRNA疫苗intismeran autogene的BLA仍以2026年底前提交为目标，截至2026-12-03未见提交公告，详见[第11章](11-neoantigen.md)。
 
 ## 主要参考来源
 
@@ -263,8 +266,11 @@ TCR-T与TIL的共同教训是“获批不等于可持续”。Tecelra作为首�
 - Immatics. Immatics Announces Second Quarter 2026 Financial Results and Business Update. 2026. [Press release](https://www.1stoncology.com/blog/?p=112944)
 - CG Oncology. CG Oncology Reports First Quarter 2026 Financial Results and Provides Business Updates. 2026. [Press release](https://www.barchart.com/story/news/1800334/cg-oncology-reports-first-quarter-2026-financial-results-and-provides-business-updates)
 - CancerNetwork. Autogene Cevumeran Trial Terminated in Resected Colorectal Cancer. 2026. [Press release](https://www.cancernetwork.com/view/autogene-cevumeran-trial-terminated-in-resected-colorectal-cancer)
+- CancerNetwork. Cretostimogene Cuts Recurrence Risk in Intermediate-Risk, High-Grade Ta NMIBC (PIVOT-006). 2026. [CancerNetwork](https://www.cancernetwork.com/view/cretostimogene-cuts-recurrence-risk-in-intermediate-risk-high-grade-ta-nmibc)
+- Fierce Biotech. CG preps new, expanded bladder cancer plans with FDA after ph. 3 win. 2026. [Fierce](https://www.fiercebiotech.com/biotech/cgs-newest-late-stage-bladder-cancer-results-broaden-clinical-potential)
+- Zacks. Can Moderna's First Cancer Therapy Win FDA Approval in 2027? 2026. [Zacks](https://zacks.com/stock/news/3026694/can-moderna-s-first-cancer-therapy-win-fda-approval-in-2027)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

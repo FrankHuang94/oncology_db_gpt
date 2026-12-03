@@ -1,6 +1,6 @@
 # 第01章：癌症生物学基础
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -150,7 +150,7 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 
 这些基础概念将在后续章节反复出现：第2章聚焦免疫选择，第6章讨论驱动和耐药，第14章扩展DDR合成致死。
 
-## 01.6 2025下半年—2026年关键进展（截至2026-11-12）
+## 01.6 2025下半年—2026年关键进展（截至2026-12-03）
 
 本章的基础概念在2025—2026年多次直接转化为FDA标签。下表只选取与本章生物学主题对应的代表性决定，详细试验数据见相应治疗章节。
 
@@ -165,10 +165,15 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 | 2026-09-04 | Camizestrant基于SERENA-6获加速批准 | 时间异质性与液体活检 | 一线治疗中以ctDNA检出*ESR1*突变触发换药，把克隆演化监测写入标签 |
 | 2026-10-16 | 帕博利珠单抗TMB-H实体瘤转传统批准 | 基因组不稳定 | 确认证据伴随TMB阈值重新界定，印证阈值的情境依赖性 |
 | 2026-10-19 | Dostarlimab获加速批准用于dMMR/MSI-H局部晚期直肠癌 | 错配修复缺陷与免疫可见性 | dMMR的高新抗原负荷在早期疾病中支持器官保留治疗 |
+| 2026-11-16 | Giredestrant联合依维莫司获批*ESR1*突变ER+/HER2−晚期乳腺癌 | 信号通路冗余与旁路激活 | 口服SERD针对突变ER，依维莫司阻断PI3K/AKT/mTOR旁路；以ctDNA检测*ESR1*突变（FoundationOne Liquid CDx），见[第6章](06-targeted-therapy.md) |
+| 2026-11-17 | Neladalkib获加速批准用于ALK TKI经治的ALK阳性NSCLC | 获得性耐药与克隆演化 | 针对序贯ALK TKI压力下出现的靶内耐药突变（含G1202R及复合突变）设计，体现“按耐药谱选择下一代药物” |
+| 2026-11-24 | Bezuclastinib联合sunitinib获批伊马替尼经治晚期GIST | 空间异质性与多克隆耐药 | 伊马替尼耐药后不同病灶可出现不同的*KIT*二次突变；两种互补抑制剂分别覆盖活化环与ATP结合口袋突变，PEAK中PFS 16.5对9.2个月（HR 0.50） |
 
 这些决定的共同点是：生物标志物不再只是一次性的“入组门票”。*ESR1*突变在治疗过程中出现、ctDNA随时间重复检测、TMB阈值随确认数据修订，说明01.3节强调的时间异质性和01.4节强调的检测情境依赖，已经成为监管标签的一部分。
 
 *KRAS*的变化则改写了“不可成药”的含义。从2021年KRAS G12C共价抑制剂到2026年RAS(ON)多选择性抑制剂，成药性来自对蛋白构象和结合界面的重新理解，而不是驱动基因本身变得“更重要”。不过，胰腺癌中RAS通路的反馈激活和旁路耐药提示，癌基因成瘾仍需与组合策略和耐药监测一并讨论。
+
+**2026-11-13至2026-12-03增补：**本窗口的三项靶向药批准都可用本章“耐药即克隆选择”的框架理解：*ESR1*突变加PI3K/mTOR旁路代表同一肿瘤内的通路冗余，ALK复合突变代表序贯TKI压力下的靶内演化，GIST中多病灶、多位点的*KIT*二次突变则是空间异质性的典型例子。对应的治疗策略分别是“双通路阻断”“按耐药谱换代”和“互补抑制剂组合”，说明01.3节的异质性概念已直接决定药物组合设计和标签人群。
 
 ## 主要参考来源
 
@@ -192,7 +197,13 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 
 - American Association for Cancer Research. FDA Approvals in Oncology: July–September 2026. 2026. [AACR](https://www.aacr.org/blog/2026/10/05/fda-approvals-in-oncology-july-september-2026/)
 
+- OncLive. FDA Approves Giredestrant Plus Everolimus for ER+/HER2–, ESR1-Mutated Metastatic Breast Cancer. 2026. [OncLive](https://www.onclive.com/view/fda-approves-giredestrant-plus-everolimus-for-er-her2-esr1-mutated-metastatic-breast-cancer)
+
+- ASCO Post. FDA Grants Accelerated Approval to Neladalkib for ALK-Positive NSCLC. 2026. [ASCO Post](https://www.ascopost.com/articles/2026/11-november/fda-grants-accelerated-approval-to-neladalkib-for-alk-positive-nsclc/)
+
+- OncLive. FDA Approves Bezuclastinib Plus Sunitinib for Previously Treated GIST. 2026. [OncLive](https://www.onclive.com/view/fda-approves-bezuclastinib-plus-sunitinib-for-previously-treated-gist)
+
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

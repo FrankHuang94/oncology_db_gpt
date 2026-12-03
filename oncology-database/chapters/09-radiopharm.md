@@ -1,6 +1,6 @@
 # 第09章：放射性药物治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -130,7 +130,7 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 
 靶点扩展需满足高肿瘤摄取、低关键器官表达和足够内化/停留。SSTR2在神经内分泌肿瘤已验证；FAP在多种肿瘤基质表达广，但正常修复组织和快速洗脱影响治疗窗；HER2与DLL3可借助抗体或肽，CAIX在肾癌有较高表达。抗体、肽、小分子各有不同循环时间，需与核素半衰期匹配，而非只追逐热门靶点。
 
-读管线表时应区分“放射性配体已进入患者”与“公司宣布平台”。早期项目的剂量递增首先回答器官剂量和推荐活度，ORR只是探索；同一项目换核素后属于新的药理实体。下表以2026-11-12（2026.Q4）公开状态为截点，阶段变化快的项目保留审慎措辞。
+读管线表时应区分“放射性配体已进入患者”与“公司宣布平台”。早期项目的剂量递增首先回答器官剂量和推荐活度，ORR只是探索；同一项目换核素后属于新的药理实体。下表以2026-11-12（2026.Q4）公开状态为截点（2026.Q4.1增量复核至2026-12-03未见状态变化），阶段变化快的项目保留审慎措辞。
 
 ### 表9-3：放射性药物临床管线
 
@@ -161,9 +161,9 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 
 > **临床/研究亮点：** **Lutathera展示受体靶向可跨成人与儿科扩展。**2024年FDA基于NETTER-P药代、剂量学和安全数据，并外推NETTER-1成人疗效，将其用于12岁及以上SSTR阳性GEP-NET患者；这也说明儿科放射药批准需要专门器官剂量证据。
 
-## 09.6 2025下半年—2026年关键进展（截至2026-11-12）
+## 09.6 2025下半年—2026年关键进展（截至2026-12-03）
 
-本节补记2025-07-01至2026-11-12期间放射性药物领域的监管决定、关键读出与交易。三条主线清晰可见：PSMA放射性配体前移至激素敏感阶段；177Lu-DOTATATE出现首批等效产品，而多项新申请因CMC或第三方设施问题收到CRL；行业整合从大型药企“买平台”转向核药公司之间“买同位素产能与全链条”。日期以FDA文件、公司公告或会议报道为准。
+本节补记2025-07-01至2026-12-03期间放射性药物领域的监管决定、关键读出与交易。三条主线清晰可见：PSMA放射性配体前移至激素敏感阶段；177Lu-DOTATATE出现首批等效产品，而多项新申请因CMC或第三方设施问题收到CRL；行业整合从大型药企“买平台”转向核药公司之间“买同位素产能与全链条”。日期以FDA文件、公司公告或会议报道为准。
 
 ### 表9-5：2025下半年—2026年放射性药物关键事件
 
@@ -183,9 +183,11 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 
 **SSTR赛道同时出现“等效化”和“α升级”。**Bexlutry与PNT2003使177Lu-DOTATATE从单一品牌走向等效竞争，价格和供应可靠性将成为医院选择变量；ITM-11则以无载体添加177Lu和随机对照依维莫司的COMPETE数据寻求差异化，却因CMC与第三方设施问题获CRL。RYZ101在177Lu-SSA进展后取得阳性III期，为“β后用α”的序贯提供首个随机证据，但其肾脏、血液学和长期安全性仍待完整数据。
 
-**CMC已成为核药监管的主要失败点，整合因此加速。**TLX250-CDx、ITM-11以及Lantheus诊断剂LNTH-2501（68Ga-edotreotide，2026年6月下旬[待核实]）的CRL均指向工艺可比性或第三方设施，而非临床疗效。短半衰期产品依赖同位素供应、放射性标记和限时配送多个外部环节，任何一个设施的检查缺陷都会阻断批准。Curium–Lantheus与Telix–ITM两笔交易的共同逻辑正是把同位素生产、放射性标记、诊断与治疗产品纳入同一体系；与2023–2024年Lilly、BMS、AstraZeneca和Novartis的“平台收购”相比，2026年的整合更像供应链和制造能力的纵向整合。
+**CMC已成为核药监管的主要失败点，整合因此加速。**TLX250-CDx、ITM-11以及Lantheus诊断剂LNTH-2501（68Ga-edotreotide，2026-06-26公告，早于2026-06-29 PDUFA日期）的CRL均指向工艺可比性或第三方设施，而非临床疗效。短半衰期产品依赖同位素供应、放射性标记和限时配送多个外部环节，任何一个设施的检查缺陷都会阻断批准。Curium–Lantheus与Telix–ITM两笔交易的共同逻辑正是把同位素生产、放射性标记、诊断与治疗产品纳入同一体系；与2023–2024年Lilly、BMS、AstraZeneca和Novartis的“平台收购”相比，2026年的整合更像供应链和制造能力的纵向整合。
 
 > **临床/研究亮点：** **Bexlutry标志放射性药物进入“等效竞争”时代。**它与Lutathera活性成分相同，经505(b)(2)途径依靠文献和桥接数据获批，而非重新开展随机III期；但核素来源、放化纯度、比活度和配送时效仍可能造成产品间差异，临床切换时需核对标签剂量、肾保护方案和供应可靠性。
+
+**2026-11-13至2026-12-03增补：**本窗口未检索到放射性药物领域的FDA决定、关键III期读出或新的大型交易，表9-5未新增事件。下一步关注：Telix–ITM交易交割（Telix股东大会日期各来源不一致，目标2026年底前完成）及ITM-11再提交时间；Curium–Lantheus交易（Lantheus 10-Q称预计2027年上半年完成）；RYZ101 ACTION-1完整数据的会议发布；FPI-2265（AlphaBreak）读出时间仍未确认。
 
 ## 主要参考来源
 
@@ -209,8 +211,11 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 - Telix Pharmaceuticals. Precision Medicine Portfolio Update: TLX101-CDx and TLX250-CDx FDA Resubmissions. 2025. [Press release](https://telixpharma.com/news-views/precision-medicine-portfolio-update-illuccix-china-phase-3-study-tlx101-cdx-and-tlx250-cdx-fda-resubmissions/)
 - ApexOnco. Lantheus calls time on me-too Pluvicto. 2025. [News](https://www.oncologypipeline.com/apexonco/node/1301)
 - pharmaphorum. BMS' radiopharma unit builds with $1.35bn Philochem deal. 2025. [News](https://pharmaphorum.com/news/bms-radiopharma-unit-builds-135bn-philochem-deal)
+- Lantheus. Lantheus Receives Complete Response Letter from FDA for LNTH-2501 (Ga 68 edotreotide). 2026. [Press release](https://investor.lantheus.com/node/17071)
+- OncLive. FDA Issues CRL to PET Diagnostic Imaging Kit for Gallium-68 Edotreotide in SSTR+ NETs. 2026. [News](https://www.onclive.com/view/fda-issues-crl-to-pet-diagnostic-imaging-kit-for-gallium-68-edotreotide-in-sstr-nets)
+- Lantheus Holdings. Form 10-Q (quarter ended 2026-06-30): Curium merger expected timing. 2026. [SEC](https://www.sec.gov/Archives/edgar/data/0001521036/000119312526336795/lnth-20260630.htm)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

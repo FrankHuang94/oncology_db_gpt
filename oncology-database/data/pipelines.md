@@ -6,11 +6,11 @@
 
 | 字段 | 值 |
 | --- | --- |
-| version | 2026.Q4 |
-| last_verified | 2026-11-12 |
+| version | 2026.Q4.1 |
+| last_verified | 2026-12-03 |
 | disclaimer | 临床阶段会变化；trial_id与状态须在ClinicalTrials.gov及公司最新披露中复核。 |
 
-## 数据表（共 87 条）
+## 数据表（共 90 条）
 
 | ID | 项目/药物 | 公司 | 治疗模式 | 靶点 | 适应症 | 阶段 | 试验编号 | 合作方 | 预计读出 | 章节 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,9 +27,9 @@
 | nx2127 | NX-2127 | Nurix Therapeutics | BTK/neosubstrate degrader | BTK + IKZF1/3 | B-cell malignancies | Discontinued (2026-10) | NCT04830137 | — | Stopped | [07-protac-deg.md](../chapters/07-protac-deg.md) |
 | bexobrutideg | Bexobrutideg (NX-5948) | Nurix Therapeutics | BTK degrader | BTK | B-cell malignancies | Pivotal Phase 2 (DAYBreak CLL-201) + Phase 3 (DAYBreak CLL-306 vs pirtobrutinib) | NCT05131022; NCT07221500 | — | [待核实] | [07-protac-deg.md](../chapters/07-protac-deg.md) |
 | bms986365 | BMS-986365 (CC-94676) | Bristol Myers Squibb | Ligand-directed degrader | Androgen receptor | mCRPC after one prior ARPI | Phase 3 (rechARge) | NCT06764485 | — | [待核实] | [07-protac-deg.md](../chapters/07-protac-deg.md) |
-| tacabrutideg | Tacabrutideg (BGB-16673) | BeOne Medicines | BTK degrader | BTK | R/R CLL/SLL | Phase 3 | [待核实] | — | [待核实] | [07-protac-deg.md](../chapters/07-protac-deg.md) |
+| tacabrutideg | Tacabrutideg (BGB-16673) | BeOne Medicines | BTK degrader | BTK | R/R CLL/SLL | Phase 3 | NCT06973187 (vs pirtobrutinib) | — | [待核实] | [07-protac-deg.md](../chapters/07-protac-deg.md) |
 | golcadomide | Golcadomide (GOLSEEK-1) | Bristol Myers Squibb | CELMoD | IKZF1/3 | 1L high-risk LBCL + R-CHOP | Phase 3 | NCT06356129 | — | [待核实] | [07-protac-deg.md](../chapters/07-protac-deg.md) |
-| mezigdomide | Mezigdomide (SUCCESSOR-1/2) | Bristol Myers Squibb | CELMoD | IKZF1/3 | RRMM | Phase 3 (SUCCESSOR-2 positive) | [待核实] | — | SUCCESSOR-1 2027 | [07-protac-deg.md](../chapters/07-protac-deg.md) |
+| mezigdomide | Mezigdomide (SUCCESSOR-1/2) | Bristol Myers Squibb | CELMoD | IKZF1/3 | RRMM | Phase 3 (SUCCESSOR-2 positive) | [待核实] | — | SUCCESSOR-2 full results as ASH 2026 late-breaking abstract (2026-12-12..15); SUCCESSOR-1 2027 | [07-protac-deg.md](../chapters/07-protac-deg.md) |
 | cemacabtagene | Cemacabtagene ansegedleucel (ALLO-501A) | Allogene Therapeutics | Allogeneic CAR-T | CD19 | 1L LBCL MRD+ consolidation | Phase 3 (ALPHA3; passed interim futility analysis 2026-04) | NCT06500273 | Servier | EFS interim mid-2027 | [03-car-t.md](../chapters/03-car-t.md) |
 | allo715 | ALLO-715 | Allogene Therapeutics | Allogeneic CAR-T | BCMA | Multiple myeloma | Phase 1 | NCT04093596 | — | [待核实] | [03-car-t.md](../chapters/03-car-t.md) |
 | cb010 | Vispa-cel (CB-010) | Caribou Biosciences | CRISPR allogeneic CAR-T | CD19 | 2L LBCL | Phase 1 complete; Phase 3 ANTLER-3 design agreed with FDA | NCT04637763 | — | Phase 3 start [待核实] | [03-car-t.md](../chapters/03-car-t.md) |
@@ -43,9 +43,10 @@
 | adp-a2m4 | Afamitresgene autoleucel | US WorldMeds (from Adaptimmune, 2025-08) | TCR-T | MAGE-A4 peptide-HLA-A*02 | Synovial sarcoma | Approved | NCT04044768 | — | FDA 2024 | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
 | lete-cel | Letetresgene autoleucel | US WorldMeds (from Adaptimmune, 2025-08) | TCR-T | NY-ESO-1 peptide-HLA-A*02 | Synovial sarcoma / MRCLS | Phase 2 pivotal complete; BLA status [待核实] | NCT02992743 | — | [待核实] | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
 | ima203 | IMA203 / anzutresgene autoleucel | Immatics | TCR-T | PRAME peptide-HLA-A*02:01 | 2L+ cutaneous melanoma | Phase 3 (SUPRAME) | [待核实] | — | 最终PFS分析2027上半年 | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
-| cretostimogene | Cretostimogene grenadenorepvec | CG Oncology | Oncolytic adenovirus (intravesical) | Rb通路缺陷肿瘤细胞选择性复制 | BCG-unresponsive high-risk NMIBC | BLA submission (rolling, completion guided 2026 Q4) | [待核实] | — | BLA完成2026Q4 | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
+| cretostimogene | Cretostimogene grenadenorepvec | CG Oncology | Oncolytic adenovirus (intravesical) | Rb通路缺陷肿瘤细胞选择性复制 | BCG-unresponsive high-risk NMIBC | BLA submission (rolling; scope broadened to include HG papillary-only; completion guided before end of March 2027) | [待核实] | — | BLA完成2027-03底前；IR/HG Ta BLA 2027Q2 | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
+| cretostimogene-pivot006 | Cretostimogene grenadenorepvec (PIVOT-006) | CG Oncology | Oncolytic adenovirus (intravesical) | Rb通路缺陷肿瘤细胞选择性复制 | Intermediate-risk / high-grade Ta NMIBC (adjuvant after TURBT) | Phase 3 met primary RFS endpoint (2026-11-16; HR 0.32) | [待核实] | — | BLA planned 2027Q2 | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
 | tilvance301 | Lifileucel + pembrolizumab (TILVANCE-301) | Iovance Biotherapeutics | TIL + PD-1 | Polyclonal tumor antigens | First-line advanced melanoma (confirmatory) | Phase 3 | [待核实] | MSD | [待核实] | [08-gene-therapy.md](../chapters/08-gene-therapy.md) |
-| io102-io103 | IO102-IO103 | IO Biotech | Peptide vaccine | IDO + PD-L1 | Melanoma | Phase 3 missed primary PFS endpoint (p=0.0558); FDA advised against BLA | NCT05155254 | — | Company exploring strategic alternatives (2026-01) | [11-neoantigen.md](../chapters/11-neoantigen.md) |
+| io102-io103 | IO102-IO103 | IO Biotech | Peptide vaccine | IDO + PD-L1 | Melanoma | Discontinued (Phase 3 missed primary PFS endpoint, p=0.0558; sponsor in Chapter 7 liquidation) | NCT05155254 | — | IO Biotech ceased operations; Chapter 7 filed 2026-03-31 | [11-neoantigen.md](../chapters/11-neoantigen.md) |
 | evx01 | EVX-01 | Evaxion Biotech | Personalized peptide vaccine | Neoantigens | Melanoma | Phase 2 | NCT05309421 | Merck | 3-year data 2026H2 | [11-neoantigen.md](../chapters/11-neoantigen.md) |
 | eli002-7p | ELI-002 7P | Elicio Therapeutics | Shared-antigen amphiphile vaccine | Mutant KRAS (7 peptides) | Resected pancreatic cancer (adjuvant) | Phase 2 missed primary endpoint; Phase 3 (R0) planned | [待核实] | — | [待核实] | [11-neoantigen.md](../chapters/11-neoantigen.md) |
 | datopotamab | Datopotamab deruxtecan | Daiichi Sankyo | ADC | TROP-2 | NSCLC / breast cancer (HR+/HER2-; 1L TNBC) | Approved (BC 2025-01; EGFRm NSCLC AA 2025-06; 1L TNBC 2026-05) / Phase 3 | NCT04656652 | AstraZeneca | Ongoing | [04-adc.md](../chapters/04-adc.md) |
@@ -53,8 +54,9 @@
 | ifinatamab-deruxtecan | Ifinatamab deruxtecan (I-DXd) | Daiichi Sankyo | ADC | B7-H3 | SCLC | Phase 3 (IDeate-Lung02); US accelerated BLA withdrawn 2026-09-25 | NCT06203210 | Merck | IDeate-Lung02 [待核实] | [04-adc.md](../chapters/04-adc.md) |
 | raludotatug-deruxtecan | Raludotatug deruxtecan (R-DXd) | Daiichi Sankyo | ADC | CDH6 | CDH6-expressing platinum-resistant ovarian cancer | Phase 2/3 (REJOICE-Ovarian01); FDA BTD 2025-09 | NCT06161025 | Merck | [待核实] | [04-adc.md](../chapters/04-adc.md) |
 | disitamab-vedotin | Disitamab vedotin (RC48) | RemeGen | ADC | HER2 | Urothelial / gastric cancer | Phase 3 | NCT05302284 | Pfizer/Seagen | [待核实] | [04-adc.md](../chapters/04-adc.md) |
-| sacituzumab-tirumotecan | Sacituzumab tirumotecan (SKB264/MK-2870) | Kelun-Biotech | ADC | TROP-2 | NSCLC / breast / endometrial cancer | US BLA priority review (endometrial, TroFuse-005) / Phase 3 | NCT06074588 | Merck | FDA PDUFA 2027-06-15 | [04-adc.md](../chapters/04-adc.md) |
-| ivonescimab | Ivonescimab (AK112) | Akeso | Bispecific antibody | PD-1 × VEGF | NSCLC (EGFRm post-TKI; 1L) | Approved in China (2L EGFRm 2024; 1L PD-L1+ 2025-04) / US BLA under review | NCT05879068 | Summit Therapeutics | FDA PDUFA 2026-11-14; HARMONi-3/-7 ongoing | [05-bispecific.md](../chapters/05-bispecific.md) |
+| sacituzumab-tirumotecan | Sacituzumab tirumotecan (SKB264/MK-2870) | Kelun-Biotech | ADC | TROP-2 | NSCLC / breast / endometrial cancer / 3L+ gastroesophageal adenocarcinoma (TroFuse-015 met OS primary endpoint 2026-11-20) | US BLA priority review (endometrial, TroFuse-005) / Phase 3 | NCT06074588 | Merck | FDA PDUFA 2027-06-15 | [04-adc.md](../chapters/04-adc.md) |
+| sonesitatug-vedotin | Sonesitatug vedotin (Sone-Ve) | AstraZeneca | ADC | CLDN18.2 | 2L+ CLDN18.2-positive (≥25% tumor cells) advanced gastric/GEJ/esophageal adenocarcinoma | US BLA priority review (accepted 2026-11-19); under review in EU/China | NCT06346392 (CLARITY-Gastric01) | — | FDA decision expected 2Q2027 | [04-adc.md](../chapters/04-adc.md) |
+| ivonescimab | Ivonescimab (AK112) | Akeso | Bispecific antibody | PD-1 × VEGF | NSCLC (EGFRm post-TKI; 1L) | Approved in China (2L EGFRm 2024; 1L PD-L1+ 2025-04) / US BLA: FDA CRL (2026-11-13 letter, announced 2026-11-15; OS not significant) | NCT05879068 | Summit Therapeutics | HARMONi-3 (1L vs pembrolizumab+chemo) guided around YE2026 [待核实]; HARMONi-7 ongoing; US path post-CRL TBD | [05-bispecific.md](../chapters/05-bispecific.md) |
 | cadonilimab | Cadonilimab (AK104) | Akeso | Tetravalent bispecific antibody | PD-1 × CTLA-4 | Cervical / gastric cancer | Approved in China / Phase 3 | NCT04982237 | — | Ongoing | [05-bispecific.md](../chapters/05-bispecific.md) |
 | kn046 | KN046 | Alphamab Oncology | Bispecific antibody | PD-L1 × CTLA-4 | NSCLC / pancreatic cancer | Phase 3 | NCT04474119 | — | [待核实] | [05-bispecific.md](../chapters/05-bispecific.md) |
 | zanidatamab | Zanidatamab | Jazz Pharmaceuticals / Zymeworks | Biparatopic antibody | HER2 × HER2 | Biliary tract / gastroesophageal adenocarcinoma / breast cancer | Approved (BTC 2024 AA; 1L HER2+ GEA 2026-08) / Phase 3 | NCT05152147 | Jazz；BeOne (tislelizumab combination) | HERIZON-GEA-01 reported | [05-bispecific.md](../chapters/05-bispecific.md) |
@@ -68,11 +70,11 @@
 | daraxonrasib | Daraxonrasib (RMC-6236) | Revolution Medicines | RAS(ON) inhibitor | Multiple RAS mutants | Metastatic PDAC (approved) / NSCLC & other RAS-mutant tumors | Approved (FDA 2026-08-26, Rasonque; 2L+ mPDAC) / Phase 3 | NCT06625320 | — | RASolute 302 reported (OS HR 0.40) | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | zoldonrasib | Zoldonrasib (RMC-9805) | Revolution Medicines | RAS(ON) inhibitor | KRAS G12D | Solid tumors | Phase 1 (FDA BTD 2026-01 for pretreated G12D NSCLC) | NCT06040541 | — | [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | mrtx1133 | MRTX1133 | Bristol Myers Squibb/Mirati | Non-covalent small molecule | KRAS G12D | Solid tumors | Discontinued (2025; poor PK) | NCT05737706 | — | Stopped | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
-| giredestrant | Giredestrant (GDC-9545) | Roche/Genentech | Oral SERD | Estrogen receptor | ESR1m ER+/HER2- ABC with everolimus (evERA); ER+ early breast cancer adjuvant (lidERA) | NDA under review | [待核实] | — | FDA PDUFA 2026-12-18 (evERA); lidERA [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| giredestrant | Giredestrant (GDC-9545) | Roche/Genentech | Oral SERD | Estrogen receptor | ESR1m ER+/HER2- ABC with everolimus (evERA); ER+ early breast cancer adjuvant (lidERA) | Approved (FDA 2026-11-16 evERA + everolimus; 2026-11-23 lidERA adjuvant) | NCT05306340 (evERA); lidERA [待核实] | — | evERA and lidERA reported; OS immature | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | zongertinib-beamion-lung2 | Zongertinib (Beamion LUNG-2) | Boehringer Ingelheim | Small molecule | HER2 TKD mutation | First-line HER2-mutant NSCLC (confirmatory) | Phase 3 | [待核实] | — | [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | sevabertinib-soho02 | Sevabertinib (SOHO-02) | Bayer | Small molecule | HER2 TKD mutation | First-line HER2-mutant NSCLC (confirmatory) | Phase 3 | [待核实] | — | [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | sonrotoclax-celestial-rrmcl | Sonrotoclax (CELESTIAL-RRMCL) | BeOne Medicines | BCL-2 inhibitor | BCL-2 | R/R mantle cell lymphoma (confirmatory) | Phase 3 | [待核实] | — | [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
-| tirabrutinib | Tirabrutinib (ONO-4059) | Ono Pharmaceutical | Small molecule | BTK | [待核实]（可能为R/R PCNSL） | NDA under review | [待核实] | — | FDA decision 2026-12-18 [待核实] | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| tirabrutinib | Tirabrutinib (ONO-4059) | Ono Pharmaceutical | Small molecule | BTK | R/R primary CNS lymphoma (PCNSL) | NDA under review (accelerated approval pathway) | NCT04947319 (PROSPECT, Phase 2) | — | FDA PDUFA 2026-12-18 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
 | belrestotug | Belrestotug (GSK4428859A) | GSK/iTeos | Monoclonal antibody | TIGIT | NSCLC / HNSCC | Discontinued (2025-05-13; GALAXIES Lung-201) | NCT05797168 | iTeos | Stopped | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | domvanalimab | Domvanalimab | Arcus/Gilead | Fc-silent antibody | TIGIT | NSCLC / upper GI cancer | Discontinued (STAR-221 futility 2025-12; STAR-121 futility 2026-04) | NCT05676931 | Gilead (option ended 2026-07) | Stopped | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
 | vibostolimab | Vibostolimab | Merck | Monoclonal antibody | TIGIT | NSCLC | Discontinued (2024-12; KEYVIBE-003/007 futility) | NCT04738487 | — | Stopped | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
@@ -101,6 +103,7 @@
 | dordaviprone-action | Dordaviprone (ACTION) | Jazz Pharmaceuticals | Small molecule | ClpP / DRD2 | Newly diagnosed H3 K27M diffuse midline glioma (confirmatory) | Phase 3 | [待核实] | — | [待核实] | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |
 | saruparib | Saruparib (AZD5305) | AstraZeneca | PARP1-selective inhibitor | PARP1 | mHSPC + ARPI (EvoPAR-Prostate01) | Phase 3 | NCT06120491 | — | [待核实] | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |
 | ibi363 | IBI363 | Innovent | PD-1/IL-2α-bias bispecific fusion protein | PD-1；IL-2Rβγ | NSCLC / melanoma / CRC | Phase 3 [待核实] | [待核实] | Takeda | [待核实] | [12-pipelines.md](../chapters/12-pipelines.md) |
+| hs-20122 | HS-20122 | Hansoh Pharma | Bispecific ADC | EGFR；c-MET | Advanced solid tumors (EGFR-mutant NSCLC focus) | Phase 1 | [待核实] | Bayer (ex-Greater China license, 2026-11-25; pending antitrust clearance) | [待核实] | [12-pipelines.md](../chapters/12-pipelines.md) |
 
 ---
 

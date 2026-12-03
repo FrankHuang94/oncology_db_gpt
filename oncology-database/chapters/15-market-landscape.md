@@ -1,6 +1,6 @@
 # 第15章：市场格局与投资动态
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -136,10 +136,12 @@
 | 2026 | Merck | Terns | 约6.7 | TERN-701（变构BCR::ABL1） | CML |
 | 2026 | Gilead | Tubulis | 3.15首付（至多5.0） | TUB-040（NaPi2b ADC） | ADC平台 |
 | 2026 | Eli Lilly | Kelonia | 3.25首付（至多7.0） | KLN-1010（体内BCMA CAR） | 体内CAR-T |
+| 2026 | Eli Lilly | Ajax Therapeutics | 约2.3 | AJ1-11095（II型JAK2抑制剂） | 骨髓纤维化/MPN |
 | 2026 | GSK | Nuvalent | 约10.6 | Zidesamtinib（ROS1）、neladalkib（ALK） | 精准肺癌 |
 | 2026 | Novartis | Myricx Bio | 1.1首付（至多1.5） | NMT抑制剂载荷ADC（临床前） | 新载荷ADC |
 | 2026 | Curium | Lantheus | 至多约8（含CVR） | 核药诊断与治疗组合 | 放射性药物整合 |
 | 2026 | Telix | ITM | 约1.65首付 | ITM-11（177Lu-edotreotide）等 | 放射性药物 |
+| 2026 | Eli Lilly | Calytrix Bio | 至多1.5（首付未披露） | 突变CALR双表位抗体（临床前） | MPN（ET/MF） |
 
 > **临床/研究亮点：** **辉瑞收购Seagen是ADC基础设施交易。**430亿美元买到的不只是三款ADC收入，还包括vedotin连接子/载荷经验、全球合作权属、商业团队和下一代ADC能力；整合成败取决于Padcev一线放量和新靶点项目推进。
 
@@ -151,7 +153,7 @@
 
 ADC交易最活跃，TROP2、HER2、B7-H3、B7-H4、HER3和CDH6等靶点反复出现。双抗则以PD-1×VEGF、EGFR×HER3、HER2双表位等结构形成差异化。交易成功不等于全球批准，后续关键在多区域III期、CMC桥接和安全性可管理。
 
-2025年授权交易的标志性变化是首付款规模跃升和PD-(L)1×VEGF双抗成为新热点：Pfizer为三生制药SSGJ-707支付12.5亿美元首付，BMS与BioNTech就BNT327约定15亿美元首付加20亿美元非或有付款，Takeda为信达生物IBI363/IBI343支付12亿美元首付（含1亿美元股权）。这些交易本质上是在Keytruda/Opdivo专利到期前购买“下一代IO骨架”的期权，但同类先行者ivonescimab的证据呈现分化：中国HARMONi-A与HARMONi-6报告总生存期（OS）获益，多区域HARMONi的OS未达统计学显著，其美国BLA的PDUFA日期为2026-11-14（晚于本库截止）；若全球OS获益不足，高额首付将难以转化为商业回报（详见[第5章](05-bispecific.md)）。中国起源资产在全球授权中的份额继续上升：Caixin统计2025年中国跨境对外授权总额创纪录约1357亿美元（PharmCube口径1377亿美元/186笔），但首付款合计仅约70亿美元；SS&C Intralinks与PharmCube估计中国相关交易约占2025年全球交易额的一半、全球首付款的三分之一以上，Clarivate按交易数计2025上半年占比32%（2020年仅5%）。2026年平台式大额合作延续，如Pfizer–信达生物（首付6.5亿美元，至多105亿美元）和Roche–翰森第二项ADC合作（首付4亿美元，里程碑超150亿美元）。
+2025年授权交易的标志性变化是首付款规模跃升和PD-(L)1×VEGF双抗成为新热点：Pfizer为三生制药SSGJ-707支付12.5亿美元首付，BMS与BioNTech就BNT327约定15亿美元首付加20亿美元非或有付款，Takeda为信达生物IBI363/IBI343支付12亿美元首付（含1亿美元股权）。这些交易本质上是在Keytruda/Opdivo专利到期前购买“下一代IO骨架”的期权，但同类先行者ivonescimab的证据呈现分化：中国HARMONi-A与HARMONi-6报告总生存期（OS）获益，多区域HARMONi的OS未达统计学显著，其美国BLA（EGFR-TKI经治EGFR突变NSCLC）已收到FDA完全回应函（CRL，Summit于2026-11-15公告），FDA认为仅延缓进展而无OS获益不足以支持获益-风险评估；这说明若全球OS获益不足，高额首付将难以转化为商业回报（详见[第5章](05-bispecific.md)）。中国起源资产在全球授权中的份额继续上升：Caixin统计2025年中国跨境对外授权总额创纪录约1357亿美元（PharmCube口径1377亿美元/186笔），但首付款合计仅约70亿美元；SS&C Intralinks与PharmCube估计中国相关交易约占2025年全球交易额的一半、全球首付款的三分之一以上，Clarivate按交易数计2025上半年占比32%（2020年仅5%）。2026年平台式大额合作延续，如Pfizer–信达生物（首付6.5亿美元，至多105亿美元）和Roche–翰森第二项ADC合作（首付4亿美元，里程碑超150亿美元）。
 
 ### 表15-3：2022–2026年重大肿瘤学授权交易
 
@@ -179,6 +181,8 @@ ADC交易最活跃，TROP2、HER2、B7-H3、B7-H4、HER3和CDH6等靶点反复�
 | 2026 | Innovent | Pfizer | 12个早期项目 | ADC/多特异性抗体 | 首付6.5亿，总额至多105亿美元 | 分层共同开发/许可 |
 | 2026 | Alphamab | Pathos | JSKN016 TROP2/HER3 | 双抗ADC | 首付1.25亿+里程碑至多20.9亿美元 | 大中华区以外权利 |
 | 2026 | Hansoh | Roche | 2个临床前ADC+Roche选定靶点项目 | ADC | 首付4亿+一周年1.1亿，里程碑超150亿美元 | 平台式合作 |
+| 2026 | Sino Biopharm（中国生物制药，礼新/泰德） | Boehringer Ingelheim | 6个临床前ADC/TCE项目 | ADC/TCE | 首付及近期付款3.58亿，潜在总额约70亿美元 | 期权+许可（2026-11-04）；4项为大中华区以外权利、2项为全球权利 |
+| 2026 | Hansoh | Bayer | HS-20122 EGFR×c-Met | 双抗ADC | 首付1.5亿+里程碑至多31亿美元（合计约32.5亿） | 大中华区以外权利（2026-11-25）；待反垄断审批 |
 
 授权和并购共同影响融资偏好，推动VC从拥挤PD-1转向平台型高壁垒领域。
 
@@ -188,7 +192,7 @@ ADC交易最活跃，TROP2、HER2、B7-H3、B7-H4、HER3和CDH6等靶点反复�
 
 VC偏好发生迁移：PD-1/TIGIT等拥挤检查点降温，TROP2/HER2 ADC也开始担忧同类竞争；放射性药物因核素供应稀缺和大药企并购升温；蛋白降解从“万物可降解”回到少数临床可测靶点；细胞治疗融资分化，自体血液瘤较成熟，实体瘤和异体平台需要更强早期数据。
 
-2025–2026年，资金来源结构进一步变化：大型药企以十亿美元级首付的授权交易替代了部分后期风险投资，成为中国和欧美Biotech的重要非稀释性资金；公开市场则更青睐已有商业化收入或明确并购逻辑的公司。BeOne 2025年实现GAAP净利润2.87亿美元、传奇生物Carvykti特许经营全年盈利，为中国起源创新药提供了“可盈利”的估值锚。公开市场方面，据BioPharma Dive统计，2025年美国生物科技IPO仅11家、募资约16亿美元，均为2018年以来低点，但XBI指数全年上涨约35%；2026年IPO窗口重新打开，放射性药物公司Aktis Oncology以3.18亿美元完成年内首宗生物医药IPO，至年中13宗风投支持的生物科技IPO中有6宗来自肿瘤或免疫领域（最大为Parabilis，6.7亿美元），上半年至少68家生物科技公司获得逾91亿美元风险融资。肿瘤学专项的全年VC总额仍缺统一口径统计。
+2025–2026年，资金来源结构进一步变化：大型药企以十亿美元级首付的授权交易替代了部分后期风险投资，成为中国和欧美Biotech的重要非稀释性资金；公开市场则更青睐已有商业化收入或明确并购逻辑的公司。BeOne 2025年实现GAAP净利润2.87亿美元、传奇生物Carvykti特许经营全年盈利，为中国起源创新药提供了“可盈利”的估值锚。公开市场方面，据BioPharma Dive统计，2025年美国生物科技IPO仅11家、募资约16亿美元，均为2018年以来低点，但XBI指数全年上涨约35%；2026年IPO窗口重新打开，放射性药物公司Aktis Oncology以3.18亿美元完成年内首宗生物医药IPO，至年中13宗风投支持的生物科技IPO中有6宗来自肿瘤或免疫领域（最大为Parabilis，6.7亿美元），上半年至少68家生物科技公司获得逾91亿美元风险融资。2026-11-17，AI药物发现公司Isomorphic Labs宣布完成50亿美元C轮融资（Greenoaks与Sequoia共同领投），并于两日后与Merck达成肿瘤小分子发现合作，显示资本正向少数平台型AI公司高度集中（详见[第14章](14-emerging-routes.md)）。肿瘤学专项的全年VC总额仍缺统一口径统计。
 
 > **图示：2019–2025肿瘤学VC融资热点趋势**
 > 归一化热度指数，综合融资公告、交易验证和公开市场偏好；2025按上半年外推，非精确美元金额。
@@ -203,9 +207,9 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 
 美国《通胀削减法案》（Inflation Reduction Act，**IRA**）让Medicare对部分高支出单源药谈判价格。小分子通常在上市9年后、 biologics在13年后进入谈判窗口，可能影响肿瘤药生命周期策略：公司会更重视早期适应症快速扩张、固定剂量组合、皮下制剂和下一代替代。争议在于是否降低小分子投资回报，尤其是需要长时间扩展适应症的肿瘤药。
 
-截至2026.Q4，首轮（IPAY 2026）10个药物的谈判价格已于2026-01-01生效，其中肿瘤药为Imbruvica；第二轮（IPAY 2027）15个药物的谈判价格于2025年11月下旬公布，CMS估计较上年净支出节省约44%（约120亿美元），其中肿瘤药为Xtandi（30天用量7,004美元，2024年标价13,480美元）、Ibrance（7,871美元，标价15,741美元）、Pomalyst（8,650美元，标价21,744美元）和Calquence（8,600美元，标价14,228美元），将于2027-01-01生效——Astellas已在FY2026指引中计入Xtandi自2027年起的IRA降价与同年美国独占期到期，预计Xtandi收入下降约5%。CMS于2026-01-27公布第三轮（IPAY 2028）15个药物，首次纳入Part B（医院给药）药物（Botox、Cimzia、Entyvio、Orencia）；肿瘤药为Erleada、Kisqali、Lenvima和Verzenio（均为Part D口服药），Keytruda与Opdivo未入选，另有Tradjenta进入首次再谈判。PD-1/PD-L1等高支出静脉生物药虽暂未入选，但Part B已进入谈判框架，这也是Merck和BMS加速推广皮下剂型和下一代分子的原因之一。此外，美国政府以最惠国（Most-Favored-Nation，**MFN**）定价和Section 232进口关税为杠杆推动定价协议：Pfizer于2025-09-30率先签约（各州Medicaid获MFN价格、新药按MFN定价、通过TrumpRx直售，换取3年关税宽限并承诺新增700亿美元美国研发与资本投入），AstraZeneca、EMD Serono、Eli Lilly、Novo Nordisk随后跟进，2025-12-19又有Amgen、BMS、Boehringer Ingelheim、Genentech、Gilead、GSK、Merck、Novartis和Sanofi九家签约。2026-04-02的Section 232公告对品牌/专利药征收100%关税：获批本土化计划的企业适用20%（2030年升至100%），欧盟、日本、韩国和瑞士产品上限15%、英国10%，同时具备MFN与本土化协议者为0%，仿制药暂免；对附件所列17家大型药企自2026-07-31起生效，其他进口商自2026-09-29起生效。具体合同条款多未公开，其对肿瘤药净价的实际影响仍待观察。
+截至2026.Q4，首轮（IPAY 2026）10个药物的谈判价格已于2026-01-01生效，其中肿瘤药为Imbruvica；第二轮（IPAY 2027）15个药物的谈判价格于2025年11月下旬公布，CMS估计较上年净支出节省约44%（约120亿美元），其中肿瘤药为Xtandi（30天用量7,004美元，2024年标价13,480美元）、Ibrance（7,871美元，标价15,741美元）、Pomalyst（8,650美元，标价21,744美元）和Calquence（8,600美元，标价14,228美元），将于2027-01-01生效——Astellas已在FY2026指引中计入Xtandi自2027年起的IRA降价与同年美国独占期到期，预计Xtandi收入下降约5%。CMS于2026-01-27公布第三轮（IPAY 2028）15个药物，首次纳入Part B（医院给药）药物（Botox、Cimzia、Entyvio、Orencia）；肿瘤药为Erleada、Kisqali、Lenvima和Verzenio（均为Part D口服药），Keytruda与Opdivo未入选，另有Tradjenta进入首次再谈判。2026-11-23，CMS公布第三轮谈判结果：13个药物获得谈判价格（Botox据报道因法院裁决未纳入），按2025年支出估算净节省约92亿美元（约45%；计入Part D制造商折扣计划后约55亿美元、33%），2028-01-01生效。四个肿瘤药的30天谈判价为Erleada 7,004美元（2025年标价14,253美元，−51%）、Lenvima 12,985美元（23,878美元，−46%）、Kisqali 8,650美元（15,120美元，−43%）和Verzenio 8,650美元（15,423美元，−44%）；Erleada与上一轮Xtandi谈判价相同、Kisqali与Verzenio彼此相同，同类口服肿瘤药的Medicare价格趋于一致。PD-1/PD-L1等高支出静脉生物药虽暂未入选，但Part B已进入谈判框架，这也是Merck和BMS加速推广皮下剂型和下一代分子的原因之一。此外，美国政府以最惠国（Most-Favored-Nation，**MFN**）定价和Section 232进口关税为杠杆推动定价协议：Pfizer于2025-09-30率先签约（各州Medicaid获MFN价格、新药按MFN定价、通过TrumpRx直售，换取3年关税宽限并承诺新增700亿美元美国研发与资本投入），AstraZeneca、EMD Serono、Eli Lilly、Novo Nordisk随后跟进，2025-12-19又有Amgen、BMS、Boehringer Ingelheim、Genentech、Gilead、GSK、Merck、Novartis和Sanofi九家签约；至2026-09，白宫称签署MFN协议的药企已达26家、覆盖约89%的品牌药市场，各州Medicaid均适用MFN价格。2026-04-02的Section 232公告对品牌/专利药征收100%关税：获批本土化计划的企业适用20%（2030年升至100%），欧盟、日本、韩国和瑞士产品上限15%、英国10%，同时具备MFN与本土化协议者为0%，仿制药暂免；对附件所列17家大型药企自2026-07-31起生效，其他进口商自2026-09-29起生效。具体合同条款多未公开，其对肿瘤药净价的实际影响仍待观察；2026-11-13至2026-12-03期间未检索到针对Section 232药品关税或MFN协议的新调整。
 
-中国NRDL通过谈判大幅降价换取医保覆盖，能够迅速扩大患者可及性并塑造销量，但也压低单品利润和本土价格锚点。出海公司必须管理中国低价对全球参考定价的影响。市场准入不再是上市后的商业活动，而应在III期设计时就考虑终点、对照、亚组和健康经济学证据。
+中国NRDL通过谈判大幅降价换取医保覆盖，能够迅速扩大患者可及性并塑造销量，但也压低单品利润和本土价格锚点。2026-11-14，国家医保局公布2026年版国家医保药品目录与第二版商保创新药目录：基本目录新增107种药品（其中1类新药51个，创历史新高）、调出34种，2027-01-01起执行；肿瘤领域新增包括百利天恒的EGFR×HER3双抗ADC伦康依隆妥单抗（iza-bren）和百济神州的BCL-2抑制剂索托克拉（sonrotoclax），药明巨诺原价超百万元的CD19 CAR-T瑞基奥仑赛（relma-cel）经“双目录衔接”由2025年商保目录转入基本医保，成为首个进入基本医保的CAR-T；商保创新药目录新增12种、总数达28种，纳入全球首个实体瘤CAR-T舒瑞基奥仑赛（satri-cel）。出海公司必须管理中国低价对全球参考定价的影响。市场准入不再是上市后的商业活动，而应在III期设计时就考虑终点、对照、亚组和健康经济学证据。
 
 ### 表15-4：主要CAR-T/细胞治疗定价与覆盖挑战
 
@@ -232,7 +236,7 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 | Xtandi | AR小分子 | IPAY 2027谈判价7,004美元/30天（标价13,480），2027年生效且同年美国LOE | 生命周期和新适应症 | Medicare负担下降 |
 | Ibrance | CDK4/6小分子 | IPAY 2027谈判价7,871美元/30天（标价15,741）；2025年销售−6% | 竞争性折扣 | 可及性改善但创新回报争议 |
 | Pomalyst/Calquence | IMiD/BTK小分子 | IPAY 2027谈判价分别为8,650和8,600美元/30天 | 下一代CELMoD/固定疗程组合 | Medicare自付下降 |
-| Erleada/Kisqali/Verzenio/Lenvima | 口服小分子 | 入选IPAY 2028（2026-01公布），价格2028年生效 | 加速早期适应症与组合 | Medicare自付下降 |
+| Erleada/Kisqali/Verzenio/Lenvima | 口服小分子 | IPAY 2028谈判价（2026-11-23公布）：30天7,004/8,650/8,650/12,985美元，较2025年标价降43%–51%，2028-01-01生效 | 加速早期适应症与组合 | Medicare自付下降 |
 | PARP抑制剂 | 口服小分子 | 9年窗口争议 | 精准亚组和组合 | 检测与支付绑定 |
 | PD-1/PD-L1抗体 | 生物制品 | IPAY 2028起Part B纳入谈判，但Keytruda、Opdivo未入选首批 | 皮下制剂和新组合 | 长期可能降价 |
 | ADC | 生物制品/复杂制剂 | 高价但生物窗口较长 | 多适应症快速扩张 | 支付方要求OS/PFS强证据 |
@@ -241,7 +245,7 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 
 > **临床/研究亮点：** **NRDL显示“降价换覆盖”可改变市场曲线。**在中国，创新肿瘤药进入医保后常以大幅降价换取快速放量；对企业而言，这要求用全球价格、产能和适应症顺序平衡中国可及性与国际参考定价风险。
 
-## 15.6 2025下半年—2026年关键进展（截至2026-11-12）
+## 15.6 2025下半年—2026年关键进展（截至2026-12-03）
 
 2025年下半年至2026年，肿瘤药市场在总量上继续扩张，但内部结构剧烈分化：PD-1、CD38和CDK4/6等大品种仍在增长，Revlimid、Ibrance、Imbruvica等成熟品种在仿制药、IRA和下一代竞争下加速下滑；交易端则以数十亿美元级平台并购和高首付授权为主。下表汇总关键市场、交易与政策事件；财务数据取自2026年初各公司年报，交易与政策条目已对照公司公告、CMS/白宫文件或主流行业媒体核实。
 
@@ -280,6 +284,12 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 | 2026-09 | Telix宣布收购ITM（首付约16.5亿美元） | 并购 | 177Lu-SSTR治疗资产 |
 | 2026-10-19 | Roche与翰森第二项ADC合作（首付4亿美元，里程碑超150亿美元） | 授权 | 中国ADC平台授权 |
 | 2026 | IQVIA（Global Medicine Use Trends 2026，经行业媒体转引）：2025年全球癌症药物支出约2910亿美元，2030年预计约4670亿美元 | 市场 | 增长中枢继续上移 |
+| 2026-11-14 | 国家医保局公布2026年版国家医保目录（新增107种，含51个1类新药）与商保创新药目录（新增12种，共28种） | 政策（中国） | 瑞基奥仑赛成首个进入基本医保的CAR-T；satri-cel入商保目录；2027-01-01执行 |
+| 2026-11-15 | Summit公告ivonescimab美国BLA（EGFR突变NSCLC）收到FDA CRL | 监管/交易估值 | 无OS获益；PD-(L)1×VEGF授权资产估值受考验 |
+| 2026-11-16 | Eli Lilly宣布以至多15亿美元收购Calytrix Bio | 并购 | 突变CALR抗体（临床前），MPN；Lilly继Ajax后第二笔MPN并购 |
+| 2026-11-17 | Isomorphic Labs完成50亿美元C轮融资，2026-11-19与Merck达成肿瘤AI药物发现合作 | 融资/合作 | 合作条款未披露 |
+| 2026-11-23 | CMS公布IPAY 2028谈判价格：13个药物，估算净节省约92亿美元（约45%） | 政策 | Erleada、Kisqali、Verzenio、Lenvima降43%–51%；2028-01-01生效 |
+| 2026-11-25 | Bayer以1.5亿美元首付（里程碑至多31亿美元）获得翰森HS-20122大中华区以外权利 | 授权 | EGFR×c-Met双抗ADC（I期）；待反垄断审批 |
 
 第一，市场集中度极高。Keytruda、Darzalex和Opdivo三药2025年合计约561亿美元；按IQVIA口径，Keytruda与Opdivo两个PD-1合计约占2025年全球肿瘤药支出的10%（公司净销售与行业支出口径不同，只能作量级参考）。IQVIA已提示PD-1/PD-L1生物类似药将在2028–2029年拖慢整体增速，这意味着2028年前后行业增长将更多依赖ADC、双抗、细胞治疗和放射性药物等新模式补位。
 
@@ -288,6 +298,8 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 第三，交易与政策共同重塑商业模式。并购从“百亿美元级公司收购”转向“数十亿美元级平台补强”（2025H2–2026年规模最大的肿瘤并购为GSK–Nuvalent约106亿美元，其次Sanofi–Blueprint、Genmab–Merus、Curium–Lantheus和Gilead–Arcellx均在约78–95亿美元区间），授权则以高首付锁定PD-(L)1×VEGF等下一代骨架；美国政策端从IRA谈判扩展到MFN定价、Section 232关税与本土投资承诺，Part B药物自IPAY 2028起纳入谈判（首批未含PD-1）。对企业而言，皮下剂型、早期适应症、美国本土产能和全球定价一致性正在成为与临床数据同等重要的资产属性。
 
 > **临床/研究亮点：** **Revlimid −49%与Xtandi见顶：小分子的“LOE+IRA”双重压力。**Revlimid在仿制药全面进入后一年内销售近乎减半；Xtandi在IRA谈判价格与美国独占期到期同年（2027）叠加前即进入下降指引。肿瘤小分子的商业寿命正在被压缩，企业更倾向于在上市早期即同步推进多适应症和下一代分子。
+
+**2026-11-13至2026-12-03增补：**本窗口最重要的变化来自支付与监管端：CMS于2026-11-23公布IPAY 2028谈判价格，四个肿瘤口服药较2025年标价降43%–51%，并与上一轮同类药价格对齐，进一步压缩小分子在上市9年后的定价空间；中国2026年版医保目录与商保创新药目录（2026-11-14）则首次让CAR-T进入基本医保，显示“商保先行、基本医保承接”的双目录路径开始运转。交易端以中小规模为主：Eli Lilly以至多15亿美元收购临床前MPN抗体公司Calytrix，Bayer以1.5亿美元首付引进翰森HS-20122，加上窗口前夕Boehringer–中国生物制药（约70亿美元总额）合作，中国早期ADC/TCE资产继续以“低首付、高里程碑”结构出海（媒体统计截至11月中旬中国年内对外授权总额已约1300亿美元）。ivonescimab美国BLA收到CRL则提醒，PD-(L)1×VEGF高首付交易的回报取决于全球OS证据。待观察：Telix股东大会（2026-12-01）表决ITM交易的结果及交割、Curium–Lantheus（预计2027上半年完成）、anito-cel PDUFA（2026-12-23）以及IPAY 2029药物名单（按惯例于2027年初公布）。
 
 ## 主要参考来源
 
@@ -346,8 +358,26 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 - PharmaVoice. Biotech venture capital funding, first half of 2026. 2026. [News](https://www.pharmavoice.com/news/biotech-venture-capital-funding-2026-first-half/825084/)
 - BioPharma Dive. Cancer and immune disease biotechs in 2026 venture funding and IPOs. 2026. [News](https://biopharmadive.com/news/cancer-immune-venture-funding-2026/824250)
 - Bristol Myers Squibb (via Rivkin summary). FY2025 product revenues (Yervoy, Pomalyst). 2026. [Summary](https://rivkin.com.au/?p=35009)
+- Centers for Medicare & Medicaid Services. Medicare Drug Price Negotiation Program: third cycle fact sheet. 2026. [CMS](https://www.cms.gov/files/document/fact-sheet-medicare-drug-price-negotiation-third-cycle.pdf)
+- pharmaphorum. Medicare eyes $9.2bn savings from third negotiation round. 2026. [News](https://pharmaphorum.com/news/medicare-eyes-92bn-savings-third-negotiation-round)
+- Becker's Hospital Review. CMS cuts Medicare prices on 13 costly drugs: 8 things to know. 2026. [News](https://www.beckershospitalreview.com/pharmacy/cms-cuts-medicare-prices-on-13-costly-drugs-8-things-to-know/)
+- Chain Drug Review. CMS sets lower Medicare drug prices for 2028. 2026. [News](https://chaindrugreview.com/cms-sets-lower-medicare-drug-prices-for-2028/)
+- DistilINFO. CMS announces lower Medicare drug prices for 2028. 2026. [News](https://distilinfo.com/2026/11/25/cms-medicare-drug-price-negotiation/)
+- Medical Daily. Medicare's 2028 negotiated prices include an 84% cut for Trulicity—but Botox was left out after a court ruling. 2026. [News](https://www.medicaldaily.com/medicare-2028-negotiated-prices-13-drugs-trulicity-481695)
+- The White House. President Trump extends Most Favored Nation drug pricing to every Medicaid program in America. 2026. [White House](https://www.whitehouse.gov/releases/2026/09/president-trump-extends-most-favored-nation-pricing-to-every-medicaid-program-in-america/)
+- 光明网. 2026年版国家基本医保药品目录发布 新增107种药品. 2026. [News](https://m.gmw.cn/2026-11/14/content_1304586055.htm)
+- 东方财富网. 百万一针抗癌药历史性进医保！51款一类创新药入医保创新高，双目录衔接打通. 2026. [News](https://finance.eastmoney.com/a/202611143931356922.html)
+- 凤凰网科技. 2026商保创新药目录扩容至28种，全球首个实体瘤CAR-T与中国首个血友病基因治疗药入选. 2026. [News](https://tech.ifeng.com/c/8y2ez0GRCU4)
+- STAT. FDA rejects ivonescimab lung cancer treatment from Summit Therapeutics. 2026. [News](https://statnews.com/2026/11/15/fda-rejects-ivonescimab-lung-cancer-treatment-summit-therapeutics)
+- Fierce Biotech. Lilly secures another myelofibrosis option via $1.5B deal for JPM-founded Calytrix. 2026. [News](https://www.fiercebiotech.com/biotech/lilly-secures-another-myelofibrosis-option-15b-deal-jpm-founded-calytrix)
+- Fierce Biotech. Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC. 2026. [News](https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc)
+- pharmaphorum. Bayer taps Hansoh for cancer ADC in $3.25bn deal. 2026. [News](https://pharmaphorum.com/news/bayer-taps-hansoh-cancer-adc-325bn-deal)
+- BioPharm International. Boehringer Ingelheim licenses six preclinical ADC and T-cell engager programs from SBP Group in deal worth up to $7 billion. 2026. [News](https://www.biopharminternational.com/view/boehringer-ingelheim-licenses-six-preclinical-adc-and-t-cell-engager-programs-from-sbp-group-in-deal-worth-up-to-7-billion)
+- 同花顺财经. 成本效率优势下，创新药出海“狂飙”持续，今年对外技术授权已达1300亿美元. 2026. [News](https://news.10jqka.com.cn/20261118/c681941185.shtml)
+- Fierce Biotech. Isomorphic adds Merck to AI drug discovery roster days after $5B raise. 2026. [News](https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise)
+- Telix Pharmaceuticals. Notice of general meeting (Form 6-K). 2026. [SEC](https://www.sec.gov/Archives/edgar/data/0002007191/000162828026068291/a20261030tlxnoticeofgene.htm)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

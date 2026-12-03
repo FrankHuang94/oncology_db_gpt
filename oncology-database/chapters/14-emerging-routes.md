@@ -1,6 +1,6 @@
 # 第14章：前沿探索路线
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -199,9 +199,9 @@ cGAS感知胞质DNA并生成cGAMP，激活STING–TBK1–IRF3和I型干扰素，
 
 > **临床/研究亮点：** **FT516/FT596是平台与产品分离的案例。**iPSC可建立均一主细胞库并进行多重工程，但Fate后续停止这些项目，说明可规模化制造仍需匹配持久临床效力、资本和合作战略。
 
-## 14.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 14.7 2025下半年—2026年关键进展（截至2026-12-03）
 
-本节汇总2025-07-01至2026-11-12期间与本章路线相关、且已由FDA公告、公司披露或可靠报道核实的事件。合成致死与表观遗传路线在这一时期的主要变化来自已上市机制的“前移”和“扩展”，而不是全新靶点获批；早期合成致死项目、AI药物发现和NK细胞平台则以失败、收缩和转向为主。
+本节汇总2025-07-01至2026-11-12期间（2026-11-13至2026-12-03的增量列于表末及本节末段）与本章路线相关、且已由FDA公告、公司披露或可靠报道核实的事件。合成致死与表观遗传路线在这一时期的主要变化来自已上市机制的“前移”和“扩展”，而不是全新靶点获批；早期合成致死项目、AI药物发现和NK细胞平台则以失败、收缩和转向为主。
 
 ### 表14-6：2025下半年—2026年前沿路线关键事件
 
@@ -221,6 +221,8 @@ cGAS感知胞质DNA并生成cGAMP，激活STING–TBK1–IRF3和I型干扰素，
 | 2026（ASCO/ESMO） | Vopimetostat+daraxonrasib在MTAP缺失胰腺癌小样本ORR约82%–92% | MTA协同PRMT5 | 计划一线随机III期 |
 | 2026-10-26 | Talazoparib+enzalutamide扩展至HRRm mCSPC | 合成致死/PARP | TALAPRO-3 rPFS HR 0.48；≥3级贫血51% |
 | 2026-10-27 | Artiva停止AlloNK（AB-101）开发 | NK细胞 | 取消计划中的类风湿关节炎III期，裁员约94% |
+| 2026-11-17 | Isomorphic Labs宣布50亿美元C轮融资（Greenoaks、Sequoia共同领投，Alphabet继续参与） | AI药物发现 | 截至11月中旬仍未宣布首个临床试验或候选分子 |
+| 2026-11-19 | Isomorphic Labs与Merck就一个未披露肿瘤靶点达成小分子AI设计合作 | AI药物发现 | Isomorphic以IsoDDE引擎结合Merck专有数据设计分子，Merck负责后续临床前、临床与商业化；金额未披露 |
 
 > **临床/研究亮点：** **AMPLITUDE说明“亚组决定标签”。**试验在HRR突变mCSPC总体人群中达到rPFS主要终点，但FDA只批准了BRCA2突变人群，依据是探索性BRCA2亚组的更大获益（HR 0.46）。合成致死药物的监管单位已从“HRR阳性”细化到具体基因，伴随诊断和基因层面的效应量越来越决定适应症边界。
 
@@ -228,7 +230,9 @@ cGAS感知胞质DNA并生成cGAMP，激活STING–TBK1–IRF3和I型干扰素，
 
 **Menin抑制剂完成“KMT2A到NPM1”的扩展。**两种口服menin抑制剂在一年内都获得R/R NPM1突变AML适应症，单药CR+CRh约21%–23%，缓解持续时间约4.5–5个月，说明单药更适合作为桥接或组合基础。下一步是与强化疗、低甲基化药物或venetoclax组合进入前线，同时监测MEN1耐药突变和分化综合征。
 
-**早期合成致死、AI和NK平台：从扩张转向收缩。**ATR抑制剂在LATIFY中未能把复制压力假说转化为OS获益，Repare被收购、资产分拆转让；WRN抑制剂单药ORR约14%，更可能以组合形式推进；MTA协同PRMT5是这一时期最受关注的新合成致死路线，但关键证据来自与RAS(ON)抑制剂联合的小样本。AI药物发现以上市融资和管线削减为主要事件，NK平台则普遍转向自身免疫或停止项目。仍待核实的事项包括：AMG 193、BMS-986504和AZD3470的最新数据、saruparib III期读出时间、KAT6抑制剂等新表观遗传靶点进展，以及Isomorphic Labs首例人体给药时间 [待核实]。
+**早期合成致死、AI和NK平台：从扩张转向收缩。**ATR抑制剂在LATIFY中未能把复制压力假说转化为OS获益，Repare被收购、资产分拆转让；WRN抑制剂单药ORR约14%，更可能以组合形式推进；MTA协同PRMT5是这一时期最受关注的新合成致死路线，但关键证据来自与RAS(ON)抑制剂联合的小样本。AI药物发现以上市融资和管线削减为主要事件，NK平台则普遍转向自身免疫或停止项目。仍待核实的事项包括：AMG 193、BMS-986504和AZD3470的最新数据、saruparib III期读出时间、KAT6抑制剂等新表观遗传靶点进展，[待核实]；Isomorphic Labs截至2026-11中旬仍未宣布首个临床试验（公司此前把目标定在2026年底）。
+
+**2026-11-13至2026-12-03增补：**本窗口内本章路线没有新的FDA批准或关键III期读出，最主要的事件来自AI药物发现的资本与合作：Isomorphic Labs于2026-11-17宣布50亿美元C轮融资，两天后与Merck就一个肿瘤靶点达成AI小分子设计合作，说明大型药企愿意为数据与设计引擎付费，但该公司仍无临床分子，“AI设计药物”的临床生产率尚待首批人体数据检验。合成致死（PARP1选择性、WRN、MTA协同PRMT5）、表观遗传与NK细胞平台在窗口内未检索到决定性新数据或交易。待观察：ASH 2026年会（12月）上menin抑制剂与venetoclax/低甲基化药物或FLT3抑制剂的前线组合数据（摘要已于11月初公开，属摘要级证据），vopimetostat在MTAP缺失胰腺癌的关键/随机研究启动，以及Isomorphic能否兑现2026年底进入临床的目标。
 
 ## 主要参考来源
 
@@ -261,8 +265,12 @@ cGAS感知胞质DNA并生成cGAMP，激活STING–TBK1–IRF3和I型干扰素，
 - Fierce Biotech. Nkarta continues pivot to autoimmune by shelving lymphoma program for CAR NK candidate. [News](https://www.fiercebiotech.com/biotech/nkartas-continues-pivot-autoimmune-disease-shelving-lymphoma-program-car-nk-candidate)
 - Fate Therapeutics. FT819 Phase 2 RECLAIM-LN trial initiation. 2026. [Press release](https://fatetherapeuticsinc.gcs-web.com/node/14641)
 - Artiva Biotherapeutics. Strategic update and discontinuation of AlloNK development. 2026. [Press release](https://finviz.com/news/408610/artiva-biotherapeutics-announces-strategic-update-and-discontinues-development-of-allonk)
+- HPCwire/AIwire. Isomorphic Labs announces $5B Series C funding. 2026. [News](https://www.hpcwire.com/aiwire/2026/11/17/isomorphic-labs-announces-5b-series-c-funding/)
+- Fierce Biotech. Isomorphic adds Merck to AI drug discovery roster days after $5B raise. 2026. [News](https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise)
+- Drug Discovery & Development. Isomorphic Labs adds Merck as an oncology partner after $5 billion raise. 2026. [News](https://www.drugdiscoverytrends.com/isomorphic-labs-adds-merck-as-an-oncology-partner-after-5-billion-raise/)
+- XenoSpectrum. Isomorphic Labs Series C and clinical timeline. 2026. [News](https://xenospectrum.com/en/isomorphic-labs-series-c-clinical/)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

@@ -1,21 +1,27 @@
 # FDA批准记录
 
-本表整理代表性 FDA 肿瘤学批准与标签变化记录，包括日期、产品、通用名、公司、治疗模式、适应症、审批路径和关键试验。2026.Q4 更新补充了 2025-07-01 至 2026-11-12 的批准决定（新分子、重大新适应症、加速批准转常规、新剂型），并修正了既有占位记录；完整季度清单与CRL/撤回事件见[第13章](../chapters/13-fda-policy.md)。
+本表整理代表性 FDA 肿瘤学批准与标签变化记录，包括日期、产品、通用名、公司、治疗模式、适应症、审批路径和关键试验。2026.Q4 更新补充了 2025-07-01 至 2026-11-12 的批准决定（新分子、重大新适应症、加速批准转常规、新剂型），并修正了既有占位记录；2026.Q4.1 增量更新补充了 2026-11-13 至 2026-12-03 的批准决定，并补录上一版遗漏的 2026-11-10 pimicotinib 批准；完整季度清单与CRL/撤回事件见[第13章](../chapters/13-fda-policy.md)。
 
 ## 元数据
 
 | 字段 | 值 |
 | --- | --- |
-| version | 2026.Q4 |
-| cutoff | 2026-11-12 |
+| version | 2026.Q4.1 |
+| cutoff | 2026-12-03 |
 | source | FDA Oncology Approval Notifications and Drugs@FDA |
 | source_url | https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications |
 | disclaimer | 本表记录代表性批准事件，不替代完整处方信息。 |
 
-## 数据表（共 137 条）
+## 数据表（共 143 条）
 
 | ID | 日期 | 产品 | 通用名 | 公司 | 治疗模式 | 适应症 | 审批路径 | 关键试验 | 章节 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-ekitna | 2026-11-24 | Ekitna | bezuclastinib | Cogent Biosciences | KIT inhibitor | 联合舒尼替尼治疗既往接受伊马替尼的晚期胃肠道间质瘤（GIST） | Traditional | PEAK | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| 2026-wilserdly-lidera | 2026-11-23 | Wilserdly | giredestrant | Genentech/Roche | Oral SERD | 中高复发风险ER+/HER2− I–III期早期乳腺癌术后辅助单药（不要求ESR1突变） | Indication expansion | lidERA | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| 2026-nelkarmi | 2026-11-17 | Nelkarmi | neladalkib | Nuvalent (GSK) | ALK TKI | 既往ALK TKI治疗（alectinib经治或≥2种ALK TKI经治）的ALK阳性局部晚期/转移性NSCLC | Accelerated | ALKOVE-1 | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| 2026-wilserdly-evera | 2026-11-16 | Wilserdly | giredestrant | Genentech/Roche | Oral SERD + mTOR inhibitor | 联合依维莫司治疗内分泌治疗后复发/进展的ESR1突变ER+/HER2−局部晚期或转移性乳腺癌（同步批准FoundationOne Liquid CDx） | Traditional | evERA | [06-targeted-therapy.md](../chapters/06-targeted-therapy.md) |
+| 2026-imfinzi-padcev-mibc | 2026-11-13 | Imfinzi + Padcev | durvalumab + enfortumab vedotin-ejfv | AstraZeneca；Astellas/Pfizer | PD-L1 antibody + Nectin-4 ADC | 不适合或拒绝顺铂化疗的MIBC：新辅助durvalumab+EV→根治性膀胱切除→辅助durvalumab | Indication expansion | VOLGA (NCT04960709) | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |
+| 2026-pimjetmi | 2026-11-10 | Pimjetmi | pimicotinib | EMD Serono（Merck KGaA；授权自Abbisko） | CSF1R inhibitor | 手术可能导致功能恶化或严重并发症的症状性腱鞘巨细胞瘤（TGCT） | Traditional | MANEUVER | [10-tumor-microenv.md](../chapters/10-tumor-microenv.md) |
 | 2026-rybrevant-faspro-hnscc | 2026-11-05 | Rybrevant Faspro | amivantamab and hyaluronidase-lpuj | Janssen | Subcutaneous EGFR×MET bispecific | 铂类及抗PD-(L)1后进展的复发/转移HNSCC（不含HPV相关口咽鳞癌） | Accelerated | OrigAMI-4 | [05-bispecific.md](../chapters/05-bispecific.md) |
 | 2026-talzenna-mcspc | 2026-10-26 | Talzenna + Xtandi | talazoparib + enzalutamide | Pfizer | PARP inhibitor + ARPI | HRR基因突变的转移性去势敏感前列腺癌 | Indication expansion | TALAPRO-3 | [14-emerging-routes.md](../chapters/14-emerging-routes.md) |
 | 2026-jemperli-rectal | 2026-10-19 | Jemperli | dostarlimab-gxly | GSK | PD-1 antibody | 初治II–III期dMMR/MSI-H局部晚期直肠癌 | Accelerated | AZUR-1 | [02-immunotherapy.md](../chapters/02-immunotherapy.md) |

@@ -1,6 +1,6 @@
 # 第11章：新抗原与个性化癌症疫苗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -111,7 +111,7 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 
 共享热点突变处于TAA与私人新抗原之间，例如*KRAS* G12D、*TP53* R175H和*PIK3CA*热点既是肿瘤特异，又在多名患者复现。但每个肽仍受特定HLA限制，实际覆盖率是突变频率×HLA频率×表达/呈递概率。仓储式疫苗可显著缩短TAT，代价是抗原数量和人群覆盖有限。
 
-2026年共享抗原路线出现两个重要的阴性读出。Elicio的ELI-002 7P（针对七种KRAS热点肽的两亲性疫苗）在切除后胰腺癌辅助治疗的II期AMPLIFY-7P（n=144，24个美国中心）未达到预设的意向治疗人群无病生存主要终点（2026-06-15）；事后分析显示R0完全切除亚组HR为0.65（p=0.048，中位DFS 23.8对12.8个月，n=121），且突变KRAS特异T细胞反应与DFS强相关（HR 0.22，p<0.0001，n=90），但试验组中R1切除（预后更差）比例为19%对10%，存在基线失衡。公司据此把注册性III期限定在R0人群并增加给药。IO Biotech的IO102-IO103（靶向IDO与PD-L1的免疫调节肽疫苗）联合pembrolizumab的III期研究中位PFS为19.4个月对11.0个月，HR 0.77、p=0.0558，以极小差距未达统计学显著；FDA此后建议不要提交BLA，公司于2026-01-21宣布评估包括合并、资产出售或清算在内的战略方案并大幅裁员，有报道称最终进入清算`[待核实]`。这两个案例共同说明：共享抗原疫苗的“临床有意义但统计不显著”结果在当前监管环境下不足以支持批准，而事后亚组只能用于设计下一项研究。
+2026年共享抗原路线出现两个重要的阴性读出。Elicio的ELI-002 7P（针对七种KRAS热点肽的两亲性疫苗）在切除后胰腺癌辅助治疗的II期AMPLIFY-7P（n=144，24个美国中心）未达到预设的意向治疗人群无病生存主要终点（2026-06-15）；事后分析显示R0完全切除亚组HR为0.65（p=0.048，中位DFS 23.8对12.8个月，n=121），且突变KRAS特异T细胞反应与DFS强相关（HR 0.22，p<0.0001，n=90），但试验组中R1切除（预后更差）比例为19%对10%，存在基线失衡。公司据此把注册性III期限定在R0人群并增加给药。IO Biotech的IO102-IO103（靶向IDO与PD-L1的免疫调节肽疫苗）联合pembrolizumab的III期研究中位PFS为19.4个月对11.0个月，HR 0.77、p=0.0558，以极小差距未达统计学显著；FDA此后建议不要提交BLA，公司于2026-01-21宣布评估包括合并、资产出售或清算在内的战略方案并大幅裁员，随后于2026-03-31停止运营，并向美国特拉华州破产法院申请第7章清算。这两个案例共同说明：共享抗原疫苗的“临床有意义但统计不显著”结果在当前监管环境下不足以支持批准，而事后亚组只能用于设计下一项研究。
 
 ### 表11-3：共享肿瘤抗原与疫苗开发状态
 
@@ -158,7 +158,7 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 | Geneos | 个体化DNA | GNOS-PV02 | Pembrolizumab | I/II期 | DNA+电穿孔 |
 | Evaxion | AI设计疫苗 | EVX-01 | Pembrolizumab | II期（两年数据已读出，三年数据待公布） | 预测平台；ORR 12/16，81%–86%靶点诱导T细胞反应 |
 | Elicio Therapeutics | 两亲性共享热点疫苗 | ELI-002 7P | 术后辅助 | II期未达主要终点，计划III期 | 淋巴结靶向；限定R0人群 |
-| IO Biotech | 免疫调节肽疫苗 | IO102-IO103 | Pembrolizumab | III期PFS未达显著；公司进入战略方案评估 | 靶向IDO/PD-L1而非肿瘤抗原 |
+| IO Biotech | 免疫调节肽疫苗 | IO102-IO103 | Pembrolizumab | III期PFS未达显著；公司2026-03-31申请第7章清算 | 靶向IDO/PD-L1而非肿瘤抗原 |
 | ISA Pharmaceuticals | 合成长肽 | ISA101b | ICI | II期 | HPV共享抗原 |
 | Ultimovacs | 端粒酶肽 | UV1 | ICI | II期；结果混合 | 现货共享抗原 |
 | NCI | 个体化肽/T细胞 | 多项学术研究 | ICI/TIL | 探索 | 机制深度 |
@@ -166,11 +166,11 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 
 > **临床/研究亮点：** **胰腺癌研究证明“冷肿瘤”也能被个体化疫苗启动。**16名接种患者中8名产生高强度新生T细胞反应，并可持续多年；但非随机、小样本和多组件治疗要求后续研究确认临床因果。
 
-## 11.6 2025下半年—2026年关键进展（截至2026-11-12）
+## 11.6 2025下半年—2026年关键进展（截至2026-12-03）
 
 这一年半是新抗原疫苗领域“第一次分层”的时期：个体化mRNA加检查点阻断在切除后黑色素瘤中取得首个III期阳性结果，而疫苗单药、共享抗原肽疫苗和部分HPV疫苗路线相继出现阴性或终止。阳性与阴性同时出现，恰好让“疫苗在什么条件下有效”这一问题变得可回答。下表汇总可核实的关键事件。
 
-### 表11-5：新抗原与癌症疫苗关键进展（2025-07至2026-11）
+### 表11-5：新抗原与癌症疫苗关键进展（2025-07至2026-12）
 
 **十项可核实的临床与公司事件**
 
@@ -178,7 +178,7 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 | --- | --- | --- | --- |
 | 2025下半年 | FDA建议IO Biotech不要就IO102-IO103提交BLA | 监管 | III期中位PFS 19.4对11.0个月，HR 0.77、p=0.0558，差距极小仍不足以支持批准 |
 | 2025-09 ESMO | EVX-01两年II期数据：16例中12例客观缓解、4例完全缓解 | 临床 | 应答者中92%在两年时仍在缓解；81%靶点诱导特异T细胞反应（公司口径，小样本） |
-| 2026-01-21 | IO Biotech宣布评估合并、资产出售或清算等战略方案并裁员 | 公司 | 后续有清算报道，需核实；提示单一资产疫苗公司的脆弱性 |
+| 2026-01-21 | IO Biotech宣布评估合并、资产出售或清算等战略方案并裁员 | 公司 | 2026-03-31停止运营并申请第7章清算；提示单一资产疫苗公司的脆弱性 |
 | 2026-01 | FDA授予BNT113（HPV16靶向mRNA疫苗）快速通道资格 | 监管 | 依据AHEAD-MERIT早期数据 |
 | 2026-06 ASCO / JCO | KEYNOTE-942五年随访：RFS HR 0.510、DMFS HR 0.411 | 临床 | 中位随访60.3个月；OS HR 0.471但不显著；分析为描述性 |
 | 2026-06-15 | ELI-002 7P的II期AMPLIFY-7P未达ITT人群DFS主要终点 | 临床 | R0事后亚组HR 0.65（p=0.048）；计划限定R0人群开展III期 |
@@ -192,6 +192,8 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 与此同时的多项阴性结果划出了适用边界。autogene cevumeran在ctDNA阳性结直肠癌以单药对比观察被终止（总生存数值失衡）；ELI-002 7P在胰腺癌辅助治疗未达ITT主要终点；IO102-IO103以p=0.0558之差未达显著并直接导致公司进入战略处置；BNT113未达PFS共同主要终点。把这些与INTerpath-001并列可以看出三个共同点：阳性结果都带ICI背景、都在肿瘤负荷极低的术后窗口、且都以复发而非缓解为终点。反之，疫苗单药、晚期高负荷或仅以免疫调节（而非肿瘤抗原）为机制的设计，到目前为止尚未产生阳性III期。
 
 对新抗原选择与平台研发的含义是：下一阶段的竞争点不再是“能否诱导T细胞反应”（多个平台均已证明，EVX-01报告81%–86%的靶点可诱导反应），而是“诱导的克隆能否在ICI背景下清除微小残留病”。这要求把ctDNA动力学、克隆性筛选和给药时序一起纳入试验设计；INTerpath-001预设的“6个月后”敏感性分析（HR 0.42）就提示免疫建立需要时间，早期复发事件会稀释观察到的效应。这类设计细节在阅读后续读出时比单一HR更值得关注。
+
+**2026-11-13至2026-12-03增补：**窗口期内新抗原与癌症疫苗领域没有决定性的新读出或监管决定。INTerpath-001全文已于2026-11-11发表于《新英格兰医学杂志》；Merck与Moderna仍以2026年底前向FDA提交intismeran autogene的BLA为目标，截至2026-12-03未见提交或受理公告，Moderna首席执行官公开表示预期2027年获批。下一观察点是该BLA的提交与受理、ESMO免疫肿瘤大会（2026-12-14至16）以及AHEAD-MERIT以总生存为共同主要终点的后续分析。另经补充核实，IO Biotech已于2026-03-31申请第7章清算，IO102-IO103不再由原公司推进。
 
 ## 主要参考来源
 
@@ -210,8 +212,12 @@ WT1、端粒酶hTERT、survivin、MUC1和HER2也被广泛开发。HER2肽疫苗�
 - European Biotechnology. IO Biotech weighs strategic options months after FDA advises against melanoma vaccine filing. 2026. [Press release](https://european-biotechnology.com/latest-news/io-biotech-weighs-strategic-options-months-after-fda-advises-against-melanoma-vaccine-filing/)
 - Evaxion Biotech. Evaxion reports 75% Objective Response Rate in phase 2 trial with AI-designed personalized cancer vaccine EVX-01. 2025. [Press release](https://www.biospace.com/press-releases/evaxion-reports-75-objective-response-rate-in-phase-2-trial-with-ai-designed-personalized-cancer-vaccine-evx-01)
 - ClinicalTrials.gov. IMCODE003: Adjuvant autogene cevumeran plus atezolizumab and mFOLFIRINOX in resected PDAC, NCT05968326. [Registry](https://clinicaltrials.gov/study/NCT05968326)
+- Fierce Biotech. Still reeling from FDA refusal, IO Biotech surrenders to bankruptcy. 2026. [Fierce](https://www.fiercebiotech.com/biotech/after-reeling-fda-refusal-io-biotech-surrenders-bankruptcy)
+- Targeted Oncology. INTerpath-001: Individualized Neoantigen Therapy in Melanoma (feature). 2026. [Targeted Oncology](https://www.targetedonc.com/view/interpath-001-individualized-neoantigen-therapy-melanoma-feature)
+- STAT. Moderna CEO on what's next after intismeran success. 2026. [STAT](https://statnews.com/2026/10/26/biotech-news-moderna-ceo-on-whats-next-after-intismeran-success)
+- Zacks. Can Moderna's First Cancer Therapy Win FDA Approval in 2027? 2026. [Zacks](https://zacks.com/stock/news/3026694/can-moderna-s-first-cancer-therapy-win-fda-approval-in-2027)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

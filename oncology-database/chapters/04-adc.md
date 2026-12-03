@@ -1,6 +1,6 @@
 # 第04章：抗体药物偶联物（ADC）
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -102,7 +102,7 @@ FDA在2024年指南中指出，截至2024年1月已批准11个肿瘤ADC；随后
 | Ado-trastuzumab emtansine / Kadcyla / T-DM1 | HER2 | Trastuzumab/SMCC | DM1/约3.5 | Roche | FDA 2013 | HER2+乳腺癌 | EMILIA/KATHERINE | 肝毒性、血小板减少 | FDA获批 |
 | Inotuzumab ozogamicin / Besponsa | CD22 | IgG4/酸裂解 | Calicheamicin/约6 | Pfizer | FDA 2017 | B细胞前体ALL | INO-VATE | 肝窦阻塞 | FDA获批 |
 | Polatuzumab vedotin / Polivy | CD79b | IgG1/vc-PABC | MMAE/约3.5 | Roche | FDA 2019 | DLBCL | GO29365/POLARIX | 神经病、骨髓抑制 | FDA获批 |
-| Enfortumab vedotin / Padcev / ASG-22ME | Nectin-4 | IgG1/vc-PABC | MMAE/约3.8 | Astellas/Pfizer | FDA 2019 | 晚期尿路上皮癌；不适合顺铂MIBC围手术期（联合帕博利珠单抗） | EV-301/302；KEYNOTE-905/EV-303 | 严重皮肤反应、神经病、高血糖 | FDA获批（2025-11 MIBC扩展） |
+| Enfortumab vedotin / Padcev / ASG-22ME | Nectin-4 | IgG1/vc-PABC | MMAE/约3.8 | Astellas/Pfizer | FDA 2019 | 晚期尿路上皮癌；MIBC围手术期（联合帕博利珠单抗：2025-11不适合顺铂、2026-07扩展至不论顺铂适合性；联合度伐利尤单抗：2026-11不适合或拒绝顺铂） | EV-301/302；KEYNOTE-905/EV-303；KEYNOTE-B15/EV-304；VOLGA | 严重皮肤反应、神经病、高血糖 | FDA获批（2025-11、2026-07、2026-11 MIBC扩展） |
 | Trastuzumab deruxtecan / Enhertu / DS-8201 | HER2 | Trastuzumab样/四肽 | DXd/约8 | Daiichi Sankyo/AZ | FDA 2019 | HER2+（含一线联合帕妥珠单抗、早期新辅助/辅助）及HER2-low乳腺癌、胃癌、肺癌、泛实体瘤 | DESTINY系列（含Breast09/05/11） | ILD/肺炎 | FDA获批（2025-12一线；2026-05早期乳腺癌） |
 | Sacituzumab govitecan / Trodelvy / IMMU-132 | TROP-2 | IgG1/CL2A | SN-38/约7.6 | Gilead | FDA 2020 | TNBC（含一线）、HR+/HER2−乳腺癌 | ASCENT/TROPiCS-02/ASCENT-03/ASCENT-04 | 中性粒细胞减少、腹泻 | FDA获批（2026-06一线TNBC） |
 | Loncastuximab tesirine / Zynlonta / ADCT-402 | CD19 | IgG1/可裂解 | PBD tesirine/约2.3 | ADC Therapeutics | FDA 2021 | 复发/难治LBCL | LOTIS-2，ORR约48% | 水肿、骨髓抑制、肝酶 | FDA获批 |
@@ -113,7 +113,7 @@ FDA在2024年指南中指出，截至2024年1月已批准11个肿瘤ADC；随后
 | Moxetumomab pasudotox / Lumoxiti | CD22 | 抗体片段融合 | PE38毒素/非典型ADC | AstraZeneca | FDA 2018 | 毛细胞白血病 | Study 1053 | 毛细血管渗漏、HUS | 美国停止销售 |
 | Belantamab mafodotin / Blenrep | BCMA | IgG1/不可裂解 | MMAF/约4 | GSK | FDA 2020（AA，2022撤回）；2025重新批准 | ≥2线后RRMM（联合硼替佐米+地塞米松） | DREAMM-2；DREAMM-7 | 角膜/眼表毒性（REMS） | FDA获批（2025-10-23重新批准） |
 | Disitamab vedotin / Aidixi / RC48 | HER2 | Hertuzumab/vc | MMAE/约4 | RemeGen | NMPA 2021 | 胃癌、尿路上皮癌等地区标签 | 中国注册研究 | 神经病、骨髓抑制 | NMPA获批 |
-| Sacituzumab tirumotecan / SKB264 | TROP-2 | IgG1/稳定CL2A样平台 | Topo-I KL610023/约7.4 | Kelun-Biotech/MSD | NMPA 2024 | 晚期TNBC（中国首批）；全球开发含子宫内膜癌 | OptiTROP-Breast01；TroFuse-005 | 骨髓抑制、口腔炎 | NMPA获批；美国BLA优先审评（PDUFA 2027-06-15） |
+| Sacituzumab tirumotecan / SKB264 | TROP-2 | IgG1/稳定CL2A样平台 | Topo-I KL610023/约7.4 | Kelun-Biotech/MSD | NMPA 2024 | 晚期TNBC（中国首批）；全球开发含子宫内膜癌 | OptiTROP-Breast01；TroFuse-005；TroFuse-015（OS阳性，2026-11） | 骨髓抑制、口腔炎 | NMPA获批；美国BLA优先审评（PDUFA 2027-06-15） |
 
 > **临床/研究亮点：** **DESTINY-Breast04重新定义HER2-low。**既往“HER2阴性”中的IHC 1+或IHC 2+/ISH−患者接受T-DXd相对医生选择化疗获得PFS和OS改善。研究证明低表达可作为ADC递送入口，却不意味着HER2-low是与HER2扩增同样稳定、同样可重复的独立生物亚型。
 
@@ -123,7 +123,7 @@ FDA在2024年指南中指出，截至2024年1月已批准11个肿瘤ADC；随后
 
 HER2赛道展示了ADC工程如何改变可治疗人群。Kadcyla使用不可裂解连接子和DM1，适合高HER2表达并在残余病辅助治疗中建立价值；Enhertu使用高DAR、可裂解连接子和膜通透DXd，覆盖HER2-low和部分HER2突变肿瘤，同时要求主动管理ILD。2025-12至2026-05，Enhertu先后依据DESTINY-Breast09（联合帕妥珠单抗一线）、DESTINY-Breast11（新辅助，T-DXd序贯THP）和DESTINY-Breast05（新辅助后残留病灶辅助，头对头优于T-DM1）获FDA批准，HER2+疾病中的T-DXd从晚期二线前移到一线和可治愈阶段，也直接挑战了Kadcyla依据KATHERINE确立的残留病辅助地位。Trastuzumab duocarmazine（SYD985）在III期显示活性但截至2025.Q2未获FDA批准，不能与前两者并列为上市“三雄”。更准确的竞争框架是“已批准标准+区域产品+在研差异化”。
 
-TROP-2赛道中，Trodelvy以SN-38和较高DAR在TNBC、HR+/HER2−乳腺癌建立标签；Datroway使用DXd衍生载荷和较低DAR，毒性中口腔炎和眼表事件更突出。Sacituzumab tirumotecan来自中国平台并进入全球合作。2026年两款TROP-2 ADC同时进入一线TNBC：Datroway依据TROPION-Breast02（2026-05-22）、Trodelvy依据ASCENT-03单药与ASCENT-04联合帕博利珠单抗（2026-06-24）获批，使“能否接受PD-(L)1抑制剂、PD-L1 CPS是否≥10”成为一线TNBC分层关键；sac-TMT则以TroFuse-005在既往铂类和PD-(L)1治疗后的子宫内膜癌取得PFS与OS双阳性，美国BLA获优先审评。Nectin-4方面，Padcev是成熟标杆，联合帕博利珠单抗已改变晚期尿路上皮癌一线，并于2025-11依据KEYNOTE-905/EV-303前移至不适合顺铂MIBC的围手术期；RC88等项目尝试不同载荷和适应症。靶点竞争图需要同时显示临床阶段、项目数和已验证癌种，单看“同靶点数量”会高估拥挤度。
+TROP-2赛道中，Trodelvy以SN-38和较高DAR在TNBC、HR+/HER2−乳腺癌建立标签；Datroway使用DXd衍生载荷和较低DAR，毒性中口腔炎和眼表事件更突出。Sacituzumab tirumotecan来自中国平台并进入全球合作。2026年两款TROP-2 ADC同时进入一线TNBC：Datroway依据TROPION-Breast02（2026-05-22）、Trodelvy依据ASCENT-03单药与ASCENT-04联合帕博利珠单抗（2026-06-24）获批，使“能否接受PD-(L)1抑制剂、PD-L1 CPS是否≥10”成为一线TNBC分层关键；sac-TMT则以TroFuse-005在既往铂类和PD-(L)1治疗后的子宫内膜癌取得PFS与OS双阳性，美国BLA获优先审评，2026-11-20又公布TroFuse-015在三线及以后胃食管腺癌达到OS主要终点。Nectin-4方面，Padcev是成熟标杆，联合帕博利珠单抗已改变晚期尿路上皮癌一线，并于2025-11依据KEYNOTE-905/EV-303前移至不适合顺铂MIBC的围手术期，2026-07扩展至适合顺铂者，2026-11-13又依据VOLGA获批与度伐利尤单抗联合用于不适合或拒绝顺铂的MIBC；RC88等项目尝试不同载荷和适应症。靶点竞争图需要同时显示临床阶段、项目数和已验证癌种，单看“同靶点数量”会高估拥挤度。
 
 > **图示：主要ADC靶点竞争格局**
 > x轴为临床成熟度（1=临床前，4=已批准），y轴为估计活跃项目数量级，气泡大小为适应症广度；数字用于格局教学，非商业数据库实时计数。
@@ -195,9 +195,9 @@ ISAC把STING或TLR激动剂递送到肿瘤，诱导树突细胞和髓系细胞�
 
 > **临床/研究亮点：** **EV-302是联合策略的验证样本。**Enfortumab vedotin加帕博利珠单抗在未经治疗的晚期尿路上皮癌中相对铂类化疗显著改善PFS和OS。其成功来自具体靶点、载荷、癌种和方案，而不是“ADC释放抗原”这一通用叙述。
 
-## 04.8 2025下半年—2026年关键进展（截至2026-11-12）
+## 04.8 2025下半年—2026年关键进展（截至2026-12-03）
 
-本节补记2025-07-01至2026-11-12期间ADC领域的主要监管决定与关键读出。该时期的主线不是新靶点ADC批量上市，而是已获批的HER2、TROP-2和Nectin-4 ADC向一线及可治愈阶段前移；与此同时，基于II期数据或未获OS支持的新靶点ADC申请在与FDA沟通后撤回，显示监管对“新靶点+非随机数据”的容忍度在下降。日期以FDA公告、公司新闻稿或会议报道为准，适应症措辞以最终标签为准。
+本节补记2025-07-01至2026-12-03期间ADC领域的主要监管决定与关键读出。该时期的主线不是新靶点ADC批量上市，而是已获批的HER2、TROP-2和Nectin-4 ADC向一线及可治愈阶段前移；与此同时，基于II期数据或未获OS支持的新靶点ADC申请在与FDA沟通后撤回，显示监管对“新靶点+非随机数据”的容忍度在下降。日期以FDA公告、公司新闻稿或会议报道为准，适应症措辞以最终标签为准。
 
 ### 表4-7：2025下半年—2026年ADC关键事件
 
@@ -213,6 +213,10 @@ ISAC把STING或TLR激动剂递送到肿瘤，诱导树突细胞和髓系细胞�
 | 2026-06-24 | Trodelvy获批一线TNBC：PD-L1 CPS≥10联合帕博利珠单抗（ASCENT-04/KEYNOTE-D19）；不适合PD-(L)1抑制剂者单药（ASCENT-03） | FDA批准（适应症扩展） | 一线TNBC形成“可用ICI/不可用ICI”双路径；欧盟委员会2026-08批准联合方案 |
 | 2026-09-25 | I-DXd加速批准BLA自愿撤回 | 申请撤回 | 与FDA讨论后认为包括IDeate-Lung01在内的数据不足以支持该适应症加速批准；III期IDeate-Lung02继续 |
 | 2026-10 | Sac-TMT TroFuse-005（既往铂类及PD-(L)1治疗的晚期/复发子宫内膜癌，n=776）PFS与OS双阳性；BLA获优先审评（PDUFA 2027-06-15） | 关键读出/监管受理 | 死亡风险降低32%、进展或死亡风险降低41%；ESMO 2026报告并发表于Lancet |
+| 2026-11-13 | 度伐利尤单抗+Padcev获批用于不适合或拒绝顺铂化疗的MIBC：新辅助联合3周期，根治性膀胱切除术后度伐利尤单抗单药辅助 | FDA批准（适应症扩展） | VOLGA（n=695）：EFS HR 0.51（中位未达到 vs 12.1个月，对照单纯手术），OS HR 0.58；≥3级不良事件71.1% vs 50.2% |
+| 2026-11-19 | Sonesitatug vedotin（CLDN18.2 ADC）BLA获FDA优先审评：既往治疗的CLDN18.2阳性（≥25%肿瘤细胞）晚期胃/GEJ/食管腺癌 | 监管受理 | CLARITY-Gastric01：ITT人群中位OS 10.6 vs 6.4个月（对照研究者选择）；BICR评估PFS未达统计学显著；预计2027年第二季度决定 |
+| 2026-11-20 | Sac-TMT III期TroFuse-015（三线及以后晚期胃食管腺癌，n=473）达到OS主要终点 | 关键读出 | 对照医生选择化疗；BICR评估PFS未达显著；中位OS与HR尚未公布，Merck称其为首个在全球III期中改善该人群OS的TROP-2 ADC |
+| 2026-11-25 | Bayer以1.5亿美元首付获得翰森制药EGFR×c-MET双特异性ADC HS-20122大中华区以外权益 | 交易 | 里程碑最高31亿美元；I期，初始聚焦EGFR突变NSCLC；需反垄断审批后生效 |
 
 **早线化是本期最重要的变化。**约5个月内，Enhertu在HER2+乳腺癌中先进入晚期一线（DESTINY-Breast09），随后进入新辅助（DESTINY-Breast11）和新辅助后残留病灶辅助（DESTINY-Breast05）。后者以T-DM1为对照，意味着同为HER2 ADC的“新一代对上一代”头对头取胜，而不是与化疗比较。ADC的价值模型因此从“晚期长期用药”部分转向“可治愈阶段固定疗程”，ILD也从晚期可接受风险变成可治愈人群中的致死性代价：DESTINY-Breast05经判定ILD 9.6%且含2例5级。临床问题不再是“T-DXd是否有效”，而是哪些残留病灶负荷和复发风险足以抵消ILD风险，以及新辅助pCR能否支持后续降阶梯。
 
@@ -221,6 +225,8 @@ ISAC把STING或TLR激动剂递送到肿瘤，诱导树突细胞和髓系细胞�
 **新靶点加速批准门槛抬高。**HER3-DXd在HERTHENA-Lung02未达OS统计学显著后于2025-05撤回BLA；I-DXd在PDUFA日期前约两周撤回基于II期IDeate-Lung01的SCLC加速批准申请（FDA具体考量未完全公开）。相比之下，Blenrep是凭随机III期DREAMM-7的PFS和OS重新获批。这提示在可开展随机研究的疾病中，仅凭非随机ORR和可管理的ILD可能已不足以支撑加速上市，确证性III期最好在申请时已充分入组并能提供时间-事件终点；中国来源ADC如sac-TMT则以随机III期TroFuse-005（PFS与OS双阳性）作为美国BLA的基础。
 
 > **临床/研究亮点：** **DESTINY-Breast05把ADC头对头带入可治愈场景。**在新辅助后残留浸润病灶的HER2+早期乳腺癌中，T-DXd对比T-DM1使3年IDFS从83.7%提高至92.4%（HR 0.47），但经判定药物相关ILD为9.6%且含2例死亡；这要求把ILD筛查、症状随访和停药规则视为辅助方案本身的一部分。
+
+**2026-11-13至2026-12-03增补：**本窗口ADC领域的变化集中在膀胱癌和胃食管腺癌：度伐利尤单抗联合Padcev凭VOLGA的EFS与OS获益获批不适合或拒绝顺铂的MIBC围手术期，Padcev在该场景由此同时拥有PD-1和PD-L1两种联合方案。Sac-TMT在TroFuse-015中继TroFuse-005后再获OS阳性，CLDN18.2 ADC sonesitatug vedotin则以CLARITY-Gastric01的OS获益获优先审评；两项研究的BICR评估PFS均未达统计学显著，FDA如何权衡“OS阳性、PFS未达标”将是2027年的监管看点。交易层面，Bayer–翰森HS-20122（EGFR×c-MET双抗ADC）延续了中国ADC资产对外授权的势头。下一步关注SABCS 2026（2026-12-08至11）与ASH 2026（2026-12-12至15）的ADC数据，以及sonesitatug vedotin的FDA决定（预计2027年第二季度）。
 
 ## 主要参考来源
 
@@ -245,8 +251,17 @@ ISAC把STING或TLR激动剂递送到肿瘤，诱导树突细胞和髓系细胞�
 - OncLive. BLA Is Withdrawn for Patritumab Deruxtecan in EGFR-Mutated NSCLC. 2025. [News](https://www.onclive.com/view/bla-is-withdrawn-for-patritumab-deruxtecan-in-egfr-mutated-nsclc)
 - OncLive. FDA Grants Breakthrough Therapy Designation to R-DXd in CDH6-Expressing Ovarian Cancer. 2025. [News](https://www.onclive.com/view/fda-grants-breakthrough-therapy-designation-to-r-dxd-in-cdh6-expressing-ovarian-cancer)
 - OncLive. Sac-TMT Improves PFS and OS, Is Under FDA Priority Review in Previously Treated Endometrial Cancer. 2026. [News](https://www.onclive.com/view/sac-tmt-improves-pfs-and-os-is-under-fda-priority-review-in-previously-treated-endometrial-cancer)
+- OncLive. FDA Approves Durvalumab Plus Enfortumab Vedotin for Cisplatin-Ineligible MIBC. 2026. [News](https://www.onclive.com/view/fda-approves-durvalumab-plus-enfortumab-vedotin-for-cisplatin-ineligible-mibc)
+- ASCO Post. FDA Approves Durvalumab With Enfortumab Vedotin-ejfv for Muscle-Invasive Bladder Cancer. 2026. [News](https://ascopost.com/news/november-2026/fda-approves-durvalumab-with-enfortumab-vedotin-ejfv-for-muscle-invasive-bladder-cancer/)
+- Oncology Nursing News. FDA Approves Durvalumab/Enfortumab Vedotin for Cisplatin-Ineligible MIBC. 2026. [News](https://www.oncnursingnews.com/view/fda-approves-durvalumab-enfortumab-vedotin-for-cisplatin-ineligible-mibc)
+- AstraZeneca. Sonesitatug vedotin granted Priority Review in the US for 2nd and later-line treatment of patients with CLDN18.2-positive advanced gastric/GEJ cancers. 2026. [Press release](https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html)
+- OncLive. FDA Grants Priority Review to Sonesitatug Vedotin in CLDN18.2+ Gastroesophageal Cancer. 2026. [News](https://www.onclive.com/view/fda-grants-priority-review-to-sonesitatug-vedotin-in-cldn18-2-gastroesophageal-cancer)
+- OncLive. TroFuse-015 Meets Primary OS End Point With Sac-TMT in Third-Line or Later Gastroesophageal Adenocarcinoma. 2026. [News](https://www.onclive.com/view/trofuse-015-meets-primary-os-end-point-with-sac-tmt-in-third-line-or-later-gastroesophageal-adenocarcinoma)
+- Fierce Biotech. Merck's TROP2 ADC extends survival in pivotal gastroesophageal cancer trial. 2026. [News](https://www.fiercebiotech.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial)
+- Fierce Biotech. Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC. 2026. [News](https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc)
+- pharmaphorum. Bayer taps Hansoh for cancer ADC in $3.25bn deal. 2026. [News](https://pharmaphorum.com/news/bayer-taps-hansoh-cancer-adc-325bn-deal)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

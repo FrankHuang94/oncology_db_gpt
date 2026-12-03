@@ -1,6 +1,6 @@
 # 第05章：双特异性抗体
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -107,7 +107,7 @@ NKG2A是NK和部分T细胞的抑制受体，monalizumab阻断HLA-E–NKG2A轴，
 
 双通路双抗的价值主张是让两个作用在空间上或药代上绑定。Amivantamab同时结合EGFR与MET，阻断信号、促进受体内化并保留Fc效应；zenocutuzumab结合HER2与HER3，阻止NRG1融合驱动的HER2–HER3二聚；zanidatamab识别HER2两个非重叠表位，增强聚簇、内吞和效应功能。它们不是CD3衔接器，CRS仍可能发生但机制和强度不同。
 
-Ivonescimab（AK112）把PD-1阻断与VEGF中和集中在一个四价分子中，理论上利用肿瘤高VEGF环境提高局部结合，同时改善血管和免疫抑制。中国HARMONi-2研究在PD-L1阳性晚期NSCLC中与pembrolizumab比较显示PFS优势。截至2026.Q4，证据呈现“中国研究OS阳性、全球研究OS未达显著”的分化：中国HARMONi-A最终OS HR 0.74（p=0.019，SITC 2025），HARMONi-6在鳞状NSCLC中对比替雷利珠单抗+化疗的OS HR 0.66（ASCO 2026），HARMONi-2对比帕博利珠单抗单药的OS HR 0.73（P=0.009，WCLC 2026）；而多区域HARMONi研究PFS达标、OS HR 0.79未达统计学显著（P=0.0570）。Summit基于HARMONi提交的BLA（EGFR突变NSCLC经TKI治疗后联合铂类化疗）PDUFA日期为2026-11-14，晚于本库证据截止日。它不应写作“IBI315（PD-1×HER2）”的同类：IBI315为PD-1×HER2，药理问题完全不同。
+Ivonescimab（AK112）把PD-1阻断与VEGF中和集中在一个四价分子中，理论上利用肿瘤高VEGF环境提高局部结合，同时改善血管和免疫抑制。中国HARMONi-2研究在PD-L1阳性晚期NSCLC中与pembrolizumab比较显示PFS优势。截至2026.Q4，证据呈现“中国研究OS阳性、全球研究OS未达显著”的分化：中国HARMONi-A最终OS HR 0.74（p=0.019，SITC 2025），HARMONi-6在鳞状NSCLC中对比替雷利珠单抗+化疗的OS HR 0.66（ASCO 2026），HARMONi-2对比帕博利珠单抗单药的OS HR 0.73（P=0.009，WCLC 2026）；而多区域HARMONi研究PFS达标、OS HR 0.79未达统计学显著（P=0.0570）。Summit基于HARMONi提交的BLA（EGFR突变NSCLC经TKI治疗后联合铂类化疗）收到FDA完全回应函（CRL；信函签发于2026-11-13，Summit于2026-11-15公布）：FDA认为在缺乏统计学显著OS改善的情况下未能确立有效性的实质性证据，并指出约93%的PFS事件来自中国入组患者、PFS的适度改善不足以抵消额外毒性。它不应写作“IBI315（PD-1×HER2）”的同类：IBI315为PD-1×HER2，药理问题完全不同。
 
 Ivonescimab带动了PD-(L)1×VEGF双抗的授权与开发浪潮：Merck于2024年第四季度以5.88亿美元首付款（另含最高27亿美元里程碑）获得LaNova的LM-299全球权益；Pfizer于2025年5月以12.5亿美元首付款（最高48亿美元里程碑，另有1亿美元股权投资）获得三生制药SSGJ-707中国以外权益；BMS于2025-06-02与BioNTech就PD-L1×VEGF-A双抗BNT327（pumitamig）达成共同开发协议，包括15亿美元首付款、20亿美元非或有周年付款和最高76亿美元里程碑（总额最高约111亿美元），其III期ROSETTA Lung-01正在一线ES-SCLC中对比阿替利珠单抗+化疗。这些分子的共同考验是能否在全球多区域随机研究中对标准PD-1方案证明OS获益，而不仅是PFS；全球HARMONi-3（对比帕博利珠单抗+化疗）鳞癌队列的预设中期PFS分析未达成功界值，最终PFS分析计划于2026年下半年进行；针对PD-L1 TPS≥50%人群对比帕博利珠单抗的全球HARMONi-7（NCT06767514）仍在入组。
 
@@ -122,7 +122,7 @@ Cadonilimab为PD-1×CTLA-4四价双抗，目标是提高肿瘤共定位并降低
 
 ## 05.5 已批准双特异性抗体全览
 
-截至2026年第四季度（证据截止2026-11-12），肿瘤双抗已从一个持续输注BiTE扩展到CD20、BCMA、GPRC5D、DLL3、EGFR×MET、HER2双表位和HER2×HER3，并出现皮下制剂（Rybrevant Faspro、Lunsumio VELO）和基于随机III期的加速→常规批准转换（tarlatamab、epcoritamab FL、teclistamab）。下表把FDA批准与中国NMPA批准分开；2025年7月获批的linvoseltamab已并入正式清单。Tebentafusp是TCR–抗CD3融合蛋白而非传统IgG，但功能上属于双特异T细胞衔接器。
+截至2026年第四季度（证据截止2026-12-03），肿瘤双抗已从一个持续输注BiTE扩展到CD20、BCMA、GPRC5D、DLL3、EGFR×MET、HER2双表位和HER2×HER3，并出现皮下制剂（Rybrevant Faspro、Lunsumio VELO）和基于随机III期的加速→常规批准转换（tarlatamab、epcoritamab FL、teclistamab）。下表把FDA批准与中国NMPA批准分开；2025年7月获批的linvoseltamab已并入正式清单。Tebentafusp是TCR–抗CD3融合蛋白而非传统IgG，但功能上属于双特异T细胞衔接器。
 
 ### 表5-4：肿瘤学已批准双特异产品
 
@@ -143,7 +143,7 @@ Cadonilimab为PD-1×CTLA-4四价双抗，目标是提高肿瘤共定位并降低
 | Zanidatamab / Ziihera | HER2双表位 | Biparatopic IgG | Jazz/Zymeworks | FDA 2024 | HER2+胆道癌；HER2+胃食管腺癌一线（2026-08） | HERIZON-BTC-01/HERIZON-GEA-01 | FDA |
 | Zenocutuzumab / Bizengri | HER2×HER3 | Biclonics | Merus（美国商业化：Partner Therapeutics） | FDA 2024 | NRG1融合肺/胰腺癌；NRG1融合胆管癌（2026-05） | eNRGy | FDA |
 | Cadonilimab / 开坦尼 | PD-1×CTLA-4 | 四价IgG-scFv | Akeso | NMPA 2022 | 宫颈癌 | COMPASSION-13等 | NMPA |
-| Ivonescimab / 依达方 | PD-1×VEGF | 四价Tetrabody | Akeso/Summit | NMPA 2024 | EGFR-TKI后NSCLC；PD-L1阳性NSCLC一线单药（NMPA 2025-04） | HARMONi-A/HARMONi-2/HARMONi | NMPA；FDA BLA审评中（PDUFA 2026-11-14） |
+| Ivonescimab / 依达方 | PD-1×VEGF | 四价Tetrabody | Akeso/Summit | NMPA 2024 | EGFR-TKI后NSCLC；PD-L1阳性NSCLC一线单药（NMPA 2025-04） | HARMONi-A/HARMONi-2/HARMONi | NMPA；FDA CRL（2026-11-15公布） |
 | Catumaxomab / Removab | EpCAM×CD3+FcγR | 三功能杂交IgG | 历史Fresenius/Neovii | EMA 2009 | EpCAM+癌恶性腹水 | 注册随机研究 | 欧盟商业撤回 |
 | Linvoseltamab / Lynozyfic | BCMA×CD3 | IgG-like | Regeneron | FDA 2025-07 | 多发性骨髓瘤（≥4线） | LINKER-MM1 | FDA（加速批准） |
 
@@ -163,7 +163,7 @@ ICANS在不同双抗中的频率通常低于部分CAR-T，但失语、意识改�
 
 | 项目 | 靶点 | 公司 | 癌种 | 阶段（截至2026.Q4） | 核心问题 |
 | --- | --- | --- | --- | --- | --- |
-| Ivonescimab | PD-1×VEGF | Akeso/Summit | NSCLC | NMPA获批；FDA BLA审评中（PDUFA 2026-11-14） | 全球HARMONi OS未达显著；HARMONi-3待最终分析 |
+| Ivonescimab | PD-1×VEGF | Akeso/Summit | NSCLC | NMPA获批；FDA CRL（2026-11-15公布，OS未达显著） | 全球HARMONi OS未达显著；HARMONi-3待最终分析 |
 | Amivantamab | EGFR×MET | Janssen | NSCLC/HNSCC | 已批准（皮下制剂；HNSCC 2026-11加速批准） | 输注反应、皮肤/静脉血栓 |
 | Zenocutuzumab | HER2×HER3 | Merus/Partner Therapeutics | NRG1融合肿瘤 | 已批准（2026-05扩展至胆管癌） | 罕见融合筛查 |
 | Zanidatamab | HER2×HER2 | Jazz/Zymeworks | 胆道/胃/乳腺癌 | 胆道癌加速批准；胃食管腺癌一线2026-08获批；乳腺癌III期 | HER2异质性与组合 |
@@ -193,13 +193,13 @@ ICANS在不同双抗中的频率通常低于部分CAR-T，但失语、意识改�
 | 血细胞减少 | 既往治疗/炎症/骨髓病 | 组合相关 | 较少或靶点特异 | CBC、感染防治 |
 | 免疫相关毒性 | CD3效应为主 | 含PD-1/CTLA-4时突出 | ICI单抗突出 | 器官特异irAE指南 |
 
-## 05.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 05.7 2025下半年—2026年关键进展（截至2026-12-03）
 
 2025年7月至2026年11月，双抗领域的主线从“加速批准新分子”转为“随机确证、皮下化和实体瘤扩展”。新分子方面，linvoseltamab成为第三个获FDA批准的BCMA×CD3双抗；更多决定来自已上市产品的常规批准转换、早线联合和新剂型，同时也出现了因数据外推或生产场地问题导致的完全回应函（Complete Response Letter，**CRL**）。
 
 ### 表5-7：2025下半年—2026年双抗关键事件
 
-**二十项监管、数据与交易事件；数值来自FDA公告、公司新闻稿或专业媒体报道**
+**二十二项监管、数据与交易事件；数值来自FDA公告、公司新闻稿或专业媒体报道**
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
@@ -223,16 +223,20 @@ ICANS在不同双抗中的频率通常低于部分CAR-T，但失语、意识改�
 | 2026-09（WCLC 2026） | HARMONi-2 OS：ivonescimab对比帕博利珠单抗单药（PD-L1阳性NSCLC一线）HR 0.73（P=0.009） | III期数据（中国） | mOS 30.8 vs 22.6月；TPS≥50%亚组HR 0.58；全球验证依赖HARMONi-7 |
 | 2026-10 | LiGeR-HN1：petosemtamab+帕博利珠单抗一线PD-L1阳性R/M HNSCC达OS与ORR双主要终点 | III期顶线 | 首次中期分析即显示死亡风险降低约50%；全文数据待会议公布 |
 | 2026-11-05 | 皮下amivantamab获加速批准用于铂类及抗PD-(L)1后复发/转移HNSCC（不含HPV相关口咽鳞癌） | 适应症扩展（加速） | OrigAMI-4队列1（n=102）：ORR 42%、CR 15%；确证研究OrigAMI-5 |
+| 2026-11-15 | Summit公布FDA就ivonescimab联合化疗（EGFR-TKI经治EGFR突变NSCLC）BLA发出的CRL（信函签发于2026-11-13） | CRL | HARMONi：PFS达标但OS HR 0.79未达显著；FDA指出约93% PFS事件来自中国入组患者；Summit继续推进一线HARMONi-3 |
+| 2026-11-19 | AbbVie与DISCO Pharmaceuticals达成AND门控双抗发现合作 | 交易 | 首付4000万美元、里程碑最高25亿美元；双抗须同时识别肿瘤选择性表面蛋白对，以提高肿瘤选择性 |
 
 随机确证成为CD3双抗的新门槛。Tarlatamab凭DeLLphi-304、epcoritamab凭EPCORE FL-1、teclistamab凭MajesTEC-3相继完成加速→常规转换，其中teclistamab是首个基于随机III期生存数据转为常规批准的骨髓瘤T细胞衔接器。早线联合也暴露新的安全问题：MajesTEC-3联合组7.1%患者死于不良事件（主要为血细胞减少和感染），感染预防、免疫球蛋白替代和剂量间隔策略必须随疗效同步前移。
 
-数据外推与生产质量同样决定批准。Glofitamab+GemOx在STARGLO中有OS获益，但FDA认为其数据对美国患者的适用性不足而发出CRL；odronextamab则因第三方生产场地检查问题再次收到CRL。Ivonescimab面临相同的外推问题：中国HARMONi-A与HARMONi-6报告OS获益，而多区域HARMONi的OS未达显著，FDA对其BLA的决定（PDUFA 2026-11-14）将是PD-(L)1×VEGF赛道的关键监管信号，需在下次更新中复核。
+数据外推与生产质量同样决定批准。Glofitamab+GemOx在STARGLO中有OS获益，但FDA认为其数据对美国患者的适用性不足而发出CRL；odronextamab则因第三方生产场地检查问题再次收到CRL。Ivonescimab面临相同的外推问题：中国HARMONi-A与HARMONi-6报告OS获益，而多区域HARMONi的OS未达显著；FDA于2026-11-13签发CRL（2026-11-15公布），以OS未达统计学显著和PFS事件高度集中于中国患者为主要理由，成为PD-(L)1×VEGF赛道的关键监管信号。
 
 实体瘤双抗明显提速。Zanidatamab联合替雷利珠单抗和化疗进入HER2阳性胃食管腺癌一线；皮下amivantamab以单臂ORR获批铂类和抗PD-(L)1后HNSCC；Genmab收购Merus后，petosemtamab（EGFR×LGR5）联合帕博利珠单抗在LiGeR-HN1首次中期分析即达到OS和ORR双主要终点。HNSCC由此成为EGFR靶向双抗的竞争焦点，后续需关注一线随机数据与皮肤、输注毒性管理。
 
 给药形式方面，Rybrevant Faspro与Lunsumio VELO把输注数小时缩短至数分钟，皮下amivantamab的给药相关反应约13%，显著低于静脉制剂历史上的66%。皮下化并不消除CRS或EGFR相关皮肤毒性，但降低了首剂输注反应和椅旁资源负担，使双抗更适合门诊和社区使用。
 
 > **临床/研究亮点：** **MajesTEC-3让T细胞衔接器“前移”有了随机生存证据。**Teclistamab联合皮下达雷妥尤单抗在1–3线后复发/难治多发性骨髓瘤中把PFS风险降低约83%（HR 0.17），36个月OS 83.3% vs 65.0%，并带动单药加速批准转为常规批准；但联合组感染与血细胞减少相关死亡提示，早线使用必须配套系统性感染防控。
+
+**2026-11-13至2026-12-03增补：**本窗口最重要的事件是ivonescimab美国BLA收到CRL：即使在EGFR-TKI经治这一尚无方案证明OS获益的场景，FDA仍要求统计学显著的OS改善，并质疑以中国患者为主的PFS数据对美国人群的适用性，与glofitamab STARGLO的CRL逻辑一致。这意味着ivonescimab、pumitamig、tivunatamig（SSGJ-707）等PD-(L)1×VEGF双抗在美国注册需依赖多区域、以OS为关键终点的随机研究，一线HARMONi-3（对照帕博利珠单抗+化疗）的读出成为下一关键节点（报道称年底前，具体时间[待核实]）。血液学方面，BMS（2026-11-19）与J&J在2026年11月发布ASH 2026（2026-12-12至15，新奥尔良）预告，内容包括mezigdomide联合elranatamab，以及ramantamig（BCMA×GPRC5D×CD3三特异性抗体）联合达雷妥尤单抗+来那度胺用于可移植初诊骨髓瘤（MajesTEC-5 G组）的首批结果；会议数据不在本次截止范围内。
 
 ## 主要参考来源
 
@@ -266,8 +270,14 @@ ICANS在不同双抗中的频率通常低于部分CAR-T，但失语、意识改�
 - U.S. FDA. FDA approves zenocutuzumab-zbco for advanced unresectable or metastatic cholangiocarcinoma. 2026. [FDA](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zenocutuzumab-zbco-advanced-unresectable-or-metastatic-cholangiocarcinoma)
 - OncLive. Teclistamab Plus Talquetamab Yields Significant Survival Benefits in Earlier-Line R/R Myeloma (MonumenTAL-6). 2026. [OncLive](https://www.onclive.com/view/teclistamab-plus-talquetamab-yields-significant-survival-benefits-in-earlier-line-r-r-myeloma)
 - ASCO Post. Ivonescimab Significantly Improves Overall Survival vs Pembrolizumab in PD-L1-Positive Advanced NSCLC (HARMONi-2, WCLC 2026). 2026. [ASCO Post](https://ascopost.com/news/september-2026/ivonescimab-significantly-improves-overall-survival-vs-pembrolizumab-in-pd-l1-positive-advanced-nsclc/)
+- Fierce Pharma. FDA's complete response letter for Summit's ivonescimab cites China-heavy data beyond survival miss. 2026. [Fierce](https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss)
+- OncLive. FDA Issues CRL to Ivonescimab Plus Chemo for Locally Advanced or Metastatic NSCLC. 2026. [OncLive](https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc)
+- STAT. FDA rejects Summit Therapeutics' ivonescimab lung cancer treatment. 2026. [STAT](https://statnews.com/2026/11/15/fda-rejects-ivonescimab-lung-cancer-treatment-summit-therapeutics)
+- PharmExec. DISCO, AbbVie sign AND-gated bispecific deal. 2026. [PharmExec](https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal)
+- Bristol Myers Squibb. Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026. 2026. [Press release](https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx)
+- Johnson & Johnson. Johnson & Johnson showcases continued hematology leadership and next-generation innovation at ASH 2026. 2026. [Press release](https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

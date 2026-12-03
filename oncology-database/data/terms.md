@@ -2,7 +2,7 @@
 
 本表整理 OncoAtlas 中常用的肿瘤学、药理学、临床试验和监管缩写，便于 GitHub 直接检索。
 
-## 数据表（共 170 条）
+## 数据表（共 179 条）
 
 | 术语 | 定义 |
 | --- | --- |
@@ -35,6 +35,7 @@
 | CER | Constant Exchange Rates，固定汇率口径 |
 | CGT | Cell and Gene Therapy，细胞与基因治疗 |
 | CI | Confidence Interval，置信区间 |
+| CLDN18.2 | Claudin 18.2，紧密连接蛋白18.2（胃/胃食管腺癌ADC与抗体靶点） |
 | CML | Chronic Myeloid Leukemia，慢性髓系白血病 |
 | CNPV | Commissioner's National Priority Voucher，FDA局长国家优先审评券 |
 | CNS | Central Nervous System，中枢神经系统 |
@@ -44,6 +45,7 @@
 | CRL | Complete Response Letter，完全回应函 |
 | CRS | Cytokine Release Syndrome，细胞因子释放综合征 |
 | CSC | Cancer Stem Cell，肿瘤干细胞 |
+| CSF1R | Colony-Stimulating Factor 1 Receptor，集落刺激因子1受体 |
 | CTC | Circulating Tumor Cell，循环肿瘤细胞 |
 | CTCAE | Common Terminology Criteria for Adverse Events，不良事件通用术语标准 |
 | CTLA-4 | Cytotoxic T-Lymphocyte-Associated Protein 4，细胞毒性T淋巴细胞相关蛋白4 |
@@ -65,9 +67,11 @@
 | FRα | Folate Receptor Alpha，叶酸受体α |
 | GBD | Global Burden of Disease，全球疾病负担研究 |
 | GCP | Good Clinical Practice，药物临床试验质量管理规范 |
+| GEJ | Gastroesophageal Junction，胃食管结合部 |
 | GEP-NET | Gastroenteropancreatic Neuroendocrine Tumor，胃肠胰神经内分泌肿瘤 |
 | GIST | Gastrointestinal Stromal Tumor，胃肠道间质瘤 |
 | GLOBOCAN | Global Cancer Observatory database，全球癌症观察站数据库 |
+| GRDP | Global Reliance Disclosure Program，FDA全球依赖信息披露计划，允许企业将少量删节的FDA审评包提供给境外监管机构 |
 | HCC | Hepatocellular Carcinoma，肝细胞癌 |
 | HER2 | Human Epidermal Growth Factor Receptor 2，人表皮生长因子受体2 |
 | HLA | Human Leukocyte Antigen，人类白细胞抗原 |
@@ -97,6 +101,7 @@
 | LV | Lentiviral Vector，慢病毒载体 |
 | MDSC | Myeloid-Derived Suppressor Cell，髓系来源抑制细胞 |
 | MFN | Most-Favored-Nation，最惠国定价 |
+| MFP | Maximum Fair Price，Medicare药价谈判（IRA）确定的最高公平价格，即“谈判价格” |
 | MHC | Major Histocompatibility Complex，主要组织相容性复合体 |
 | MIBC | Muscle-Invasive Bladder Cancer，肌层浸润性膀胱癌 |
 | MRCLS | Myxoid/Round Cell Liposarcoma，黏液样/圆细胞脂肪肉瘤 |
@@ -120,6 +125,7 @@
 | ORR | Objective Response Rate，客观缓解率 |
 | OS | Overall Survival，总生存期 |
 | PARP | Poly(ADP-Ribose) Polymerase，多聚ADP核糖聚合酶 |
+| PCNSL | Primary Central Nervous System Lymphoma，原发中枢神经系统淋巴瘤 |
 | PD | Progressive Disease，疾病进展 |
 | PD-1 | Programmed Cell Death Protein 1，程序性细胞死亡蛋白1 |
 | PD-L1 | Programmed Death-Ligand 1，程序性死亡配体1 |
@@ -127,6 +133,7 @@
 | PDUFA | Prescription Drug User Fee Act，处方药使用者付费法案（常指审评目标日期） |
 | PFS | Progression-Free Survival，无进展生存期 |
 | PK | Pharmacokinetics，药代动力学 |
+| PMA | Premarket Approval，上市前批准（FDA高风险医疗器械审批路径） |
 | PR | Partial Response，部分缓解 |
 | PROTAC | Proteolysis-Targeting Chimera，蛋白水解靶向嵌合体 |
 | PSMA | Prostate-Specific Membrane Antigen，前列腺特异性膜抗原 |
@@ -148,6 +155,7 @@
 | TAT | Targeted Alpha Therapy，靶向α核素治疗 |
 | TCR | T-Cell Receptor，T细胞受体 |
 | TCR-T | T-Cell Receptor Engineered T-cell，TCR工程化T细胞 |
+| TGCT | Tenosynovial Giant Cell Tumor，腱鞘巨细胞瘤 |
 | TIGIT | T-Cell Immunoreceptor with Ig and ITIM Domains，含Ig和ITIM结构域的T细胞免疫受体 |
 | TIL | Tumor-Infiltrating Lymphocyte，肿瘤浸润淋巴细胞 |
 | TIM-3 | T-Cell Immunoglobulin and Mucin-Domain Containing-3，T细胞免疫球蛋白黏蛋白3 |
@@ -157,6 +165,7 @@
 | TME | Tumor Microenvironment，肿瘤微环境 |
 | TPS | Tumor Proportion Score，肿瘤细胞阳性比例评分 |
 | TRT | Targeted Radionuclide Therapy，靶向放射性核素治疗 |
+| TURBT | Transurethral Resection of Bladder Tumor，经尿道膀胱肿瘤切除术 |
 | UPS | Ubiquitin–Proteasome System，泛素-蛋白酶体系统 |
 | VBP | Volume-Based Procurement，（中国）带量采购 |
 | VEGF | Vascular Endothelial Growth Factor，血管内皮生长因子 |

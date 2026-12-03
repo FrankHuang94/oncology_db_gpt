@@ -1,6 +1,6 @@
 # 第10章：肿瘤微环境干预
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -53,7 +53,7 @@ CD8+ T细胞是直接杀伤主力，但需要树突细胞交叉呈递、CXCL9/10
 
 M1/M2模型分别代表IFN-γ/LPS驱动的促炎状态与IL-4/IL-13驱动的修复状态，但人体TAM通常同时表达多种程序。临床开发若只用单一M1/M2标志，容易忽略来源、空间和治疗诱导变化。更合理的问题是：某一TAM状态是否排斥T细胞、支持血管或抑制吞噬，以及干预后由什么细胞补位。
 
-CSF1–CSF1R维持多种巨噬细胞存活，抑制剂可减少或重编程TAM。Pexidartinib在腱鞘巨细胞瘤（TGCT）证明CSF1R生物学可成药，但实体瘤中单药活性有限，且肝毒性和组织驻留巨噬细胞损失限制剂量。2025-02，选择性CSF1R抑制剂vimseltinib（Romvimza）基于MOTION研究获FDA批准用于症状性TGCT，2025-12，另一选择性CSF1R抑制剂pimicotinib基于全球III期MANEUVER（第25周ORR 54.0% vs 安慰剂3.2%）在中国获批TGCT，FDA已于2026-01受理其新药申请。这进一步说明CSF1R配体驱动的肿瘤（而非一般实体瘤中的TAM）是该机制最清晰的适应证。CCR2/CCR5或CXCR2阻断试图减少单核细胞和中性粒细胞样MDSC募集，肿瘤可能通过替代趋化轴补偿。
+CSF1–CSF1R维持多种巨噬细胞存活，抑制剂可减少或重编程TAM。Pexidartinib在腱鞘巨细胞瘤（TGCT）证明CSF1R生物学可成药，但实体瘤中单药活性有限，且肝毒性和组织驻留巨噬细胞损失限制剂量。2025-02，选择性CSF1R抑制剂vimseltinib（Romvimza）基于MOTION研究获FDA批准用于症状性TGCT，2025-12，另一选择性CSF1R抑制剂pimicotinib基于全球III期MANEUVER（第25周ORR 54.0% vs 安慰剂3.2%）在中国获批TGCT，并于2026-11-10获FDA批准（Pimjetmi），成为美国第三个获批用于TGCT的CSF1R抑制剂。这进一步说明CSF1R配体驱动的肿瘤（而非一般实体瘤中的TAM）是该机制最清晰的适应证。CCR2/CCR5或CXCR2阻断试图减少单核细胞和中性粒细胞样MDSC募集，肿瘤可能通过替代趋化轴补偿。
 
 CD47与巨噬细胞SIRPα结合传递“不要吃我”信号。阻断后只有同时存在促吞噬信号——例如肿瘤特异抗体Fc、钙网蛋白或应激信号——才更可能选择性清除癌细胞。CD47广泛表达于红细胞，第一代抗体可导致贫血、血凝和输血检测干扰；低起始“priming”剂量或SIRPα-Fc融合蛋白旨在减轻抗原汇和红细胞毒性。
 
@@ -73,7 +73,7 @@ Magrolimab早期组合数据引发关注，但后续髓系肿瘤III期项目因�
 | BI 765063 | Boehringer/OSE | 抗SIRPα | 实体瘤 | I期 | 髓系亚群选择 |
 | Pexidartinib | Daiichi Sankyo | CSF1R TKI | TGCT；实体瘤组合研究 | TGCT获批 | 严重肝毒性、实体瘤效力 |
 | Vimseltinib / Romvimza | Deciphera/Ono | 选择性CSF1R TKI | 症状性TGCT | FDA获批（2025-02-14，MOTION） | 长期安全性与实体瘤外推 |
-| Pimicotinib / ABSK021 | Abbisko/Merck KGaA | 选择性CSF1R TKI | TGCT | NMPA获批（2025-12，MANEUVER）；FDA新药申请审评中（2026-01受理） | 与已上市CSF1R抑制剂差异化 |
+| Pimicotinib / ABSK021 | Abbisko/Merck KGaA | 选择性CSF1R TKI | TGCT | NMPA获批（2025-12，MANEUVER）；FDA批准（2026-11-10，Pimjetmi） | 与已上市CSF1R抑制剂差异化 |
 | Cabiralizumab | BMS/Five Prime | 抗CSF1R | 胰腺癌组合 | 开发受挫 | 随机证据不足 |
 | PF-04136309 | Pfizer | CCR2抑制 | 胰腺癌历史研究 | 历史项目 | 募集轴补偿与肺毒性 |
 
@@ -169,34 +169,37 @@ VEGF不只是血管生成因子，也抑制树突细胞成熟、促进Treg/MDSC�
 
 > **临床/研究亮点：** **ECHO-301是组合开发的反例教材。**Epacadostat与pembrolizumab有完整机制和早期响应信号，却在未经通路标志物选择的III期黑色素瘤研究中未改善PFS或OS，终结了“机制合理即可叠加ICI”的假设。
 
-## 10.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 10.7 2025下半年—2026年关键进展（截至2026-12-03）
 
 2025年7月至2026年11月，微环境干预领域新增的“硬证据”主要来自与ICI组合的血管、先天免疫和溶瘤病毒策略，而不是单独的髓系或代谢靶点。本次检索未见CD47/SIRPα、IDO1或腺苷通路的新III期阳性结果；CSF1R与HIF-2α则在明确依赖相应通路的肿瘤中继续获批。
 
 ### 表10-5：2025下半年—2026年TME相关关键事件
 
-**十项与微环境调节直接相关的监管和数据事件**
+**十一项与微环境调节直接相关的监管和数据事件**
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
 | 2025-11（SITC 2025） | HARMONi-A最终OS：ivonescimab+化疗 vs 化疗 HR 0.74（p=0.019） | III期数据（中国） | PD-1×VEGF共定位策略首个III期OS阳性 |
 | 2025-11-21 / 2026-07-10 | EV+帕博利珠单抗相继获批不适合/适合顺铂MIBC围手术期 | FDA批准 | ADC诱导的抗原释放与PD-1阻断组合进入可治愈场景，见[第2章](02-immunotherapy.md) |
-| 2025-12 | Pimicotinib（CSF1R）在中国获批TGCT；FDA于2026-01受理NDA | NMPA批准 | MANEUVER：第25周ORR 54.0% vs 3.2% |
-| 2026-01 | FDA受理ivonescimab BLA（PDUFA 2026-11-14） | 监管 | 多区域HARMONi的OS HR 0.79未达显著，审评结果晚于本库截止日 |
+| 2025-12 | Pimicotinib（CSF1R）在中国获批TGCT；FDA于2026-01受理NDA，2026-11-10批准 | NMPA批准（后获FDA批准） | MANEUVER：第25周ORR 54.0% vs 3.2% |
+| 2026-01 | FDA受理ivonescimab BLA（PDUFA 2026-11-14） | 监管 | 多区域HARMONi的OS HR 0.79未达显著；FDA已发出CRL（2026-11-15公告，见本表末行） |
 | 2026-05-28 | 度伐利尤单抗+BCG获批BCG初治高危NMIBC | FDA批准 | 局部先天免疫刺激与PD-L1阻断组合；POTOMAC DFS HR 0.68 |
 | 2026年中（ASCO 2026） | HARMONi-6：ivonescimab+化疗对比替雷利珠单抗+化疗，鳞状NSCLC OS HR 0.66 | III期数据（中国） | ≥3级出血3% vs 1%，血管相关毒性需随访 |
 | 2026-06-12 | Belzutifan+帕博利珠单抗获批中高危/高危透明细胞RCC术后辅助 | FDA批准 | LITESPARK-022（n=1841）：DFS HR 0.72 |
 | 2026-08-06 | RP1（vusolimogene oderparepvec）联合nivolumab获加速批准，PD-1治疗后进展的不可切除晚期皮肤黑色素瘤 | FDA加速批准 | IGNYTE（n=140）ORR 24.2%；细胞、组织与基因治疗咨询委员会10:3支持；确证研究IGNYTE-3 |
 | 2026-09-24 | Belzutifan+lenvatinib获批PD-(L)1治疗后晚期透明细胞RCC | FDA批准 | LITESPARK-011（n=747）：对比cabozantinib PFS HR 0.74，ORR 53% vs 40% |
 | 2026-10-14 | Anktiva（IL-15超激动剂）+BCG扩展至BCG无应答的高级别单纯乳头状NMIBC | FDA批准（适应症扩展） | 依据2024年CIS队列证据外推，未新增临床试验；较PDUFA日期（2027-01-06）提前 |
+| 2026-11-15 | Summit公告FDA拒绝批准ivonescimab+化疗用于EGFR-TKI治疗后EGFR突变NSCLC（完全回应函，CRL） | 监管（CRL） | 据Fierce报道CRL落款2026-11-13；FDA认为缺乏统计学显著的OS改善时有效性未确立；并指出HARMONi约93%的PFS事件来自中国入组；ivonescimab在中国已获批多项NSCLC适应症 |
 
 PD-1×VEGF双抗是本期最受关注的TME相关分子类别。它把抗VEGF的血管正常化与PD-1阻断绑定在同一分子上，理论上利用肿瘤高VEGF环境实现共定位；但中国HARMONi-A、HARMONi-6的OS获益与多区域HARMONi的OS未达显著并存，提示人群、对照方案和后续治疗都可能改变“免疫–血管协同”的净效应。出血等血管相关毒性也必须与ICI免疫毒性分开评估。
 
 局部先天免疫刺激、细胞因子和溶瘤病毒则从“启动不足”环节切入：POTOMAC把BCG灌注与PD-L1阻断结合，Anktiva以IL-15超激动剂增强BCG的NK/T细胞效应，RP1把溶瘤病毒的原位疫苗效应与PD-1阻断结合。它们都对应表10-4中“抗原/启动不足”的缺口，但POTOMAC有随机DFS证据，Anktiva乳头状适应症依据CIS队列外推，RP1属于单臂加速批准，证据强度不同，不能等量齐观。
 
-髓系与代谢靶点仍处于“机制明确、随机证据不足”的阶段。CSF1R在TGCT等CSF1驱动肿瘤中继续获益（vimseltinib 2025-02获FDA批准，pimicotinib 2025-12获NMPA批准、FDA审评中），但在一般实体瘤TAM重编程上尚无随机阳性；CD47/SIRPα赛道在magrolimab终止后整体收缩，evorpacept转向CD47高表达人群富集，lemzoparlimab未见公开进展更新。HIF-2α抑制剂在2026年获得两项肾癌新批准（联合帕博利珠单抗辅助、联合lenvatinib后线），casdatifan进入III期，但其作用主要属于肿瘤细胞内在缺氧信号，教学上应与“改造免疫微环境”区分。
+髓系与代谢靶点仍处于“机制明确、随机证据不足”的阶段。CSF1R在TGCT等CSF1驱动肿瘤中继续获益（vimseltinib 2025-02获FDA批准，pimicotinib 2025-12获NMPA批准、2026-11-10获FDA批准），但在一般实体瘤TAM重编程上尚无随机阳性；CD47/SIRPα赛道在magrolimab终止后整体收缩，evorpacept转向CD47高表达人群富集，lemzoparlimab未见公开进展更新。HIF-2α抑制剂在2026年获得两项肾癌新批准（联合帕博利珠单抗辅助、联合lenvatinib后线），casdatifan进入III期，但其作用主要属于肿瘤细胞内在缺氧信号，教学上应与“改造免疫微环境”区分。
 
-> **临床/研究亮点：** **PD-1×VEGF双抗把“血管正常化+解除抑制”压缩进一个分子。**HARMONi-A最终OS HR 0.74显示机制可转化为生存获益，但多区域HARMONi的OS未达统计学显著，说明微环境组合的获益高度依赖人群与对照设计；在FDA作出决定前，不宜把区域性研究结论直接外推到全球标准治疗。
+**2026-11-13至2026-12-03增补：**窗口期内TME领域最具决定性的事件是FDA拒绝批准ivonescimab（Summit于2026-11-15公告收到CRL）：首个申请美国上市的PD-1×VEGF双抗因HARMONi总生存未达统计学显著而收到完全回应函（CRL），FDA同时质疑以中国为主的入组能否外推至美国人群。这意味着“血管正常化+PD-1阻断”在美国的监管门槛是总生存而非PFS，对比帕博利珠单抗的全球研究（如HARMONi-3）的OS数据将决定该类别能否在美国获批。另补记一项窗口前、上一版未及收录的决定：选择性CSF1R抑制剂pimicotinib已于2026-11-10获FDA批准用于症状性TGCT。本期未检索到CD47/SIRPα、细胞因子或其他髓系靶点的新III期结果。
+
+> **临床/研究亮点：** **PD-1×VEGF双抗把“血管正常化+解除抑制”压缩进一个分子。**HARMONi-A最终OS HR 0.74显示机制可转化为生存获益，但多区域HARMONi的OS未达统计学显著，说明微环境组合的获益高度依赖人群与对照设计；FDA已以OS未达统计学显著为由发出CRL（2026-11-15公告），印证了不宜把区域性研究结论直接外推到全球标准治疗。
 
 ## 主要参考来源
 
@@ -221,8 +224,11 @@ PD-1×VEGF双抗是本期最受关注的TME相关分子类别。它把抗VEGF的
 - Targeted Oncology. FDA Grants Accelerated Approval to RP1 Plus Nivolumab in Advanced Melanoma. 2026. [Targeted Oncology](https://www.targetedonc.com/view/fda-grants-accelerated-approval-to-rp1-plus-nivolumab-in-advanced-melanoma)
 - OncLive. FDA Approves Nogapendekin Alfa Inbakicept Plus BCG for High-Grade Papillary-Only BCG-Unresponsive NMIBC. 2026. [OncLive](https://www.onclive.com/view/fda-approves-nogapendekin-alfa-inbakicept-plus-bcg-for-high-grade-papillary-only-bcg-unresponsive-nmibc)
 - ALX Oncology. First Quarter 2026 Financial Results and Corporate Update (evorpacept ASPEN-09). 2026. [Press release](https://www.barchart.com/story/news/1799817/alx-oncology-reports-first-quarter-2026-financial-results-and-provides-corporate-update)
+- Targeted Oncology. FDA Does Not Approve Ivonescimab for EGFR-Mutant NSCLC (HARMONi). 2026. [Targeted Oncology](https://www.targetedonc.com/view/fda-does-not-approve-ivonescimab-for-egfr-mutant-nsclc-harmoni)
+- Fierce Pharma. FDA's complete response letter for Summit's ivonescimab cites China-heavy data beyond survival miss. 2026. [Fierce](https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss)
+- OncLive. FDA Approves Pimicotinib for Symptomatic TGCT. 2026. [OncLive](https://www.onclive.com/view/fda-approves-pimicotinib-for-symptomatic-tgct)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

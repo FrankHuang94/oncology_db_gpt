@@ -1,6 +1,6 @@
 # 第07章：蛋白降解技术（PROTAC与分子胶）
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -154,7 +154,7 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 
 > **临床/研究亮点：** **Vepdegestrant把PROTAC带到获批终点。**VERITAC-2在既往CDK4/6抑制剂联合内分泌治疗后的ER+/HER2−晚期乳腺癌中比较vepdegestrant与氟维司群：ESR1突变人群中位PFS 5.0对2.1个月（HR 0.57），ORR 19%对4%，OS尚不成熟；FDA于2026-05-01仅批准ESR1突变适应症，并配套Guardant360 CDx。它证明口服PROTAC可以通过注册级随机试验，也显示降解剂的优势首先出现在耐药突变人群，而非“对所有ER+患者都更强”。
 
-## 07.6 2025下半年—2026年关键进展（截至2026-11-12）
+## 07.6 2025下半年—2026年关键进展（截至2026-12-03）
 
 2026年是靶向蛋白降解从“临床概念验证”走到“监管获批”的分界年：异双功能PROTAC和CRBN分子胶各有首个产品获得FDA批准。本节汇总已核实的监管、临床与交易事件，并把同一ER赛道的竞争药物一并列出，以便评估降解剂的真实定位。
 
@@ -175,15 +175,19 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 | 2026-09-04 | Camizestrant（Etcamah）加速批准 | 竞争药物（ctDNA引导SERD） | 在影像进展前按ESR1突变换药 |
 | 2026-09-18 | Imlunestrant+abemaciclib获批 | 竞争药物（SERD组合） | 口服SERD与CDK4/6i组合进入ESR1m后线 |
 | 2026-10 | Nurix终止NX-2127 | 管线收缩 | 聚焦bexobrutideg |
-| 2026-12-18（PDUFA） | Giredestrant+依维莫司（evERA）待决定 | 竞争药物（待批） | 截至2026-11-12尚无FDA决定 |
+| 2026-11-16 | Giredestrant（Wilserdly）+依维莫司（evERA）获FDA批准 | 竞争药物（口服SERD+mTOR抑制剂） | ESR1m人群PFS 10.0对5.5个月（HR 0.38）；较PDUFA目标日2026-12-18提前约4周 |
+| 2026-11-19 | BMS公布ASH 2026计划：mezigdomide III期SUCCESSOR-2完整结果列为晚期突破摘要，另有iberdomide EXCALIBER-RRMM的PFS/MRD分析和golcadomide II期GOLSEEK-2（初诊FL）口头报告 | 会议预告 | 会议于2026-12-12至15举行，数据不在本次截止范围内 |
+| 2026-11-23 | Giredestrant获批中高复发风险早期ER+/HER2−乳腺癌辅助单药（lidERA） | 竞争药物（口服SERD进入辅助） | 侵袭性复发或死亡风险降低30%；不要求ESR1突变 |
 
 > **临床/研究亮点：** **Iberdomide让“分子胶”从老药机制变成新药类别。**IMiD的CRBN机制是在上市后才被解释的；iberdomide则是按CRBN结合与IKZF1/3深度降解目标设计并获批的CELMoD。它以MRD阴性完全缓解率获得加速批准，延续了骨髓瘤领域把MRD作为早期终点的监管趋势，但最终价值仍取决于PFS和OS确证。
 
 **首个PROTAC获批证明了什么、没有证明什么。**Vepdegestrant的获批确认口服异双功能降解剂可以在随机III期中达到注册标准，700–1100 Da分子量并非口服给药的绝对障碍。但获益局限于ESR1突变人群，中位PFS绝对延长约3个月，与同期获批的口服SERD处于相近量级（跨试验比较仅供参考）；这说明在ER这类已有成熟配体的靶点上，“降解”本身尚未显示超越“拮抗+降解”型SERD的普遍优势。降解路线更大的差异化机会，仍在缺乏功能口袋、需要移除支架或对抑制剂耐药的靶点。
 
-**ER赛道的竞争决定降解剂的商业空间。**一年内ESR1突变后线出现SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药和PROTAC四类方案，且伴随诊断均为Guardant360 CDx。Vepdegestrant的位置将取决于组合数据、序贯顺序、支付方选择以及Rigel的商业化执行，而不只是单药PFS。
+**ER赛道的竞争决定降解剂的商业空间。**一年内ESR1突变后线出现SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药和PROTAC四类方案，且伴随诊断均为Guardant360 CDx；2026-11-16 giredestrant+依维莫司（伴随诊断为FoundationOne Liquid CDx）获批后增至五类。Vepdegestrant的位置将取决于组合数据、序贯顺序、支付方选择以及Rigel的商业化执行，而不只是单药PFS。
 
-**BTK降解剂与CELMoD进入注册阶段，平台公司收缩聚焦。**BTK降解剂已进入头对头III期：BeOne的tacabrutideg（BGB-16673）包括与pirtobrutinib比较的III期，Nurix的bexobrutideg同时以关键II期DAYBreak CLL-201支持加速批准、以III期DAYBreak CLL-306（对pirtobrutinib）支持完全批准，说明降解剂必须证明优于非共价BTK抑制剂，而不只是“能覆盖耐药突变”。CELMoD方面，iberdomide已获批，mezigdomide在SUCCESSOR-2中取得PFS获益，但骨髓抑制明显更重。与此同时，Arvinas/Pfizer把首个获批PROTAC的全球商业化交给Rigel，Kymera、C4和Nurix都缩减了肿瘤降解管线，说明“首个获批”并未自动带来平台估值或商业化能力。BTK降解剂III期编号（CaDAnCe-302/303/304）在不同来源中不一致，以注册信息为准 [待核实]。
+**BTK降解剂与CELMoD进入注册阶段，平台公司收缩聚焦。**BTK降解剂已进入头对头III期：BeOne的tacabrutideg（BGB-16673）包括与pirtobrutinib比较的III期，Nurix的bexobrutideg同时以关键II期DAYBreak CLL-201支持加速批准、以III期DAYBreak CLL-306（对pirtobrutinib）支持完全批准，说明降解剂必须证明优于非共价BTK抑制剂，而不只是“能覆盖耐药突变”。CELMoD方面，iberdomide已获批，mezigdomide在SUCCESSOR-2中取得PFS获益，但骨髓抑制明显更重。与此同时，Arvinas/Pfizer把首个获批PROTAC的全球商业化交给Rigel，Kymera、C4和Nurix都缩减了肿瘤降解管线，说明“首个获批”并未自动带来平台估值或商业化能力。Tacabrutideg对pirtobrutinib的III期注册号为NCT06973187（共价BTKi经治R/R CLL/SLL）；BTK降解剂III期研究代号（CaDAnCe-302/303/304）与注册号的对应关系在不同来源中仍不一致 [待核实]。
+
+**2026-11-13至2026-12-03增补：**本窗口降解剂本身没有新的监管决定，变化来自竞争格局：giredestrant一周内先后获批ESR1突变晚期（联合依维莫司）和早期辅助两项适应症，ESR1突变后线由此有五类获批方案（SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药、PROTAC、SERD+mTOR抑制剂），且口服SERD率先进入辅助治疗；vepdegestrant若要扩大人群，需要组合或更早线的随机数据。CELMoD方面，BMS预告在ASH 2026（2026-12-12至15）以晚期突破摘要报告SUCCESSOR-2完整结果，并公布iberdomide EXCALIBER-RRMM的PFS/MRD和golcadomide一线FL数据；BTK降解剂tacabrutideg与bexobrutideg的III期进展是下一观察点。
 
 ## 主要参考来源
 
@@ -215,8 +219,12 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 - C4 Therapeutics. Second quarter 2026 financial results and recent business highlights. 2026. [Press release](https://ir.c4therapeutics.com/news-releases/news-release-details/c4-therapeutics-reports-second-quarter-2026-financial-results)
 - Fierce Biotech. C4 Therapeutics halts BRAF degrader work to save cash for cemsidomide. 2025. [News](https://www.fiercebiotech.com/biotech/c4-therapeutics-halts-braf-degrader-work-save-cash-cemsidomide)
 - Fierce Biotech. Kymera zeros in on immunology, seeks partners for cancer candidates. 2024. [News](https://www.fiercebiotech.com/biotech/kymera-zeros-immunology-seeks-partners-cancer-candidates)
+- ASCO Post. FDA Approves Giredestrant Plus Everolimus for ESR1-Mutant Advanced Breast Cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-giredestrant-plus-everolimus-for-esr1-mutant-advanced-breast-cancer/)
+- ASCO Post. FDA Approves Adjuvant Giredestrant Monotherapy for Early-Stage Breast Cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
+- Bristol Myers Squibb. Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026. 2026. [Press release](https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx)
+- National Cancer Institute. Tacabrutideg versus pirtobrutinib in R/R CLL/SLL, NCT06973187. [Registry](https://www.cancer.gov/clinicaltrials/NCT06973187)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

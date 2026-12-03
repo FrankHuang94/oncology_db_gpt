@@ -1,6 +1,6 @@
 # 第06章：靶向小分子治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -116,6 +116,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | ALK | Alectinib | 二代 | 选择性ALK | ALK+ NSCLC | G1202R等 | Roche |
 | ALK | Brigatinib | 二代 | ALK多突变覆盖 | ALK+ NSCLC | 复合突变 | Takeda |
 | ALK/ROS1 | Lorlatinib | 三代大环 | 脑穿透ALK/ROS1 | ALK+ NSCLC | 复合ALK突变 | Pfizer |
+| ALK | Neladalkib | ALK选择性/TRK节省 | 脑穿透ALK抑制，设计覆盖G1202R及复合突变 | ALK TKI经治ALK+ NSCLC（2026-11加速） | 数据积累中 | Nuvalent（GSK） |
 | ROS1 | Entrectinib | 多靶点 | ROS1/TRK/ALK | ROS1 NSCLC/NTRK肿瘤 | 溶剂前沿突变 | Roche |
 | ROS1 | Repotrectinib | 下一代大环 | ROS1/TRK | ROS1 NSCLC/NTRK肿瘤 | 复合突变 | BMS |
 | ROS1 | Taletrectinib | 下一代ROS1/TRK | ROS1抑制、CNS活性 | ROS1+ NSCLC（2025-06） | 长期耐药谱待积累 | Nuvation Bio |
@@ -137,6 +138,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | PI3K/mTOR | Gedatolisib | 静脉pan-PI3K/mTOR | PI3K与mTOR双重抑制 | PIK3CA野生型HR+/HER2−乳腺癌（2026-07） | 数据积累中 | Celcuity |
 | ER | Imlunestrant | 口服SERD | ER拮抗并降解 | ESR1m ER+/HER2−乳腺癌（2025-09；联合abemaciclib 2026-09） | ESR1外旁路 | Eli Lilly |
 | ER | Camizestrant | 口服SERD | ER拮抗并降解 | ctDNA检出ESR1m后换药（联合CDK4/6i，2026-09加速） | 数据积累中 | AstraZeneca |
+| ER | Giredestrant | 口服SERD | ER拮抗并降解 | ESR1m晚期乳腺癌联合依维莫司（2026-11-16）；中高危I–III期ER+/HER2−早期乳腺癌辅助单药（2026-11-23） | 数据积累中 | Roche |
 | ER | Vepdegestrant | PROTAC/CRBN | 诱导ER泛素化降解 | ESR1m ER+/HER2−乳腺癌（2026-05） | 数据积累中 | Arvinas |
 | CDK4/6 | Palbociclib | 选择性 | RB磷酸化抑制 | HR+/HER2−乳腺癌；HR+/HER2+维持（2026-06） | RB1丢失/周期旁路 | Pfizer |
 | CDK4/6 | Ribociclib | 选择性 | RB磷酸化抑制 | HR+/HER2−乳腺癌 | RB1/CCNE1 | Novartis |
@@ -147,6 +149,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | ClpP/DRD2 | Dordaviprone | imipridone类 | ClpP激活+DRD2拮抗 | H3 K27M弥漫性中线胶质瘤（2025-08加速） | 数据积累中 | Jazz |
 | FLT3 | Gilteritinib | Type I | FLT3 ITD/TKD | 复发/难治AML | RAS/MAPK、F691L | Astellas |
 | BCR-ABL | Imatinib | Type II | 非活性构象 | CML/GIST | T315I等 | Novartis |
+| KIT | Bezuclastinib | 选择性KIT抑制剂 | 覆盖KIT活化环（外显子17/18）突变，与覆盖ATP结合口袋突变的sunitinib互补 | 伊马替尼经治晚期GIST（联合sunitinib，2026-11） | 数据积累中 | Cogent Biosciences |
 | BCR-ABL | Asciminib | 变构STAMP | 肉豆蔻酰口袋 | CML | ABL变构位点/复合突变 | Novartis |
 | HIF-2α | Belzutifan | 首创HIF-2α抑制剂 | 阻断HIF-2α转录活性 | VHL相关肿瘤；晚期ccRCC；联合pembrolizumab辅助（2026-06）；联合lenvatinib（2026-09） | 数据积累中 | Merck |
 | BTK | Zanubrutinib | 共价 | C481结合 | CLL/MCL/WM等 | C481/PLCG2 | BeOne（原BeiGene） |
@@ -180,7 +183,7 @@ Palbociclib、ribociclib和abemaciclib是三种药，不是“一、二、三代
 
 内分泌耐药中最常见的可测机制之一是*ESR1*配体结合域突变，它使雌激素受体在低雌激素环境下保持活性，削弱芳香化酶抑制剂（AI）的效果。2025—2026年FDA围绕这一节点批准了三种逻辑不同的药物：口服选择性雌激素受体降解剂（SERD）imlunestrant（2025-09-25单药，EMBER-3 ESR1突变人群PFS 5.5对3.8个月，HR 0.62；2026-09-18联合abemaciclib）；ER PROTAC vepdegestrant（2026-05-01，VERITAC-2 ESR1突变人群PFS 5.0对2.1个月，HR 0.57，见[第07章](07-protac-deg.md)）；以及以ctDNA监测为前提的camizestrant（2026-09-04加速批准）。三者的伴随诊断均为血浆Guardant360 CDx。
 
-SERENA-6在一线AI+CDK4/6抑制剂治疗期间定期检测ctDNA，出现*ESR1*突变而影像尚未进展时，即把AI换为camizestrant并保留CDK4/6抑制剂，中位PFS 16.0对9.2个月（HR 0.44）。这是FDA首次批准以ctDNA耐药突变而非影像进展触发换药的方案；ODAC曾于2026年4月以6:3投票反对，FDA随后延期审评补充ctDNA分析，最终给予加速批准，反映监管对“提前换药”能否转化为总生存和生活质量获益仍有保留。PIK3CA野生型人群则由静脉PI3K/mTOR抑制剂gedatolisib（Revtorpyk，2026-07-14）补位，VIKTORIA-1野生型队列中gedatolisib+氟维司群PFS 7.4对2.0个月；giredestrant联合依维莫司（evERA）的NDA已获受理，PDUFA目标日期为2026-12-18。
+SERENA-6在一线AI+CDK4/6抑制剂治疗期间定期检测ctDNA，出现*ESR1*突变而影像尚未进展时，即把AI换为camizestrant并保留CDK4/6抑制剂，中位PFS 16.0对9.2个月（HR 0.44）。这是FDA首次批准以ctDNA耐药突变而非影像进展触发换药的方案；ODAC曾于2026年4月以6:3投票反对，FDA随后延期审评补充ctDNA分析，最终给予加速批准，反映监管对“提前换药”能否转化为总生存和生活质量获益仍有保留。PIK3CA野生型人群则由静脉PI3K/mTOR抑制剂gedatolisib（Revtorpyk，2026-07-14）补位，VIKTORIA-1野生型队列中gedatolisib+氟维司群PFS 7.4对2.0个月；giredestrant联合依维莫司（evERA）已于2026-11-16获FDA批准（Wilserdly，较PDUFA目标日2026-12-18提前约4周），ESR1突变人群中位PFS 10.0对5.5个月（HR 0.38），伴随诊断为FoundationOne Liquid CDx。2026-11-23，giredestrant又凭lidERA（n=4170）获批中高复发风险I–III期ER+/HER2−早期乳腺癌辅助单药（不要求ESR1突变），侵袭性复发或死亡风险降低30%，成为首个同时覆盖早期与晚期乳腺癌的口服SERD。
 
 细胞周期药让癌细胞停止增殖，BH3模拟物则把存活依赖直接转化为线粒体凋亡。
 
@@ -246,9 +249,9 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 
 > **临床/研究亮点：** **组织学转化说明“基因仍在，疾病已变”。**部分EGFR突变肺腺癌在osimertinib后转为小细胞肺癌，原始EGFR突变可能仍可检测，但EGFR蛋白依赖下降、RB1/TP53背景和神经内分泌程序主导。只看ctDNA会漏掉治疗决策最重要的形态变化。
 
-## 06.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 06.7 2025下半年—2026年关键进展（截至2026-12-03）
 
-本节汇总2025-07-01至2026-11-12期间与本章相关的FDA批准和关键监管事件。日期为FDA决定日；“加速”指加速批准，“传统”指常规批准，单臂研究的长期获益仍以确证试验为准。表中同时纳入影响标准治疗的关键III期读出、突破性疗法认定和适应症撤销；CDK2/CDK4选择性抑制剂、突变选择性PI3Kα等早期管线本轮未逐项复核，未列入本表。
+本节汇总2025-07-01至2026-12-03期间与本章相关的FDA批准和关键监管事件。日期为FDA决定日；“加速”指加速批准，“传统”指常规批准，单臂研究的长期获益仍以确证试验为准。表中同时纳入影响标准治疗的关键III期读出、突破性疗法认定和适应症撤销；CDK2/CDK4选择性抑制剂、突变选择性PI3Kα等早期管线本轮未逐项复核，未列入本表。
 
 ### 表6-7：2025下半年—2026年靶向小分子关键事件
 
@@ -287,7 +290,11 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | 2026-09-24 | Belzutifan+lenvatinib用于PD-(L)1经治晚期ccRCC | 适应症扩展 | LITESPARK-011对卡博替尼PFS 14.6对10.6个月（HR 0.74） |
 | 2026-10-02 | Pirtobrutinib扩展至初治CLL/SLL（无del(17p)） | 适应症扩展 | BRUIN CLL-313对BR，PFS HR 0.20 |
 | 2026-10-07 | Tucatinib+曲妥珠+帕妥珠用于HER2+转移性乳腺癌维持 | 适应症扩展 | HER2CLIMB-05 PFS 24.9对16.3个月（HR 0.64） |
-| 2026-12-18（PDUFA） | Giredestrant+依维莫司（evERA）NDA审评中 | 待决定 | 截至2026-11-12尚无FDA决定 |
+| 2026-11-16 | Giredestrant（Wilserdly）+依维莫司用于ESR1m ER+/HER2−晚期乳腺癌 | 新分子 | evERA（n=373）ESR1m人群PFS 10.0对5.5个月（HR 0.38）；较PDUFA目标日（2026-12-18）提前约4周；FoundationOne Liquid CDx |
+| 2026-11-17 | Neladalkib（Nelkarmi）用于ALK+ NSCLC：alectinib为唯一既往ALK TKI后进展，或≥2种ALK TKI及含铂化疗后 | 新分子/加速 | ALKOVE-1 ORR 49%（alectinib后，n=67）/32%（≥2种TKI+化疗）；一线III期ALKAZAR（对alectinib）进行中 |
+| 2026-11-23 | Giredestrant单药用于中高复发风险I–III期ER+/HER2−早期乳腺癌辅助 | 适应症扩展 | lidERA（n=4170）：侵袭性复发或死亡风险降低30%；优先审评；不要求ESR1突变 |
+| 2026-11-24 | Bezuclastinib（Ekitna）+sunitinib用于伊马替尼经治晚期GIST | 新分子 | PEAK（n=413）PFS 16.5对9.2个月（HR 0.50）；ORR 46%对26%；早于PDUFA目标日（2026-11-30） |
+| 2026-12-18（PDUFA） | Tirabrutinib用于复发/难治原发中枢神经系统淋巴瘤（PCNSL）NDA审评中（加速批准路径） | 待决定 | II期PROSPECT（NCT04947319）；截至2026-12-03尚无FDA决定 |
 
 > **临床/研究亮点：** **RASolute 302让“不可成药”RAS获得总生存证据。**Daraxonrasib在二线转移性胰腺癌把中位OS从6.7个月延长到13.2个月（HR 0.40），并在无需伴随诊断的情况下获批，因为PDAC绝大多数由RAS突变驱动。它的意义不只是又一个KRAS药，而是证明直接抑制活化态RAS可在最难治的RAS驱动肿瘤中带来随机生存获益。
 
@@ -295,9 +302,11 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 
 **KRAS从“首个可成药”进入“类内竞争与纠错”。**RAS(ON)抑制剂获得首个OS获批，divarasib在头对头III期中同时改善PFS和OS，而adagrasib+cetuximab因确证试验失败被撤销CRC适应症，MRTX1133因药代问题终止。G12C领域的评价标准已从“有没有缓解”转向“与现有G12C抑制剂相比是否更好”，G12D和多RAS抑制剂则由突破性疗法认定加速推进。
 
-**ESR1突变成为内分泌治疗的新分水岭。**同一*ESR1*突变人群在一年内出现口服SERD单药、SERD+CDK4/6抑制剂、PROTAC和ctDNA引导提前换药四种已获批策略，且都依赖血浆ctDNA检测。临床选择将取决于前线治疗史、是否保留CDK4/6抑制剂、*PIK3CA*状态和检测时机，而不是单纯“哪种降解ER更强”。Giredestrant的决定和SERENA-6的总生存数据将决定这一格局是否继续分化。
+**ESR1突变成为内分泌治疗的新分水岭。**同一*ESR1*突变人群在一年内出现口服SERD单药、SERD+CDK4/6抑制剂、PROTAC和ctDNA引导提前换药四种已获批策略，且都依赖血浆ctDNA检测。临床选择将取决于前线治疗史、是否保留CDK4/6抑制剂、*PIK3CA*状态和检测时机，而不是单纯“哪种降解ER更强”。Giredestrant已于2026-11先后获批晚期（联合依维莫司）和早期辅助适应症，口服SERD由此进入可治愈阶段；SERENA-6的总生存数据将决定这一格局是否继续分化。
 
 **血液肿瘤靶向药向“固定疗程、可替换机制”演进。**Pirtobrutinib从共价BTKi耐药后的补救药进入一线，acalabrutinib+venetoclax提供全口服固定疗程，sonrotoclax与menin抑制剂把BCL-2和表观遗传依赖扩展到套细胞淋巴瘤和NPM1突变AML。共同问题是长期毒性、耐药突变（BTK非C481、BCL2、MEN1）和序贯顺序，需要随机研究和真实世界数据持续回答。
+
+**2026-11-13至2026-12-03增补：**本窗口FDA在本章领域批准4项：giredestrant在一周内先后获批ESR1突变晚期（联合依维莫司）与早期辅助（lidERA）适应症，口服SERD首次进入可治愈阶段，并以FoundationOne Liquid CDx形成与Guardant360 CDx并行的ctDNA伴随诊断；neladalkib以单臂ALKOVE-1获加速批准，延续“先后线、再一线”的路径；bezuclastinib+sunitinib以随机III期PEAK成为伊马替尼后GIST的新选择，说明针对KIT二次突变异质性的互补抑制剂组合可转化为随机PFS获益。待决事项包括tirabrutinib R/R PCNSL（PDUFA 2026-12-18）、zipalertinib经治EGFR exon20ins NSCLC（PDUFA 2027-02-27）以及2026-11-09受理的gedatolisib PIK3CA突变人群sNDA（PDUFA 2027-06-25）。ASH 2026（2026-12-12至15）摘要中menin抑制剂集中于一线联合和移植后维持，均为摘要级单臂数据，以会议报告为准。
 
 ## 主要参考来源
 
@@ -343,8 +352,20 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 - U.S. FDA. FDA approves belzutifan in combination with lenvatinib for advanced renal cell carcinoma with a clear cell component. 2026. [FDA](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component)
 - ASCO Post. FDA approval in renal cell carcinoma: adjuvant belzutifan with pembrolizumab. 2026. [News](https://ascopost.com/news/june-2026/fda-approval-in-renal-cell-carcinoma-adjuvant-belzutifan-with-pembrolizumab)
 - Roche. FDA accepts New Drug Application for giredestrant in ESR1-mutated, ER-positive advanced breast cancer. 2026. [Press release](https://www.roche.com/media/releases/med-cor-2026-02-20)
+- OncLive. FDA Approves Giredestrant Plus Everolimus for ER+/HER2–, ESR1-Mutated Metastatic Breast Cancer. 2026. [News](https://www.onclive.com/view/fda-approves-giredestrant-plus-everolimus-for-er-her2-esr1-mutated-metastatic-breast-cancer)
+- ASCO Post. FDA Approves Giredestrant Plus Everolimus for ESR1-Mutant Advanced Breast Cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-giredestrant-plus-everolimus-for-esr1-mutant-advanced-breast-cancer/)
+- ASCO Post. FDA Approves Adjuvant Giredestrant Monotherapy for Early-Stage Breast Cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
+- OncLive. FDA Approves Giredestrant for ER+/HER2– Stage I-III Breast Cancer. 2026. [News](https://www.onclive.com/view/fda-approves-giredestrant-for-er-her2-stage-i-iii-breast-cancer)
+- ASCO Post. FDA Grants Accelerated Approval to Neladalkib for ALK-Positive NSCLC. 2026. [News](https://www.ascopost.com/articles/2026/11-november/fda-grants-accelerated-approval-to-neladalkib-for-alk-positive-nsclc/)
+- Targeted Oncology. FDA approves neladalkib for ALK-positive NSCLC. 2026. [News](https://www.targetedonc.com/view/neladalkib-fda-approval-alk-positive-nsclc)
+- OncLive. FDA Approves Bezuclastinib Plus Sunitinib for Previously Treated GIST. 2026. [News](https://www.onclive.com/view/fda-approves-bezuclastinib-plus-sunitinib-for-previously-treated-gist)
+- ASCO Post. FDA Approves Bezuclastinib and Sunitinib for Advanced GIST. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-bezuclastinib-and-sunitinib-for-advanced-gist/)
+- OncLive. FDA Accepts NDA for Tirabrutinib in Relapsed/Refractory PCNSL. 2026. [News](https://www.onclive.com/view/fda-accepts-nda-for-tirabrutinib-in-relapsed-refractory-pcnsl)
+- Targeted Oncology. FDA Accepts NDA for Zipalertinib in EGFR Exon 20-Mutant Lung Cancer. 2026. [News](https://www.targetedonc.com/view/fda-accepts-nda-for-zipalertinib-in-egfr-exon-20-mutant-lung-cancer)
+- OncLive. Gedatolisib sNDA Accepted by FDA for PIK3CA-Mutated HR+/HER2– Advanced Breast Cancer. 2026. [News](https://www.onclive.com/view/gedatolisib-snda-accepted-by-fda-for-pik3ca-mutated-hr-her2-advanced-breast-cancer)
+- OncoDaily. Talha Badar: Menin Inhibitors at ASH 2026 Across AML Treatment. 2026. [News](https://oncodaily.com/science/talha-badar-aml-636217)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

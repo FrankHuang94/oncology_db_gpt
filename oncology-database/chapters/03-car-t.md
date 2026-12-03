@@ -1,6 +1,6 @@
 # 第03章：CAR-T细胞治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4 · 证据截止：2026-11-12。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
 
 ## 学习目标
 
@@ -62,7 +62,7 @@ CD28与4-1BB（CD137）是最常见共刺激域。CD28产生快速、强烈的PI
 
 ## 03.3 已批准CAR-T产品：靶点相似，产品并不等价
 
-截至2026年11月，FDA已批准七个自体CAR-T产品：五个CD19路径产品（Kymriah、Yescarta、Tecartus、Breyanzi、Aucatzyl）和两个BCMA产品（Abecma、Carvykti）；下一个BCMA候选anitocabtagene autoleucel（anito-cel，Arcellx与Kite共同开发）的BLA已于2026-02-23获FDA受理，PDUFA日期为2026-12-23，尚未获批。中国NMPA还批准了relma-cel、Fucaso、CNCT19等产品，并于2026-06-22批准全球首个用于实体瘤的CAR-T——Claudin18.2靶向的舒瑞基奥仑赛（satri-cel，商品名恺力美）。2025下半年以来标签继续前移与细分：Breyanzi于2025-12成为首个获批用于边缘区淋巴瘤的CAR-T，Yescarta于2026-02删除原发中枢神经系统淋巴瘤（PCNSL）使用限制，Tecartus的套细胞淋巴瘤适应症于2026-04由加速批准转为常规批准。下表使用代表性获批场景和关键注册研究，完整适应症需查最新版标签。
+截至2026-12-03，FDA已批准七个自体CAR-T产品：五个CD19路径产品（Kymriah、Yescarta、Tecartus、Breyanzi、Aucatzyl）和两个BCMA产品（Abecma、Carvykti）；下一个BCMA候选anitocabtagene autoleucel（anito-cel，Arcellx与Kite共同开发）的BLA已于2026-02-23获FDA受理，PDUFA日期为2026-12-23，截至2026-12-03尚未获批。中国NMPA还批准了relma-cel、Fucaso、CNCT19等产品，并于2026-06-22批准全球首个用于实体瘤的CAR-T——Claudin18.2靶向的舒瑞基奥仑赛（satri-cel，商品名恺力美）。2025下半年以来标签继续前移与细分：Breyanzi于2025-12成为首个获批用于边缘区淋巴瘤的CAR-T，Yescarta于2026-02删除原发中枢神经系统淋巴瘤（PCNSL）使用限制，Tecartus的套细胞淋巴瘤适应症于2026-04由加速批准转为常规批准。下表使用代表性获批场景和关键注册研究，完整适应症需查最新版标签。
 
 跨产品比较受到严重混杂。ZUMA、JULIET、TRANSCEND、KarMMa和CARTITUDE的入组、桥接治疗、中心经验、随访和终点评估不同。ORR与CR可描述抗肿瘤活性，但长期价值取决于缓解持续时间、无进展生存、总生存和后续移植。上市价格也只是产品采购部分，不包含单采、清淋、住院、ICU、感染治疗和长期随访；不同支付体系下净成本差异很大。
 
@@ -176,13 +176,13 @@ In vivo CAR-T试图在患者体内直接把CAR遗传信息递送给T细胞，省
 
 > **临床/研究亮点：** **实体瘤GD2-CAR提供“可行但未定型”的证据。**神经母细胞瘤研究显示部分患者可获得深度缓解，证明CAR-T能够在实体瘤中扩增并产生临床活性；但小样本、产品差异、既往治疗和持续性限制意味着它尚不能复制CD19 CAR-T的普遍范式。
 
-## 03.7 2025下半年—2026年关键进展（截至2026-11-12）
+## 03.7 2025下半年—2026年关键进展（截至2026-12-03）
 
-这18个月里CAR-T的变化集中在三条主线：监管实施负担显著下降（REMS取消）、已获批产品向更细分的淋巴瘤亚型与中枢神经系统扩展、以及实体瘤与体内递送首次产生监管级与人体级证据。相对地，FDA在此期间没有批准新的CAR-T产品：下一张可能的新票是PDUFA日期为2026-12-23的anito-cel。下表汇总可核实的关键事件。
+这18个月里CAR-T的变化集中在三条主线：监管实施负担显著下降（REMS取消）、已获批产品向更细分的淋巴瘤亚型与中枢神经系统扩展、以及实体瘤与体内递送首次产生监管级与人体级证据。相对地，FDA在此期间没有批准新的CAR-T产品：下一张可能的新票是PDUFA日期为2026-12-23的anito-cel（截至2026-12-03仍在审评中）。下表汇总可核实的关键事件。
 
-### 表3-6：CAR-T领域关键进展（2025-07至2026-11）
+### 表3-6：CAR-T领域关键进展（2025-07至2026-12）
 
-**十二项可核实的监管、临床与交易事件**
+**十三项可核实的监管、临床与交易事件**
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
@@ -198,6 +198,7 @@ In vivo CAR-T试图在患者体内直接把CAR遗传信息递送给T细胞，省
 | 2026-04 | Eli Lilly宣布以32.5亿美元预付、最高70亿美元收购Kelonia | 交易 | 体内BCMA CAR（KLN-1010），ASCO 2026报告18例 |
 | 2026-04-28 | Gilead完成对Arcellx的收购 | 交易 | 每股115美元现金加5美元CVR，隐含股权价值约78亿美元 |
 | 2026-06-22 | NMPA批准satri-cel（恺力美）用于Claudin18.2阳性晚期胃/GEJ腺癌 | 监管 | 全球首个获批用于实体瘤的CAR-T；中国定价约99万元人民币 |
+| 2026-11-18 | Pfizer与Starna Therapeutics（中国）就三项临床前体内CAR-T项目达成独家授权 | 交易 | 预付3.3亿美元、里程碑最高约23亿美元（总额约26亿美元）；首批适应症为自身免疫病，Pfizer同时获得该技术用于肿瘤的权利 |
 
 监管层面最具结构性影响的是REMS取消。它不改变CRS/ICANS的生物学，却改变了“谁能给药”：医院认证与院内备药的硬性门槛消失、驾驶与就近停留要求缩短至2周后，门诊和社区路径的可行性提高，这与Allogene在ALPHA3中把12例里的10例全程门诊管理、Caribou与Kelonia强调门诊给药的方向一致。与之并行的是毒性谱继续细化：Carvykti新增IEC-EC黑框警告和JC病毒再激活提示，说明“更宽的可及性”必须配“更细的识别清单”。
 
@@ -206,6 +207,8 @@ In vivo CAR-T试图在患者体内直接把CAR遗传信息递送给T细胞，省
 实体瘤与体内递送第一次产出了“可核查的硬结果”。satri-cel的随机II期把PFS的HR压到0.37并促成全球首个实体瘤CAR-T获批，但中位PFS约3个月、OS未达显著、CRS接近普遍，说明Claudin18.2路线的下一步价值在更早线次与巩固策略。体内CAR-T方面，2025—2026年的六笔以上并购（EsoBiotec、Capstan、Interius、Orbital、Orna、Kelonia）与J&J–Sail选择权交易，把估值推到了数据之前：目前唯一的人体缓解证据来自BCMA方向的小样本研究（ESO-T01的4例、KLN-1010的18例），且其中已出现与CAR扩增高峰相关的致死性事件。多数被收购平台的首个适应症还是自身免疫病，肿瘤读出会更晚。
 
 对读者的实践含义是：判断2026年之后的CAR-T新闻时，应先区分“监管负担变化”（REMS、标签限制删除）、“证据等级变化”（单臂扩展对随机确证）与“平台估值变化”（并购与首次人体数据）。这三类事件在媒体叙事中常被并列，但对患者可及性和疗效预期的含义完全不同。
+
+**2026-11-13至2026-12-03增补：**窗口期内CAR-T领域没有新的FDA或NMPA产品决定：anito-cel仍在审评，PDUFA日期为2026-12-23；Gilead/Kite计划在ASH 2026报告iMMagine-1最短随访18个月的更新，以及与双抗和其他CAR-T的匹配调整间接比较。体内CAR-T继续“交易先于数据”——Pfizer于2026-11-18以3.3亿美元预付引进Starna的三项临床前体内CAR-T项目（首批适应症为自身免疫病），进一步扩大大型药企在该赛道的布局，而肿瘤领域的人体证据仍限于BCMA方向的小样本研究。需注意ASH 2026年会日期为2026-12-12至15（新奥尔良），晚于本库截止日，其中体内CAR-T（CD19、CD20及CD19/BCMA等方向）摘要的结果需会后核实。
 
 ## 主要参考来源
 
@@ -230,8 +233,11 @@ In vivo CAR-T试图在患者体内直接把CAR遗传信息递送给T细胞，省
 - Fierce Biotech. Cell therapy biotech shares first clinical data for in vivo CAR-T that attracted $1B AstraZeneca acquisition. 2025. [Press release](https://www.fiercebiotech.com/biotech/cell-therapy-biotech-shares-first-clinical-data-vivo-car-t-attracted-1b-astrazeneca)
 - BioCentury. Lilly's Orna deal marks fifth takeout of an in vivo CAR T play in two years. 2026. [Press release](https://biocentury.com/article/658369/lilly-s-orna-deal-marks-fifth-takeout-of-an-in-vivo-car-t-play-in-two-years)
 - PMLiVE. Eli Lilly to acquire Kelonia Therapeutics in deal worth up to $7bn. 2026. [Press release](https://pmlive.com/pharma_news/eli-lilly-to-acquire-kelonia-therapeutics-in-deal-worth-up-to-7bn/)
+- Fierce Biotech. Pfizer enters in vivo CAR-T space via 3-program, $2.6B deal with China's Starna. 2026. [Fierce](https://www.fiercebiotech.com/biotech/pfizer-enters-vivo-car-t-space-3-program-26b-deal-chinas-starna)
+- Gilead Sciences. Gilead and Kite Advance Leadership With New Data Across Pipeline and Portfolio at ASH 2026. 2026. [Press release](https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026)
+- OncoDaily. In Vivo CAR-T Therapies to Watch at ASH 2026. 2026. [OncoDaily](https://oncodaily.com/hematology/in-vivo-car-t-ash-2026-637042)
 
 
 ---
 
-内容版本：2026.Q4（证据截止2026-11-12）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
