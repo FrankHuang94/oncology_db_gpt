@@ -1,6 +1,6 @@
 # 第07章：蛋白降解技术（PROTAC与分子胶）
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -78,7 +78,7 @@ E3并非仅按表达量选择。开发者还要考虑E3是否在疾病细胞中�
 
 Thalidomide、lenalidomide和pomalidomide结合CRBN，改变CRL4CRBN底物识别并降解转录因子IKZF1/3；在多发性骨髓瘤中，下游IRF4和MYC程序下降，同时存在免疫调节效应。药物的致畸性也来自新底物降解，说明“增加选择性”不等同于安全。CRBN、CUL4复合物或底物degron改变可导致耐药。
 
-新一代CELMoD（Cereblon E3 Ligase Modulator）如iberdomide、mezigdomide（CC-92480）和golcadomide通过更强或不同动力学的CRBN调节实现深度底物降解。它们在IMiD耐药骨髓瘤或淋巴瘤中进入中晚期研究。2026-08-13，iberdomide（Zenbexus）联合皮下达雷妥尤单抗和地塞米松获FDA加速批准，用于既往至少一线（含蛋白酶体抑制剂和免疫调节剂）治疗的复发/难治多发性骨髓瘤。依据是III期EXCALIBER-RRMM中任意时间MRD阴性完全缓解率41%对21%（对照为达雷妥尤单抗+硼替佐米+地塞米松，DVd；主要疗效人群n=420），这使iberdomide成为首个获批CELMoD，也是骨髓瘤首个以MRD为早期终点的加速批准；PFS作为双主要终点之一仍在随访。Mezigdomide的III期SUCCESSOR-2（联合卡非佐米+地塞米松）中位PFS 18.0对8.3个月（进展或死亡风险降低52%），但3–4级治疗期不良事件83.7%对56.5%，SUCCESSOR-1读出已推迟至2027年；golcadomide正在III期GOLSEEK-1中联合R-CHOP用于初治高危大B细胞淋巴瘤。感染、骨髓抑制和继发肿瘤风险仍需与疗效共同评估。它们是分子胶，不是经典双功能PROTAC。
+新一代CELMoD（Cereblon E3 Ligase Modulator）如iberdomide、mezigdomide（CC-92480）和golcadomide通过更强或不同动力学的CRBN调节实现深度底物降解。它们在IMiD耐药骨髓瘤或淋巴瘤中进入中晚期研究。2026-08-13，iberdomide（Zenbexus）联合皮下达雷妥尤单抗和地塞米松获FDA加速批准，用于既往至少一线（含蛋白酶体抑制剂和免疫调节剂）治疗的复发/难治多发性骨髓瘤。依据是III期EXCALIBER-RRMM中任意时间MRD阴性完全缓解率41%对21%（对照为达雷妥尤单抗+硼替佐米+地塞米松，DVd；主要疗效人群n=420），这使iberdomide成为首个获批CELMoD，也是骨髓瘤首个以MRD为早期终点的加速批准；另一主要终点PFS已在ASH 2026报告：全部800例中，IberDd对DVd中位PFS 42.1对19.7个月（HR 0.49，95% CI 0.39–0.61），代价是3–4级中性粒细胞减少81.6%对12.4%。Mezigdomide的III期SUCCESSOR-2（联合卡非佐米+地塞米松）中位PFS 18.0对8.3个月（进展或死亡风险降低52%），但3–4级治疗期不良事件83.7%对56.5%，SUCCESSOR-1（NCT05519085）读出已推迟至2027年；该三联方案的NDA正在FDA审评，PDUFA日期为2027-05-13；golcadomide正在III期GOLSEEK-1中联合R-CHOP用于初治高危大B细胞淋巴瘤（读出已由2028年提前至2027年），另有联合利妥昔单抗用于复发/难治滤泡性淋巴瘤的III期（NCT06911502）。感染、骨髓抑制和继发肿瘤风险仍需与疗效共同评估。它们是分子胶，不是经典双功能PROTAC。
 
 发现方法包括表型筛选、CRISPR耐药筛选、化学蛋白组学和结构设计。若某化合物的细胞活性依赖特定E3，耐药克隆富集E3或底物界面突变，且蛋白组显示选择性降解，就可建立机制链。结构预测可帮助优化已知胶界面，但从任意蛋白表面设计分子胶仍比优化传统口袋困难。
 
@@ -88,41 +88,41 @@ Thalidomide、lenalidomide和pomalidomide结合CRBN，改变CRL4CRBN底物识别
 
 ## 07.4 临床管线与主要公司
 
-第一波临床PROTAC集中在已有配体和成熟生物学的核受体。Vepdegestrant（ARV-471）降解ER，III期VERITAC-2在ESR1突变人群中相对氟维司群改善PFS，并于2026-05-01获FDA批准（Veppanu），成为首个获批PROTAC；bavdegalutamide（ARV-110）和luxdegalutamide（ARV-766）面向AR耐药谱：Arvinas已计划在现有试验完成后收尾bavdegalutamide，luxdegalutamide则于2024年以1.5亿美元首付授权给Novartis（代号JSB462），目前处于I/II期并开展联合Lu-177 PSMA的II期研究；BMS的AR配体导向降解剂BMS-986365已进入III期rechARge（NCT06764485，对比研究者选择的ARPI或多西他赛）。第二波扩展至BTK、BRAF、EGFR、STAT3、BCL6和KRAS G12D，希望通过移除支架或耐药突变蛋白获得差异。
+第一波临床PROTAC集中在已有配体和成熟生物学的核受体。Vepdegestrant（ARV-471）降解ER，III期VERITAC-2在ESR1突变人群中相对氟维司群改善PFS，并于2026-05-01获FDA批准（Veppanu），成为首个获批PROTAC；bavdegalutamide（ARV-110）和luxdegalutamide（ARV-766）面向AR耐药谱：Arvinas已计划在现有试验完成后收尾bavdegalutamide，luxdegalutamide则于2024年以1.5亿美元首付授权给Novartis（代号JSB462），目前处于I/II期并开展联合Lu-177 PSMA的II期研究；BMS的AR配体导向降解剂BMS-986365（dezandrodeg）曾由I期直接进入III期rechARge（NCT06764485），但2026年第二季度财报已把该项目及gridegalutamide移出管线，AstraZeneca也因药代动力学原因终止AZD9750，AR降解在大型药企中明显收缩，luxdegalutamide因此可能是目前进展最靠前的AR降解剂。第二波扩展至BTK、BRAF、EGFR、STAT3、BCL6和KRAS G12D，希望通过移除支架或耐药突变蛋白获得差异。
 
-Arvinas建立PROTAC Discovery Engine；C4 Therapeutics使用TORPEDO平台；Kymera以Pegasus平台探索STAT3、MDM2等；Nurix的DELigase结合E3发现和降解/抑制，bexobrutideg（NX-5948）为可脑穿透BTK降解剂。2025—2026年各平台公司明显收缩聚焦：Kymera自2024年起把资源转向免疫学，KT-333和KT-253仅在有合作方时推进到I期之后；C4 Therapeutics于2025-05停止投入CFT1946（不推进至I期以后、寻求合作），集中资源于cemsidomide；Nurix于2026-10终止NX-2127，把资源集中于bexobrutideg；J&J于2025-12-29以30.5亿美元现金完成收购Halda Therapeutics，获得RIPTAC诱导邻近平台及前列腺癌口服候选药HLD-0915（RIPTAC通过诱导靶蛋白与必需蛋白形成复合物杀伤肿瘤细胞，并不以降解为机制）。Foghorn主要聚焦染色质调控系统，其BRD9项目属于相邻降解路线，但公司不能简单归类为纯PROTAC。Cullgen由Yue Xiong、Jian Jin等共同创立并获得GNI集团早期资金支持，公开资料不支持“百济神州分拆”说法。
+Arvinas建立PROTAC Discovery Engine；C4 Therapeutics使用TORPEDO平台；Kymera以Pegasus平台探索STAT3、MDM2等；Nurix的DELigase结合E3发现和降解/抑制，bexobrutideg（NX-5948）为可脑穿透BTK降解剂，2026-06与Roche达成共同开发和商业化合作（首付款7亿美元）。2025—2026年各平台公司明显收缩聚焦：Kymera自2024年起把资源转向免疫学，KT-333和KT-253仅在有合作方时推进到I期之后；C4 Therapeutics于2025-05停止投入CFT1946（不推进至I期以后、寻求合作），集中资源于cemsidomide；Nurix于2026-10终止NX-2127，把资源集中于bexobrutideg；J&J于2025-12-29以30.5亿美元现金完成收购Halda Therapeutics，获得RIPTAC诱导邻近平台及前列腺癌口服候选药HLD-0915（RIPTAC通过诱导靶蛋白与必需蛋白形成复合物杀伤肿瘤细胞，并不以降解为机制）。Foghorn主要聚焦染色质调控系统，其BRD9项目属于相邻降解路线，但公司不能简单归类为纯PROTAC。Cullgen由Yue Xiong、Jian Jin等共同创立并获得GNI集团早期资金支持，公开资料不支持“百济神州分拆”说法。
 
-中国公司与跨国药企同步布局。BeiGene/BeOne的BGB-16673为BTK降解剂，Astellas的ASP3082靶向KRAS G12D；海思科等开发BTK降解项目，Hinova/海创药业推进AR降解。项目代码、合作方和阶段频繁变化。表中主要项目阶段已于2026.Q4按公司披露和注册信息复核；ARV-393、CFT8919、ASP3082、AC682、HSK29116、HP518和ORM-5029等早期项目沿用2025.Q2信息 [待核实]，不把临床前项目写成临床资产。
+中国公司与跨国药企同步布局。BeiGene/BeOne的BGB-16673为BTK降解剂，Astellas的ASP3082（setidegrasib）靶向KRAS G12D，已启动一线胰腺癌（NCT07409272）和经治NSCLC（NCT07566052）两项III期；海思科等开发BTK降解项目，Hinova/海创药业推进AR降解。项目代码、合作方和阶段频繁变化。表中项目阶段已于2026-12-23按ClinicalTrials.gov登记状态和公司披露逐项复核；“I期已完成/终止”指登记试验状态，不等于公司正式宣布放弃项目。不把临床前项目写成临床资产。
 
 ### 表7-3：PROTAC/分子胶临床管线
 
 **二十三个临床阶段或历史临床阶段靶向降解项目（含2个已获FDA批准）**
 
-| 项目 | 公司 | 类型/E3 | 靶点 | 适应症 | 阶段（截至2026.Q4） | 试验/备注 | 关键问题 |
+| 项目 | 公司 | 类型/E3 | 靶点 | 适应症 | 阶段（截至2026-12-23） | 试验/备注 | 关键问题 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vepdegestrant / ARV-471 | Arvinas/Pfizer（2026-05与Rigel签署全球权益授权） | PROTAC/CRBN | ER | ESR1m ER+/HER2−乳腺癌 | FDA批准（2026-05-01，Veppanu） | VERITAC-2；Guardant360 CDx | 仅ESR1突变获批；与口服SERD及ctDNA策略竞争 |
 | Bavdegalutamide / ARV-110 | Arvinas | PROTAC/CRBN | AR | mCRPC | 收尾（现有试验完成后停止） | ARDENT | AR突变选择与组合 |
-| Luxdegalutamide / ARV-766（JSB462） | Novartis（自Arvinas授权） | PROTAC/CRBN | AR | mCRPC | I/II期；联合Lu-177 PSMA的II期（NCT07047118） | NCT05067140 | 广谱AR降解和口服暴露 |
-| BMS-986365 / CC-94676 | BMS | 配体导向AR降解剂 | AR | mCRPC | III期（rechARge，NCT06764485） | 降解+拮抗双机制 | QTc延长/心动过缓 |
-| ARV-393 | Arvinas | PROTAC | BCL6 | B细胞淋巴瘤 | I期 | 早期临床 | 正常生发中心生物学 |
-| Cemsidomide / CFT7455 | C4 Therapeutics | MonoDAC/CRBN | IKZF1/3 | MM/NHL | II期MOMENTUM（2026-02首例给药；数据2027） | NCT04756726；计划≥4线加速批准申报 | 与CELMoD差异化 |
+| Luxdegalutamide / ARV-766（JSB462） | Novartis（自Arvinas授权） | PROTAC/CRBN | AR | mCRPC | I/II期；联合Lu-177 PSMA的II期（NCT07047118）；联合tulmimetostat的I/II期（NCT07206056） | NCT05067140 | 广谱AR降解和口服暴露 |
+| BMS-986365 / CC-94676（dezandrodeg） | BMS | 配体导向AR降解剂 | AR | mCRPC | 已移出管线（2026年第二季度财报） | III期rechARge（NCT06764485）登记为停止入组；公司未说明原因 | QTc延长/心动过缓；I期PSA应答的III期转化未知 |
+| Zaloblideg / ARV-393 | Arvinas | PROTAC | BCL6 | nTFHL-AI等B/T细胞淋巴瘤 | I期；2026-12获快速通道（nTFHL-AI） | NCT06393738；含联合glofitamab队列 | 中性粒细胞减少、转氨酶升高与治疗窗 |
+| Cemsidomide / CFT7455 | C4 Therapeutics | MonoDAC/CRBN | IKZF1/3 | MM/NHL | II期MOMENTUM（NCT07284758，2026-02首例给药；数据2027） | I期NCT04756726；计划≥4线加速批准申报 | 与CELMoD差异化 |
 | CFT1946 | C4 Therapeutics | BiDAC | BRAF V600X | 实体瘤 | 停止投入（2025-05，不推进I期以后，寻求合作） | NCT05668585 | 突变选择和MAPK反馈 |
-| CFT8919 | C4 Therapeutics | BiDAC | EGFR L858R | NSCLC | I期 | 早期临床 | 脑暴露与共突变 |
+| CFT8919 | C4 Therapeutics（大中华区贝达药业） | BiDAC | EGFR L858R | NSCLC | I期（中国，入组中） | NCT06641609 | 脑暴露与共突变 |
 | CFT8634 | C4 Therapeutics | BiDAC | BRD9 | SMARCB1缺失肿瘤 | 项目终止 | 历史I期 | 暴露/疗效窗口 |
-| KT-333 | Kymera | PROTAC | STAT3 | 血液瘤/实体瘤 | I期；仅在合作下推进 | NCT05225584 | 正常免疫功能和组织PD |
-| KT-253 | Kymera | PROTAC | MDM2 | AML/实体瘤 | I期；仅在合作下推进 | NCT05775406 | p53背景与骨髓毒性 |
-| NX-2127 | Nurix | 降解剂/CRBN | BTK+IKZF1/3 | B细胞恶性肿瘤 | 已终止（2026-10） | NCT04830137 | 多底物贡献与毒性 |
-| Bexobrutideg / NX-5948 | Nurix | 降解剂/CRBN | BTK | CLL/WM等 | 关键II期DAYBreak CLL-201+III期DAYBreak CLL-306（对pirtobrutinib，2026启动） | NCT07221500；可脑穿透 | 耐药BTK覆盖与持续性 |
-| Tacabrutideg / BGB-16673 | BeOne/BeiGene | BTK degrader | BTK | B细胞恶性肿瘤 | III期（R/R CLL，含对pirtobrutinib头对头，2025Q4起入组） | CaDAnCe-101；III期编号各来源不一 | 多线BTKi后活性 |
-| ASP3082 | Astellas | PROTAC | KRAS G12D | 实体瘤 | I期 | NCT05382559 | RAS降解深度与输注/给药 |
-| Mezigdomide / CC-92480 | BMS/Celgene | CELMoD/CRBN胶 | IKZF1/3 | 多发性骨髓瘤 | III期SUCCESSOR-2阳性（2026）；SUCCESSOR-1推迟至2027 | SUCCESSOR系列 | 骨髓抑制与感染 |
-| Iberdomide / CC-220 | BMS/Celgene | CELMoD/CRBN胶 | IKZF1/3 | 多发性骨髓瘤 | FDA加速批准（2026-08-13，Zenbexus） | EXCALIBER-RRMM；联合Dara-SC+Dex | MRD终点需PFS确证 |
-| Golcadomide / CC-99282 | BMS | CELMoD/CRBN胶 | IKZF1/3 | 初治高危LBCL等NHL | III期（GOLSEEK-1，联合R-CHOP） | NCT06356129 | 免疫效应与骨髓毒性 |
+| KT-333 | Kymera | PROTAC | STAT3 | 血液瘤/实体瘤 | I期已完成；仅在合作下推进 | NCT05225584 | 正常免疫功能和组织PD |
+| KT-253 | Kymera | PROTAC | MDM2 | AML/实体瘤 | I期已完成；仅在合作下推进 | NCT05775406 | p53背景与骨髓毒性 |
+| Zelebrudomide / NX-2127 | Nurix | 降解剂/CRBN | BTK+IKZF1/3 | B细胞恶性肿瘤 | 已终止（2026-10） | NCT04830137 | 多底物贡献与毒性 |
+| Bexobrutideg / NX-5948 | Nurix/Roche | 降解剂/CRBN | BTK | CLL/WM等 | 关键II期DAYBreak CLL-201+III期DAYBreak CLL-306（对pirtobrutinib，NCT07516093，入组中） | NCT07221500；可脑穿透 | 耐药BTK覆盖与持续性 |
+| Tacabrutideg / BGB-16673 | BeOne/BeiGene | BTK degrader | BTK | B细胞恶性肿瘤 | III期×4（CaDAnCe-302/303/304/306，R/R CLL/SLL） | CaDAnCe-101（NCT05006716）；III期见正文 | 多线BTKi后活性 |
+| Setidegrasib / ASP3082 | Astellas | PROTAC | KRAS G12D | 胰腺癌/NSCLC | III期（一线PDAC联合化疗：NCT07409272；经治NSCLC对多西他赛：NCT07566052） | I期NCT05382559 | RAS降解深度与输注/给药 |
+| Mezigdomide / CC-92480 | BMS/Celgene | CELMoD/CRBN胶 | IKZF1/3 | 多发性骨髓瘤 | FDA审评中（联合卡非佐米+地塞米松，PDUFA 2027-05-13） | SUCCESSOR-2（NCT05552976）阳性；SUCCESSOR-1（NCT05519085）推迟至2027 | 骨髓抑制与感染 |
+| Iberdomide / CC-220 | BMS/Celgene | CELMoD/CRBN胶 | IKZF1/3 | 多发性骨髓瘤 | FDA加速批准（2026-08-13，Zenbexus）；PFS终点已达（2026-10顶线，ASH 2026报告） | EXCALIBER-RRMM（NCT04975997）；维持治疗III期NCT05827016 | 能否转为完全批准；中性粒细胞减少与感染 |
+| Golcadomide / CC-99282 | BMS | CELMoD/CRBN胶 | IKZF1/3 | 初治高危LBCL、FL等NHL | III期（GOLSEEK-1，联合R-CHOP，读出2027；R/R FL：NCT06911502） | NCT06356129；II期GOLSEEK-2（NCT06425302） | 免疫效应与骨髓毒性 |
 | FHD-609 | Foghorn | 异双功能降解剂 | BRD9 | 滑膜肉瘤 | 临床项目终止 | 历史I期 | QT/治疗窗与暴露 |
-| AC682 | Accutar | 嵌合降解剂 | ER | ER+乳腺癌 | I期 | NCT05489679 | 同赛道差异化 |
-| HSK29116 | Haisco | PROTAC | BTK | B细胞恶性肿瘤 | I期 | 中国/全球早期 | 代码与阶段需持续复核 |
-| HP518 | Hinova | PROTAC | AR | mCRPC | I期 | 澳洲/中国开发 | 口服暴露与AR突变 |
-| ORM-5029 | Orum/BMS | 抗体偶联GSPT1降解剂 | HER2→GSPT1 | HER2+实体瘤 | I期 | DAC路线 | 递送与分子胶载荷归因 |
+| AC682 | Accutar | 嵌合降解剂 | ER | ER+乳腺癌 | I期终止 | NCT05489679、NCT05080842 | 同赛道差异化 |
+| HSK29116 | Haisco | PROTAC | BTK | B细胞恶性肿瘤 | I期；登记状态久未更新 | NCT04861779 | 代码与阶段需持续复核 |
+| HP518 | Hinova | PROTAC | AR | mCRPC | I/II期（中国，入组中）；澳洲I期已完成 | NCT06155084；NCT05252364 | 口服暴露与AR突变 |
+| ORM-5029 | Orum | 抗体偶联GSPT1降解剂 | HER2→GSPT1 | HER2+实体瘤 | I期终止 | NCT05511844；DAC路线 | 递送与分子胶载荷归因 |
 
 > **图示：靶向降解临床项目阶段与靶点分布**
 > 基于本章表7-3代表项目，不是全行业实时项目总数；终止项目单独显示以避免幸存者偏倚。
@@ -150,11 +150,11 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 | ATTEC | 蛋白/聚集 | LC3–自噬 | 双功能小分子 | 非蛋白酶体底物 | 自噬通量和选择性 | 临床前 | 突变蛋白/聚集体 |
 | AUTAC/AUTOTAC | 蛋白/细胞器 | 选择性自噬 | 嵌合分子 | 可清除细胞器 | 机制与人体药理早期 | 临床前 | 线粒体/聚集蛋白 |
 | RIBOTAC | RNA | 内源RNase | RNA配体–RNase招募 | 直达RNA功能 | RNA结构、递送与脱靶 | 临床前 | 致癌RNA/重复序列 |
-| DAC/Degrader-antibody conjugate | 特定细胞内蛋白 | 抗体递送+胞内降解 | 抗体偶联降解载荷 | 改善细胞选择性 | 内吞释放、载荷效力和CMC | I期 | ORM-5029 |
+| DAC/Degrader-antibody conjugate | 特定细胞内蛋白 | 抗体递送+胞内降解 | 抗体偶联降解载荷 | 改善细胞选择性 | 内吞释放、载荷效力和CMC | I期；ORM-5029已终止 | ORM-5029（历史） |
 
 > **临床/研究亮点：** **Vepdegestrant把PROTAC带到获批终点。**VERITAC-2在既往CDK4/6抑制剂联合内分泌治疗后的ER+/HER2−晚期乳腺癌中比较vepdegestrant与氟维司群：ESR1突变人群中位PFS 5.0对2.1个月（HR 0.57），ORR 19%对4%，OS尚不成熟；FDA于2026-05-01仅批准ESR1突变适应症，并配套Guardant360 CDx。它证明口服PROTAC可以通过注册级随机试验，也显示降解剂的优势首先出现在耐药突变人群，而非“对所有ER+患者都更强”。
 
-## 07.6 2025下半年—2026年关键进展（截至2026-12-03）
+## 07.6 2025下半年—2026年关键进展（截至2026-12-23）
 
 2026年是靶向蛋白降解从“临床概念验证”走到“监管获批”的分界年：异双功能PROTAC和CRBN分子胶各有首个产品获得FDA批准。本节汇总已核实的监管、临床与交易事件，并把同一ER赛道的竞争药物一并列出，以便评估降解剂的真实定位。
 
@@ -170,24 +170,30 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 | 2026-03 | Mezigdomide III期SUCCESSOR-2中期阳性 | 关键III期数据 | ASCO 2026：PFS 18.0对8.3个月 |
 | 2026-05-01 | Vepdegestrant（Veppanu）获FDA批准 | 首个获批PROTAC | VERITAC-2 ESR1m PFS 5.0对2.1个月（HR 0.57）；早于PDUFA目标日约1个月 |
 | 2026-05-12 | Arvinas/Pfizer将Veppanu全球权益授权Rigel | 交易 | 8500万美元首付及过渡付款，至多3.2亿美元里程碑 |
-| 2026-08-13 | Iberdomide（Zenbexus）获FDA加速批准 | 首个获批CELMoD | EXCALIBER-RRMM MRD阴性CR 41%对21%（对DVd） |
-| 2026（Q3披露） | Bexobrutideg III期DAYBreak CLL-306启动 | 临床进展 | 对pirtobrutinib，约620例 |
+| 2026-06-08 | Nurix与Roche就bexobrutideg达成全球共同开发和商业化合作 | 交易 | 首付款7亿美元；覆盖恶性血液病、免疫和神经适应症 |
+| 2026（Q2财报） | BMS将dezandrodeg（BMS-986365，III期rechARge）和gridegalutamide移出管线 | 管线收缩 | 公司未说明原因；同期mezigdomide、golcadomide继续推进 |
+| 2026-08-13 | Iberdomide（Zenbexus）获FDA加速批准 | 首个获批CELMoD | EXCALIBER-RRMM MRD阴性CR 41%对21%（对DVd，首批420例） |
+| 2026（Q3披露） | Bexobrutideg III期DAYBreak CLL-306启动 | 临床进展 | 对pirtobrutinib，约620例（NCT07516093） |
 | 2026-09-04 | Camizestrant（Etcamah）加速批准 | 竞争药物（ctDNA引导SERD） | 在影像进展前按ESR1突变换药 |
 | 2026-09-18 | Imlunestrant+abemaciclib获批 | 竞争药物（SERD组合） | 口服SERD与CDK4/6i组合进入ESR1m后线 |
 | 2026-10 | Nurix终止NX-2127 | 管线收缩 | 聚焦bexobrutideg |
 | 2026-11-16 | Giredestrant（Wilserdly）+依维莫司（evERA）获FDA批准 | 竞争药物（口服SERD+mTOR抑制剂） | ESR1m人群PFS 10.0对5.5个月（HR 0.38）；较PDUFA目标日2026-12-18提前约4周 |
-| 2026-11-19 | BMS公布ASH 2026计划：mezigdomide III期SUCCESSOR-2完整结果列为晚期突破摘要，另有iberdomide EXCALIBER-RRMM的PFS/MRD分析和golcadomide II期GOLSEEK-2（初诊FL）口头报告 | 会议预告 | 会议于2026-12-12至15举行，数据不在本次截止范围内 |
 | 2026-11-23 | Giredestrant获批中高复发风险早期ER+/HER2−乳腺癌辅助单药（lidERA） | 竞争药物（口服SERD进入辅助） | 侵袭性复发或死亡风险降低30%；不要求ESR1突变 |
+| 2026-12-03 | Zaloblideg（ARV-393，BCL6 PROTAC）获FDA快速通道：复发/难治nTFHL-AI（报道日） | 监管认定 | ASH 2026：5–60 mg剂量递增15例可评估患者中8例缓解（53%）；3例DLT，60 mg时3–4级中性粒细胞减少38% |
+| 2026-12-11 | SABCS 2026：vepdegestrant+哌柏西利Ib期（NCT04072952，n=21） | 早期组合数据 | ORR 40%，中位PFS 13.9个月（ESR1突变16.3、野生型11.2个月）；≥3级TEAE 90.5% |
+| 2026-12-12 | ASH 2026：iberdomide+达雷妥尤单抗+地塞米松PFS主要终点阳性（EXCALIBER-RRMM，n=800） | 关键III期数据 | 对DVd：42.1对19.7个月（HR 0.49）；DOR 41.2对21.9个月；3–4级中性粒细胞减少81.6%对12.4% |
+| 2026-12-12 | ASH 2026：golcadomide+利妥昔单抗一线治疗滤泡性淋巴瘤（GOLSEEK-2，II期，n=93） | 早期组合数据 | 完全代谢缓解79%（0.2 mg）、100%（0.4 mg），免疫化疗组94%；试验未设计用于正式比较 |
+| 2026-12-14至15 | ASH 2026：BTK降解剂tacabrutideg与bexobrutideg更新I期数据（经治CLL/SLL） | 早期随访数据 | Tacabrutideg：ORR 85.1%（n=67），中位PFS 24.2个月；bexobrutideg 600 mg：共价BTKi后ORR 83.3%（n=66），21个月PFS率50.1%；人群不同，不可直接比较 |
 
-> **临床/研究亮点：** **Iberdomide让“分子胶”从老药机制变成新药类别。**IMiD的CRBN机制是在上市后才被解释的；iberdomide则是按CRBN结合与IKZF1/3深度降解目标设计并获批的CELMoD。它以MRD阴性完全缓解率获得加速批准，延续了骨髓瘤领域把MRD作为早期终点的监管趋势，但最终价值仍取决于PFS和OS确证。
+> **临床/研究亮点：** **Iberdomide让“分子胶”从老药机制变成新药类别。**IMiD的CRBN机制是在上市后才被解释的；iberdomide则是按CRBN结合与IKZF1/3深度降解目标设计并获批的CELMoD。它以MRD阴性完全缓解率获得加速批准，随后同一试验的PFS终点也达到（2026-10顶线，ASH 2026报告HR 0.49），为骨髓瘤以MRD作为早期主要终点提供了首个随机III期内的前后印证；OS仍待成熟。
 
 **首个PROTAC获批证明了什么、没有证明什么。**Vepdegestrant的获批确认口服异双功能降解剂可以在随机III期中达到注册标准，700–1100 Da分子量并非口服给药的绝对障碍。但获益局限于ESR1突变人群，中位PFS绝对延长约3个月，与同期获批的口服SERD处于相近量级（跨试验比较仅供参考）；这说明在ER这类已有成熟配体的靶点上，“降解”本身尚未显示超越“拮抗+降解”型SERD的普遍优势。降解路线更大的差异化机会，仍在缺乏功能口袋、需要移除支架或对抑制剂耐药的靶点。
 
-**ER赛道的竞争决定降解剂的商业空间。**一年内ESR1突变后线出现SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药和PROTAC四类方案，且伴随诊断均为Guardant360 CDx；2026-11-16 giredestrant+依维莫司（伴随诊断为FoundationOne Liquid CDx）获批后增至五类。Vepdegestrant的位置将取决于组合数据、序贯顺序、支付方选择以及Rigel的商业化执行，而不只是单药PFS。
+**ER赛道的竞争决定降解剂的商业空间。**一年内ESR1突变后线出现SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药和PROTAC四类方案，且伴随诊断均为Guardant360 CDx；2026-11-16 giredestrant+依维莫司（伴随诊断为FoundationOne Liquid CDx）获批后增至五类。Vepdegestrant的位置将取决于组合数据、序贯顺序、支付方选择以及Rigel的商业化执行，而不只是单药PFS；其与哌柏西利的组合目前仅有21例Ib期数据。
 
-**BTK降解剂与CELMoD进入注册阶段，平台公司收缩聚焦。**BTK降解剂已进入头对头III期：BeOne的tacabrutideg（BGB-16673）包括与pirtobrutinib比较的III期，Nurix的bexobrutideg同时以关键II期DAYBreak CLL-201支持加速批准、以III期DAYBreak CLL-306（对pirtobrutinib）支持完全批准，说明降解剂必须证明优于非共价BTK抑制剂，而不只是“能覆盖耐药突变”。CELMoD方面，iberdomide已获批，mezigdomide在SUCCESSOR-2中取得PFS获益，但骨髓抑制明显更重。与此同时，Arvinas/Pfizer把首个获批PROTAC的全球商业化交给Rigel，Kymera、C4和Nurix都缩减了肿瘤降解管线，说明“首个获批”并未自动带来平台估值或商业化能力。Tacabrutideg对pirtobrutinib的III期注册号为NCT06973187（共价BTKi经治R/R CLL/SLL）；BTK降解剂III期研究代号（CaDAnCe-302/303/304）与注册号的对应关系在不同来源中仍不一致 [待核实]。
+**BTK降解剂与CELMoD进入注册阶段，平台公司收缩聚焦。**BTK降解剂已进入头对头III期：BeOne的tacabrutideg（BGB-16673）包括与pirtobrutinib比较的III期，Nurix的bexobrutideg同时以关键II期DAYBreak CLL-201支持加速批准、以III期DAYBreak CLL-306（对pirtobrutinib）支持完全批准，说明降解剂必须证明优于非共价BTK抑制剂，而不只是“能覆盖耐药突变”。CELMoD方面，iberdomide已获批，mezigdomide在SUCCESSOR-2中取得PFS获益，但骨髓抑制明显更重。与此同时，Arvinas/Pfizer把首个获批PROTAC的全球商业化交给Rigel，Kymera、C4和Nurix都缩减了肿瘤降解管线，说明“首个获批”并未自动带来平台估值或商业化能力。Tacabrutideg的III期编号已按注册记录核对：CaDAnCe-302（NCT06846671，BTKi与BCL-2抑制剂双经治，对研究者选择方案）、CaDAnCe-303（NCT06970743，共价BTKi经治，对研究者选择方案，已停止入组）、BGB-16673-304（NCT06973187，对pirtobrutinib）和CaDAnCe-306（NCT07997977，联合sonrotoclax对VR或pirtobrutinib）。
 
-**2026-11-13至2026-12-03增补：**本窗口降解剂本身没有新的监管决定，变化来自竞争格局：giredestrant一周内先后获批ESR1突变晚期（联合依维莫司）和早期辅助两项适应症，ESR1突变后线由此有五类获批方案（SERD单药、SERD+CDK4/6抑制剂、ctDNA引导换药、PROTAC、SERD+mTOR抑制剂），且口服SERD率先进入辅助治疗；vepdegestrant若要扩大人群，需要组合或更早线的随机数据。CELMoD方面，BMS预告在ASH 2026（2026-12-12至15）以晚期突破摘要报告SUCCESSOR-2完整结果，并公布iberdomide EXCALIBER-RRMM的PFS/MRD和golcadomide一线FL数据；BTK降解剂tacabrutideg与bexobrutideg的III期进展是下一观察点。
+**2026-11-13至2026-12-23增补：**本窗口降解剂没有新的FDA批准，但证据强度上升。CELMoD方面，EXCALIBER-RRMM继2026-10公布PFS顶线阳性后在ASH 2026报告完整数据（HR 0.49），为iberdomide由加速批准转为完全批准提供依据；mezigdomide联合卡非佐米+地塞米松已进入FDA审评（PDUFA 2027-05-13），SUCCESSOR-2虽列为ASH晚期突破摘要，但本次未能打开ASH原始报告，表中数字仍为ASCO 2026数据。BTK降解剂的I期随访显示，经治CLL/SLL的ORR在83%–85%，约半数患者两年左右仍无进展，能否优于pirtobrutinib要等两项头对头III期（NCT06973187、NCT07516093）。竞争格局同时收紧：giredestrant一周内先后获批ESR1突变晚期（联合依维莫司）和早期辅助两项适应症，ESR1突变后线由此有五类获批方案，且口服SERD率先进入辅助治疗；AR降解剂则因BMS和AstraZeneca相继退出而降温。新的突破点来自传统抑制剂覆盖不足的靶点：BCL6降解剂zaloblideg在罕见T细胞淋巴瘤中出现单药应答，KRAS G12D降解剂setidegrasib已进入两项III期，二者均需随机数据确认治疗窗。
 
 ## 主要参考来源
 
@@ -223,8 +229,22 @@ LYTAC（Lysosome-Targeting Chimera）把胞外或膜蛋白连接到溶酶体运�
 - ASCO Post. FDA Approves Adjuvant Giredestrant Monotherapy for Early-Stage Breast Cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
 - Bristol Myers Squibb. Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026. 2026. [Press release](https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx)
 - National Cancer Institute. Tacabrutideg versus pirtobrutinib in R/R CLL/SLL, NCT06973187. [Registry](https://www.cancer.gov/clinicaltrials/NCT06973187)
+- OncLive. Iberdomide Plus Daratumumab/Dexamethasone Improves PFS vs DVd in Previously Treated, Relapsed/Refractory Myeloma. 2026. [News](https://www.onclive.com/view/iberdomide-plus-daratumumab-dexamethasone-improves-pfs-vs-dvd-in-previously-treated-relapsed-refractory-myeloma)
+- Targeted Oncology. ASH 2026: Chemotherapy-Free Regimens Show Activity in Frontline FL (GOLSEEK-2). 2026. [News](https://www.targetedonc.com/view/ash-2026-frontline-follicular-lymphoma-combinations)
+- OncLive. Tacabrutideg Shows Sustained Responses in Heavily Pretreated R/R CLL/SLL. 2026. [News](https://www.onclive.com/view/tacabrutideg-shows-sustained-responses-in-heavily-pretreated-r-r-cll-sll)
+- OncLive. Bexobrutideg Elicits Responses in Relapsed/Refractory CLL/SLL. 2026. [News](https://www.onclive.com/view/bexobrutideg-elicits-responses-in-relapsed-refractory-cll-sll)
+- ApexOnco. ASH 2026 – Arvinas seeks a therapeutic window. 2026. [News](https://www.apexonco.com/ash-2026-arvinas-seeks-therapeutic-window)
+- OncLive. FDA Grants Fast Track Designation to Zaloblideg in Relapsed/Refractory nTFHL-AI. 2026. [News](https://www.onclive.com/view/fda-grants-fast-track-designation-to-zaloblideg-in-relapsed-refractory-ntfhl-ai)
+- OncLive. Vepdegestrant Plus Palbociclib Shows Early Activity in Pretreated ER+/HER2– Advanced Breast Cancer. 2026. [News](https://www.onclive.com/view/vepdegestrant-plus-palbociclib-shows-early-activity-in-pretreated-er-her2-advanced-breast-cancer)
+- ApexOnco. Bristol comes unstuck in its pivotal haste. 2026. [News](https://www.apexonco.com/bristol-comes-unstuck-its-pivotal-haste)
+- ApexOnco. The quiet exit from androgen degradation. 2026. [News](https://www.apexonco.com/quiet-exit-androgen-degradation)
+- ApexOnco. Nurix picks its BTK degrader winner. 2026. [News](https://www.apexonco.com/nurix-picks-its-btk-degrader-winner)
+- Roche. Roche announces global collaboration with Nurix Therapeutics to co-develop and co-commercialise bexobrutideg. 2026. [Press release](https://www.roche.com/media/releases/med-cor-2026-06-08)
+- ClinicalTrials.gov. Tacabrutideg phase 3 trials: CaDAnCe-302 (NCT06846671), [CaDAnCe-303 (NCT06970743)](https://clinicaltrials.gov/study/NCT06970743), CaDAnCe-306 (NCT07997977). 2026. [Registry](https://clinicaltrials.gov/study/NCT06846671)
+- ClinicalTrials.gov. Setidegrasib (ASP3082) phase 3 trials: [NCT07409272](https://clinicaltrials.gov/study/NCT07409272) and NCT07566052. 2026. [Registry](https://clinicaltrials.gov/study/NCT07566052)
+- ClinicalTrials.gov. Bexobrutideg versus pirtobrutinib in R/R CLL/SLL, NCT07516093. 2026. [Registry](https://clinicaltrials.gov/study/NCT07516093)
 
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

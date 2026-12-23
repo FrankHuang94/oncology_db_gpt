@@ -1,6 +1,6 @@
 # 第12章：主要药企管线与战略布局
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -17,7 +17,7 @@
 
 ## 12.1 免疫肿瘤学巨头：从单药品牌转向多模式组合
 
-评价大型药企不能只数项目数量。成熟公司的竞争力来自已上市药形成的现金流和临床网络、伴随诊断、全球监管执行、组合试验速度及对失败项目的资本纪律。管线表按截至2026-11-12的公开信息更新，并在2026.Q4.1补入至2026-12-03的状态变化（2025全年销售取自各公司2026年初发布的年报/业绩公告；2026-11-13至2026-12-03的增量事件见12.6节），阶段是时间截面，不代表成功概率；“100多个研究”也不等于100个独立高价值适应症。
+评价大型药企不能只数项目数量。成熟公司的竞争力来自已上市药形成的现金流和临床网络、伴随诊断、全球监管执行、组合试验速度及对失败项目的资本纪律。管线表按截至2026-12-23的公开信息更新（2025全年销售取自各公司2026年初发布的年报/业绩公告；2026-11-13至2026-12-23的增量事件见12.6节），阶段是时间截面，不代表成功概率；“100多个研究”也不等于100个独立高价值适应症。
 
 ### Bristol Myers Squibb：双检查点矩阵与新平台补强
 
@@ -25,7 +25,7 @@ BMS以nivolumab（Opdivo，抗PD-1）和ipilimumab（Yervoy，抗CTLA-4）建立
 
 Relatlimab与nivolumab固定组合Opdualag把LAG-3带入获批实践，验证下一代检查点可成药，但并未证明所有LAG-3组合都有效。细胞治疗方面，Breyanzi覆盖CD19淋巴瘤并持续前移，Abecma与Carvykti等BCMA产品竞争。BMS通过Celgene获得细胞治疗和蛋白降解资产，2024年以约41亿美元收购RayzeBio，加入225Ac-SSTR2放射药RYZ101；战略从“检查点公司”扩展为免疫、细胞、降解和核药组合。
 
-2025年BMS总收入约482亿美元，与2024年基本持平：以Opdivo（约100亿美元，+8%）、Opdualag（约12亿美元，+28%）和Breyanzi（约14亿美元，+82%）为代表的“增长组合”达到264亿美元（+17%），首次超过约218亿美元的传统组合；Revlimid在仿制药冲击下降至约30亿美元（−49%）。公司给出的2026年收入指引为460–475亿美元。为对冲Opdivo在2028年前后面临的独占期压力，BMS一方面推进皮下Opdivo Qvantig，另一方面于2025-06-02与BioNTech就PD-L1×VEGF-A双抗BNT327达成全球共同开发与共同商业化协议（首付15亿美元、至2028年另付20亿美元非或有周年款、里程碑至多76亿美元，潜在总额至多111亿美元；开发与生产成本及全球损益50:50分担），并于2025-10以15亿美元收购体内CAR-T公司Orbital Therapeutics，把细胞治疗从自体工艺延伸到in vivo平台。
+2025年BMS总收入约482亿美元，与2024年基本持平：以Opdivo（约100亿美元，+8%）、Opdualag（约12亿美元，+28%）和Breyanzi（约14亿美元，+82%）为代表的“增长组合”达到264亿美元（+17%），首次超过约218亿美元的传统组合；Revlimid在仿制药冲击下降至约30亿美元（−49%）。公司给出的2026年收入指引为460–475亿美元。为对冲Opdivo在2028年前后面临的独占期压力，BMS一方面推进皮下Opdivo Qvantig，另一方面于2025-06-02与BioNTech就PD-L1×VEGF-A双抗BNT327达成全球共同开发与共同商业化协议（首付15亿美元、至2028年另付20亿美元非或有周年款、里程碑至多76亿美元，潜在总额至多111亿美元；开发与生产成本及全球损益50:50分担），并于2025-10以15亿美元收购体内CAR-T公司Orbital Therapeutics，把细胞治疗从自体工艺延伸到in vivo平台。2026年BMS继续以交易补充早期管线：2026-05-12与恒瑞就13个早期项目达成合作（首付6亿美元，一年后再付1.75亿美元，潜在总额至多152亿美元），2026-12-10宣布以18亿美元现金收购Halia Therapeutics，获得口服NLRP3抑制剂ofirnoflast（较低危骨髓增生异常综合征，拟开展IIb期）。
 
 ### 表12-1：BMS代表性肿瘤学管线
 
@@ -82,7 +82,7 @@ AstraZeneca围绕肺癌形成osimertinib（Tagrisso）、durvalumab（Imfinzi）
 
 AZ与Daiichi Sankyo于2019年合作HER2 ADC Enhertu，2020年合作TROP2 ADC datopotamab deruxtecan。DXd平台的高效拓扑异构酶I载荷和旁观者效应实现HER2-low概念，但间质性肺病要求系统监测。并非Daiichi全部“5款ADC”都与AZ合作：patritumab deruxtecan等合作权属不同。AZ还以约12亿美元交易上限收购亘喜生物获得FasTCAR平台，补充细胞治疗能力。
 
-2025年AstraZeneca总收入587.4亿美元（+8%），其中肿瘤收入约256亿美元（+14%；剔除2024年Lynparza销售里程碑后+17%），约占总收入44%。Tagrisso全年首次超过70亿美元（约72.5–73亿美元，各来源小数不一，+10%），Imfinzi超过60亿美元（第四季度+37%），受益于美国新增围术期膀胱癌和胃/胃食管结合部癌适应症；Calquence超过35亿美元；AZ确认的Enhertu收入约27.8亿美元（+40%，非全球总销售口径）。Datroway仍处上市早期（2025年第四季度约0.4亿美元），2026-05又获批不适合ICI的一线TNBC；Enhertu于2025-12至2026-05依据DESTINY-Breast09/05/11扩展至HER2阳性晚期一线及早期新辅助/辅助，Imfinzi于2026-05新增BCG初治高危NMIBC（详见[第2章](02-immunotherapy.md)、[第4章](04-adc.md)）。中国带量采购（VBP）自2026年第一季度起覆盖Lynparza等产品，成为AZ中国业务的新变量。
+2025年AstraZeneca总收入587.4亿美元（+8%），其中肿瘤收入约256亿美元（+14%；剔除2024年Lynparza销售里程碑后+17%），约占总收入44%。Tagrisso全年首次超过70亿美元（72.5亿美元，+10%），Imfinzi 60.6亿美元（+29%，第四季度+37%），受益于美国新增围术期膀胱癌和胃/胃食管结合部癌适应症；Calquence超过35亿美元；Enhertu由AZ与Daiichi Sankyo合计销售49.8亿美元（2024年37.5亿美元，+33%），其中AZ确认收入27.8亿美元（+40%）。Datroway仍处上市早期（2025年AZ确认收入约0.8亿美元），2026-05又获批不适合ICI的一线TNBC；Enhertu于2025-12至2026-05依据DESTINY-Breast09/05/11扩展至HER2阳性晚期一线及早期新辅助/辅助，Imfinzi于2026-05新增BCG初治高危NMIBC（详见[第2章](02-immunotherapy.md)、[第4章](04-adc.md)）。中国带量采购（VBP）自2026年第一季度起覆盖Lynparza等产品，成为AZ中国业务的新变量。2026年AZ的管线取舍有进有退：2026-07-14以6亿美元首付（里程碑至多9亿美元）获得迪哲医药EGFR外显子20抑制剂Zegfrovy（sunvozertinib）全球权利；2026-12-22则因头颈鳞癌III期无效性分析结果，终止PD-1×CTLA-4双抗volrustomig在所有肿瘤中的开发，说明把双检查点阻断合并到一个分子并不自动带来疗效优势。
 
 ### 表12-3：AstraZeneca与Daiichi Sankyo ADC组合
 
@@ -90,7 +90,7 @@ AZ与Daiichi Sankyo于2019年合作HER2 ADC Enhertu，2020年合作TROP2 ADC dat
 
 | 项目 | 靶点 | 载荷 | 合作关系 | 状态（2026.Q4） | 主要癌种 |
 | --- | --- | --- | --- | --- | --- |
-| Enhertu / T-DXd | HER2 | DXd | AZ+Daiichi | 多适应症获批；AZ确认收入2025年约27.8亿美元 | 乳腺、胃、肺、泛HER2 |
+| Enhertu / T-DXd | HER2 | DXd | AZ+Daiichi | 多适应症获批；2025年两家合计销售49.8亿美元（AZ确认收入27.8亿美元） | 乳腺、胃、肺、泛HER2 |
 | Datroway / Dato-DXd | TROP2 | DXd | AZ+Daiichi | 美国HR+/HER2−乳腺癌、EGFR突变NSCLC（加速）获批；2026-05新增不适合ICI的一线TNBC | 乳腺、NSCLC |
 | Patritumab deruxtecan | HER3 | DXd | Daiichi/Merck合作，非AZ资产 | 美国EGFR突变NSCLC BLA于2025-05撤回 | EGFR突变NSCLC |
 | I-DXd / DS-7300 | B7-H3 | DXd | Daiichi/Merck合作 | SCLC加速批准BLA于2026-09撤回；III期IDeate-Lung02继续 | SCLC/实体瘤 |
@@ -105,7 +105,7 @@ Roche把药物与Ventana病理、Foundation Medicine基因检测连接，形成�
 
 ADC方面，trastuzumab emtansine（Kadcyla）验证HER2 ADC，polatuzumab vedotin（Polivy）把CD79b ADC带入DLBCL。早期内部ADC资产并非都成功，Roche转而通过外部合作和新载荷重建。双抗方面，glofitamab采用2:1 CD20×CD3结构，mosunetuzumab用于滤泡性淋巴瘤；固定疗程和step-up dosing形成与CAR-T的差异。公司战略核心是用成熟诊断和商业网络快速验证多模式组合。
 
-2025年Roche集团销售615.2亿瑞郎（固定汇率+7%，瑞郎口径+2%），制药部门476.7亿瑞郎。Tecentriq约36亿瑞郎，恢复低个位数增长；Kadcyla约20亿瑞郎（+7%）；Phesgo（帕妥珠单抗+曲妥珠单抗皮下固定剂量）全球转换率已超过50%，正在替代静脉Perjeta，2026年第一季度Perjeta与Kadcyla均呈下降。另据2026年1月行业报道，Tecentriq一项早期肺癌研究未达预期，说明PD-L1药物向更早期场景扩展并非必然成功。双抗线上，Columvi联合GemOx的二线DLBCL补充申请于2025-07收到CRL（涉及海外数据对美国人群的适用性），皮下Lunsumio VELO则于2025-12获加速批准用于≥2线后FL（详见[第5章](05-bispecific.md)）。
+2025年Roche集团销售615.2亿瑞郎（固定汇率+7%，瑞郎口径+2%），制药部门476.7亿瑞郎。Tecentriq约36亿瑞郎，恢复低个位数增长；Kadcyla约20亿瑞郎（+7%）；Phesgo（帕妥珠单抗+曲妥珠单抗皮下固定剂量）全球转换率已超过50%，正在替代静脉Perjeta：2025年Phesgo销售24.4亿瑞郎（+48%，固定汇率），Perjeta 29.7亿瑞郎（−13%）；2026年第一季度Perjeta与Kadcyla均呈下降。另据2026年1月行业报道，Tecentriq一项早期肺癌研究未达预期，说明PD-L1药物向更早期场景扩展并非必然成功。双抗线上，Columvi联合GemOx的二线DLBCL补充申请于2025-07收到CRL（涉及海外数据对美国人群的适用性），皮下Lunsumio VELO则于2025-12获加速批准用于≥2线后FL（详见[第5章](05-bispecific.md)）。
 
 > **临床/研究亮点：** **Tecentriq说明撤回发生在适应症层面。**美国FDA撤回其部分尿路上皮癌和TNBC加速批准标签，但NSCLC、SCLC与肝癌等标签仍然存在。管线分析若把“标签撤回”写成“药物退市”，会系统性高估商业和临床失败。
 
@@ -146,13 +146,15 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 
 中国企业同时推进本土商业化和全球授权。药明巨诺的relma-cel、传奇生物的cilta-cel、科济药业的Claudin18.2 CAR-T等覆盖血液瘤与实体瘤；其中科济药业的舒瑞基奥仑赛（satri-cel）于2026-06-22获NMPA批准，成为全球首个获批用于实体瘤的CAR-T。AstraZeneca收购亘喜生物获得FasTCAR和BCMA/CD19项目，显示快速制造平台的并购价值；交易完成不等于技术风险消失，仍需全球CMC一致性和注册性试验。
 
-2025年商业数据显示自体CAR-T开始分化：Carvykti全年净贸易销售约19亿美元（第四季度约5.55亿美元），累计治疗超过1万例、覆盖294个治疗中心，并实现特许经营全年盈利，传奇生物指引2026年约50%增长；Breyanzi增长82%至约14亿美元。与此同时，大型药企通过收购体内（in vivo）CAR-T平台押注下一代：AbbVie收购Capstan（至多21亿美元，2025-06）、Gilead/Kite收购Interius（3.5亿美元，2025-08）、BMS收购Orbital（15亿美元，2025-10），2026年Eli Lilly又先后收购Orna（至多24亿美元）和Kelonia（首付32.5亿美元、至多70亿美元）；其中多项首先面向自身免疫病，肿瘤适应症仍处早期验证（详见[第3章](03-car-t.md)）。自体路线上，Gilead于2026-04-28完成以约78亿美元股权价值收购Arcellx，BCMA CAR-T anito-cel的PDUFA日期为2026-12-23。
+2025年商业数据显示自体CAR-T开始分化：Carvykti全年净贸易销售约19亿美元（第四季度约5.55亿美元），累计治疗超过1万例、覆盖294个治疗中心，并实现特许经营全年盈利，传奇生物指引2026年约50%增长；Breyanzi增长82%至约14亿美元。与此同时，大型药企通过收购体内（in vivo）CAR-T平台押注下一代：AbbVie收购Capstan（至多21亿美元，2025-06）、Gilead/Kite收购Interius（3.5亿美元，2025-08）、BMS收购Orbital（15亿美元，2025-10），2026年Eli Lilly又先后收购Orna（至多24亿美元）和Kelonia（首付32.5亿美元、至多70亿美元）；其中多项首先面向自身免疫病，肿瘤适应症仍处早期验证（详见[第3章](03-car-t.md)）。自体路线上，Gilead于2026-04-28完成以约78亿美元股权价值收购Arcellx，其BCMA CAR-T anito-cel（Zenddmya）于2026-12-21获FDA加速批准，用于既往至少三线治疗的复发/难治多发性骨髓瘤（iMMagine-1，n=113，ORR 95%，CR/sCR 61%，中位DOR 25.6个月），成为第三个BCMA CAR-T，也是Kite在淋巴瘤和白血病之外的首个产品。
+
+骨髓瘤因此成为细胞治疗与双抗竞争最集中的市场。J&J同时握有两类产品：2026-12-10，teclistamab（Tecvayli）单药凭MajesTEC-9前移至一线治疗后（PFS HR 0.29，OS HR 0.60），talquetamab（Talvey）联合皮下daratumumab、含或不含泊马度胺，凭MonumenTAL-3获批用于至少一线治疗后（PFS HR 0.28/0.33），单药适应症同日转为传统批准。这意味着anito-cel以四线及以后的标签上市时，现货双抗已进入二线；其商业前景取决于前线III期（iMMagine-3已停止招募、处于随访，iMMagine-4、iMMagine-6尚未招募）以及能否兑现较低神经毒性的主张。BioPharma Dive汇总的分析师意见认为，anito-cel的缓解深度和无进展生存（中位约26.5个月）看来不及Carvykti，但这属于跨试验比较，不能替代头对头证据。
 
 > **临床/研究亮点：** **Carvykti是跨境共同开发的完整案例。**传奇生物发现并早期开发cilta-cel，Janssen提供全球临床、制造和商业体系；产品获批证明中国原创细胞资产可以进入全球注册，但产能、治疗中心和长期神经毒性管理仍决定实际可及性。
 
 ### 表12-4：全球主要CAR-T产品与定价
 
-**美国主要已上市CAR-T与工程细胞产品的靶点、公司和公开标价量级（截至2026.Q4，标价未逐一复核）；实际净价因支付合同不同**
+**美国主要已上市CAR-T与工程细胞产品的靶点、公司和公开标价量级（截至2026-12-23；Zenddmya与Carvykti为2026-12报道值，其余未逐一复核）；实际净价因支付合同不同**
 
 | 产品 | 靶点 | 公司 | 主要适应症 | 美国标价量级 | 运营特征 |
 | --- | --- | --- | --- | --- | --- |
@@ -161,7 +163,8 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 | Tecartus | CD19 | Kite/Gilead | MCL/成人ALL | 约42–47万美元 | 制造含肿瘤细胞去除步骤 |
 | Breyanzi | CD19 | BMS | 大B细胞/CLL等 | 约44–48万美元 | 定义CD4/CD8组成 |
 | Abecma | BCMA | BMS（2025-03宣布以约2.86亿美元收购2seventy bio） | 多发性骨髓瘤 | 约42万美元 | 首个BCMA CAR-T |
-| Carvykti | BCMA | Janssen/Legend | 多发性骨髓瘤 | 约46.5万美元 | 双表位BCMA结合；2025年约19亿美元 |
+| Carvykti | BCMA | Janssen/Legend | 多发性骨髓瘤 | 约57.2万美元（2026-12媒体转引分析师口径；上市时约46.5万美元） | 双表位BCMA结合；2025年约19亿美元 |
+| Zenddmya（anito-cel） | BCMA | Kite/Gilead（2026-04收购Arcellx） | 多发性骨髓瘤（≥3线治疗后，加速批准2026-12-21） | 61.8万美元（分析师转述的标价） | D-Domain结合域；黑框含CRS、ICANS、IEC-HS |
 | Amtagvi | 多克隆TIL | Iovance | 黑色素瘤 | 约51.5万美元 | 非CAR；组织起始 |
 | Tecelra | MAGE-A4 TCR | US WorldMeds（2025-08自Adaptimmune收购） | 滑膜肉瘤 | 约72.7万美元 | HLA+抗原双选择 |
 
@@ -180,11 +183,15 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 
 全球授权的表面总金额包含首付款、开发里程碑、销售里程碑和分级特许权，不能等同交易现金或资产估值。合作终止也不自动证明分子无效，可能来自组合战略、重复管线或资本配置。评估应看首付款比例、成本分担、区域权利、可终止条款和后续临床执行。
 
-2025年中国资产出海从ADC扩展到PD-(L)1×VEGF双抗和多功能融合蛋白：Pfizer于2025-05-20宣布以12.5亿美元首付（另加1亿美元股权投资、里程碑至多48亿美元）获得三生制药SSGJ-707（PD-1×VEGF）中国以外权利；BMS与BioNTech围绕源自普米斯的BNT327达成至多111亿美元的共同开发；Takeda于2025-10以12亿美元首付（含1亿美元股权投资，总额至多114亿美元）与信达生物合作IBI363（PD-1/IL-2α-bias，全球60/40共同开发）和IBI343（CLDN18.2 ADC），交易于2025-12完成；GSK于2025-07-29与恒瑞达成首付5亿美元、潜在里程碑约120亿美元的12项目合作（首个为COPD用PDE3/4抑制剂HRS-9821，另含肿瘤项目）。2026年趋势延续：Pfizer与信达生物于2026-05-28达成首付6.5亿美元、总额至多105亿美元的12项目ADC/多特异性抗体合作；Roche继2025-10以8000万美元首付引进翰森HS-20110（CDH17 ADC）后，又于2026-10-19与翰森签署首付4亿美元（另付一周年款1.1亿美元）、里程碑超过150亿美元的第二项ADC平台合作。按Caixin与PharmCube统计，2025年中国对外授权总额创纪录（约1357–1377亿美元、约186笔），但首付款合计仅约70亿美元，约占全球授权交易额的一半。这些首付款已接近中型并购规模，反映跨国药企在Keytruda/Opdivo专利到期前寻找下一代IO骨架的紧迫性；但PD-(L)1×VEGF类药物的全球III期OS证据仍在积累，交易溢价并不等于临床成功——ivonescimab美国BLA即因缺乏OS获益于2026-11收到FDA完全回应函（CRL）。2026年11月中国早期资产出海延续：Boehringer Ingelheim于2026-11-04与中国生物制药就6个临床前ADC/TCE项目达成期权+许可合作（首付及近期付款3.58亿美元，潜在总额约70亿美元），Bayer于2026-11-25以1.5亿美元首付（里程碑至多31亿美元）获得翰森EGFR×c-Met双抗ADC HS-20122的大中华区以外权利。
+2025年中国资产出海从ADC扩展到PD-(L)1×VEGF双抗和多功能融合蛋白：Pfizer于2025-05-20宣布以12.5亿美元首付（另加1亿美元股权投资、里程碑至多48亿美元）获得三生制药SSGJ-707（PD-1×VEGF）中国以外权利；BMS与BioNTech围绕源自普米斯的BNT327达成至多111亿美元的共同开发；Takeda于2025-10以12亿美元首付（含1亿美元股权投资，总额至多114亿美元）与信达生物合作IBI363（PD-1/IL-2α-bias，全球60/40共同开发）和IBI343（CLDN18.2 ADC），交易于2025-12完成；GSK于2025-07-29与恒瑞达成首付5亿美元、潜在里程碑约120亿美元的12项目合作（首个为COPD用PDE3/4抑制剂HRS-9821，另含肿瘤项目）。2026年趋势延续：Pfizer与信达生物于2026-05-28达成首付6.5亿美元、总额至多105亿美元的12项目ADC/多特异性抗体合作；Roche继2025-10以8000万美元首付引进翰森HS-20110（CDH17 ADC）后，又于2026-10-19与翰森签署首付4亿美元（另付一周年款1.1亿美元）、里程碑超过150亿美元的第二项ADC平台合作。按Caixin与PharmCube统计，2025年中国对外授权总额创纪录（约1357–1377亿美元、约186笔），但首付款合计仅约70亿美元，约占全球授权交易额的一半。这些首付款已接近中型并购规模，反映跨国药企在Keytruda/Opdivo专利到期前寻找下一代IO骨架的紧迫性；但PD-(L)1×VEGF类药物的全球III期OS证据仍在积累，交易溢价并不等于临床成功——ivonescimab美国BLA即因OS未达显著、PFS改善有限且主要数据来自中国患者，于2026-11收到FDA完全回应函（CRL）。2026年11月中国早期资产出海延续：Boehringer Ingelheim于2026-11-04与中国生物制药就6个临床前ADC/TCE项目达成期权+许可合作（首付及近期付款3.58亿美元，潜在总额约70亿美元），Bayer于2026-11-25以1.5亿美元首付（里程碑至多31亿美元）获得翰森EGFR×c-Met双抗ADC HS-20122的大中华区以外权利。
+
+2026年还有三笔高首付交易值得单列：AbbVie于2026-01-12以6.5亿美元首付（里程碑至多49.5亿美元）获得荣昌生物PD-1×VEGF双抗RC148大中华区以外权利；BMS与恒瑞于2026-05-12达成13个早期项目合作（首付6亿美元）；AstraZeneca于2026-07-14以6亿美元首付获得迪哲医药Zegfrovy全球权利，买下的是已在中美上市的产品而非早期分子。据东吴证券统计（经钛媒体转引），2026年1—11月中国创新药对外授权164笔、潜在总额约1,688亿美元，已超过2025年全年（约1,357亿美元）；PharmCube口径前三季度首付款约84.8亿美元，仅占潜在总额的6.3%。
+
+风险同样在积累。其一是临床：GSK于2026-12确认暂停翰森来源B7-H4 ADC mocertatug rezetecan（mo-rez）全部试验（含五项III期）的新患者入组，以重新评估剂量，媒体报道称与脓毒症相关死亡有关。其二是政策：美国财政部2026-10-22根据《全面对外投资国家安全法》（COINS Act）发布拟议规则，把生物技术纳入对外投资限制范围，合资与融资安排首当其冲，单纯许可交易受影响程度尚不明确，规则截至2026-12-23仍未定稿。
 
 ### 表12-5：中国肿瘤创新公司与全球授权/并购
 
-**十九家中国相关公司的二十项代表性全球化事件（截至2026.Q4.1），金额以公告口径为准并非已收现金**
+**二十二家中国相关公司的二十三项代表性全球化事件（截至2026-12-23），金额以公告口径为准并非已收现金**
 
 | 公司 | 关键产品/平台 | 海外伙伴/事件 | 年份 | 战略含义 |
 | --- | --- | --- | --- | --- |
@@ -193,21 +200,24 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 | 信达生物 | Sintilimab/双抗 | Lilly合作及美国申报教训 | 2015–2022 | 全球注册设计重估 |
 | 信达生物 | IBI363、IBI343；ADC/多抗平台 | Takeda全球合作（首付12亿美元）；Pfizer 12项目合作（首付6.5亿美元） | 2025–2026 | IO+ADC资产整体出海 |
 | 三生制药 | SSGJ-707（PD-1×VEGF） | Pfizer许可（首付12.5亿美元+1亿美元股权） | 2025 | PD-1×VEGF双抗出海 |
-| 恒瑞医药 | HRS-9821等12个项目 | GSK平台合作（首付5亿美元，里程碑约120亿美元） | 2025 | 平台式授权 |
-| 康方生物 | Ivonescimab | Summit许可；美国BLA收到FDA CRL（Summit 2026-11-15公告，无OS获益） | 2022 | 双抗大额出海 |
+| 恒瑞医药 | HRS-9821等12个项目；13个早期肿瘤/免疫项目 | GSK平台合作（首付5亿美元，里程碑约120亿美元）；BMS合作（2026-05，首付6亿美元，至多152亿美元） | 2025–2026 | 平台式授权 |
+| 康方生物 | Ivonescimab | Summit许可；美国BLA收到FDA CRL（Summit 2026-11-15公告，OS未达显著）；HARMONi-3鳞癌队列PFS达标（2026-11-30顶线，HR 0.70，OS未成熟） | 2022 | 双抗大额出海 |
 | 科伦博泰 | Sac-TMT等ADC | Merck多资产合作；美国BLA优先审评（2026） | 2022–2023 | 平台式授权 |
 | 映恩生物 | DB-1303等ADC | BioNTech合作 | 2023 | ADC全球共同开发 |
 | 传奇生物 | Carvykti | Janssen全球合作 | 2017起 | 中国细胞治疗全球商业化；2025年特许经营盈利 |
 | 亘喜生物 | FasTCAR | AstraZeneca收购 | 2024 | 平台整体并购 |
 | 科济药业 | Claudin18.2 CAR-T | 自主海外临床；satri-cel中国获批（2026-06），纳入2026年商保创新药目录（2026-11-14） | 持续 | 全球首个实体瘤CAR-T |
-| 荣昌生物 | Disitamab vedotin | Seagen/Pfizer区域合作 | 2021 | HER2 ADC授权 |
-| 翰森制药 | HS-20089、HS-20110、HS-20122等ADC | GSK许可；Roche（HS-20110，2025；第二项ADC平台合作，2026-10）；Bayer（HS-20122双抗ADC，2026-11-25） | 2023–2026 | ADC平台出海 |
+| 荣昌生物 | Disitamab vedotin；RC148（PD-1×VEGF） | Seagen/Pfizer区域合作；AbbVie许可RC148（2026-01，首付6.5亿美元，里程碑至多49.5亿美元） | 2021–2026 | HER2 ADC与PD-1×VEGF先后出海 |
+| 翰森制药 | HS-20089、HS-20110、HS-20122等ADC | GSK许可（HS-20089即mo-rez，2026-12暂停入组重新评估剂量）；Roche（HS-20110，2025；第二项ADC平台合作，2026-10）；Bayer（HS-20122双抗ADC，2026-11-25，待反垄断审批） | 2023–2026 | ADC平台出海 |
 | 宜联生物 | TMALIN ADC | BioNTech合作 | 2023 | 连接子平台验证 |
 | 普米斯 | 双抗平台 | BioNTech收购；BNT327再与BMS合作 | 2024–2025 | 中国Biotech整体收购后再授权 |
 | 和铂医药 | Harbour Mice抗体平台 | 多方授权/NewCo | 持续 | 平台资产化 |
-| 康宁杰瑞 | KN046/KN026 | 区域合作 | 持续 | 双抗组合 |
+| 康宁杰瑞 | KN046/KN026；JSKN016（TROP2×HER3双抗ADC） | 区域合作；Pathos AI许可JSKN016（2026-08，首付1.25亿美元，里程碑至多20.9亿美元） | 持续 | 双抗向双抗ADC延伸 |
 | 再鼎医药 | 多款引进创新药 | 全球合作+自研 | 持续 | License-in向创新转型 |
 | 中国生物制药 | 礼新/泰德临床前ADC与TCE项目 | Boehringer Ingelheim期权+许可（首付及近期付款3.58亿美元，潜在总额约70亿美元） | 2026 | 收购本土Biotech后整合再授权 |
+| 迪哲医药 | Zegfrovy（sunvozertinib） | AstraZeneca全球许可（2026-07，首付6亿美元，里程碑至多9亿美元） | 2026 | 已上市产品的全球权利转让 |
+| Apeiron Therapeutics | GTA182/ERAS-182（MTA协同PRMT5） | Erasca全球许可（2026-12-14，现金8,000万+股票1.7亿美元，里程碑至多2.7亿美元） | 2026 | 首付以股票为主 |
+| 成都先导（HitGen） | 诱导邻近（分子胶）与AI优化平台 | Pfizer分子胶合作（2026-12-22公布，含首付、里程碑与特许权，单项目合计可逾2.5亿美元，疾病领域未披露） | 2026 | 发现平台输出 |
 
 最后需要把公司故事转成跨公司、跨模式的可比较管线密度。
 
@@ -215,7 +225,7 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 
 管线图的最大陷阱是把每个试验、适应症或队列都计为一个项目，使大公司天然显得更“创新”。本章按分子/产品为基础，再用气泡大小表达代表适应症数量，阶段以最领先全球状态编码。图表是教学性截面，不替代公司最新管线或ClinicalTrials.gov。
 
-2018–2025年并购集中于ADC、细胞治疗和放射性药物，因为这些模式需要平台知识、制造与供应链，内部从零建立较慢。热度也随临床验证迁移：Seagen收购放大ADC估值，RayzeBio/Point/Fusion交易推动核药，Gracell交易反映细胞制造平台价值。高交易价格不证明后续净现值，失败概率仍来自生物学、制造和竞争。2025年下半年起，交易热点进一步扩散到双抗（Genmab–Merus约80亿美元，2025-12完成）、精准罕见肿瘤（Merck KGaA–SpringWorks约39亿美元、Sanofi–Blueprint含CVR至多约95亿美元）、新型诱导邻近模式（J&J–Halda 30.5亿美元，2025-12完成）、体内CAR-T平台和自体CAR-T（Gilead–Arcellx约78亿美元，2026-04完成），以及2026年下半年的放射性药物整合（Curium–Lantheus、Telix–ITM）。2026年上半年还出现一批精准肿瘤与ADC并购：GSK以约106亿美元收购Nuvalent（ROS1/ALK抑制剂）、Merck以约67亿美元收购Terns（CML变构BCR::ABL1抑制剂）、Gilead以31.5亿美元首付收购Tubulis（ADC平台）、Novartis以20亿美元首付收购Pikavation（突变选择性PI3Kα抑制剂）和以至多15亿美元收购Myricx（NMT抑制剂载荷ADC），详见[第15章](15-market-landscape.md)表15-2。
+2018–2025年并购集中于ADC、细胞治疗和放射性药物，因为这些模式需要平台知识、制造与供应链，内部从零建立较慢。热度也随临床验证迁移：Seagen收购放大ADC估值，RayzeBio/Point/Fusion交易推动核药，Gracell交易反映细胞制造平台价值。高交易价格不证明后续净现值，失败概率仍来自生物学、制造和竞争。2025年下半年起，交易热点进一步扩散到双抗（Genmab–Merus约80亿美元，2025-12完成）、精准罕见肿瘤（Merck KGaA–SpringWorks约39亿美元、Sanofi–Blueprint含CVR至多约95亿美元）、新型诱导邻近模式（J&J–Halda 30.5亿美元，2025-12完成）、体内CAR-T平台和自体CAR-T（Gilead–Arcellx约78亿美元，2026-04完成），以及2026年下半年的放射性药物整合（Curium–Lantheus、Telix–ITM）。2026年上半年还出现一批精准肿瘤与ADC并购：GSK以约106亿美元收购Nuvalent（ROS1/ALK抑制剂）、Merck以约67亿美元收购Terns（CML变构BCR::ABL1抑制剂）、Gilead以31.5亿美元首付收购Tubulis（ADC平台）、Novartis以20亿美元首付收购Pikavation（突变选择性PI3Kα抑制剂）和以至多15亿美元收购Myricx（NMT抑制剂载荷ADC）。2026年12月的肿瘤并购规模较小，以BMS–Halia（18亿美元）为最大，买方当月的大额资金流向非肿瘤资产（如AstraZeneca–Rhythm约101亿美元）。详见[第15章](15-market-landscape.md)表15-2。
 
 ### 表12-6：主要ADC公司靶点布局矩阵
 
@@ -253,7 +263,7 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 > **图示：2018–2025肿瘤并购模式热度**
 > 按代表性交易数量和规模归一化的热度指数；2025数据截至Q2，不能与完整年度直接比较。
 
-## 12.6 2025下半年—2026年关键进展（截至2026-12-03）
+## 12.6 2025下半年—2026年关键进展（截至2026-12-23）
 
 2025年下半年到2026年，大型药企肿瘤业务的主题从“补管线”转向“为2028年前后的PD-1专利悬崖提前更换骨架”。下表汇总本章涉及公司的关键财务与交易事件：财务数据取自2026年初发布的2025年报或业绩公告（不同公司财年与汇率口径不同），交易金额为公告口径，均已对照公司公告或主流行业媒体核实（部分细胞治疗与核药交易来源见第3、9章）。
 
@@ -270,6 +280,7 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 | 2025-10 | Takeda与信达生物就IBI363/IBI343达成合作，首付12亿美元（2025-12完成交割） | 授权 | 中国IO+ADC资产出海 |
 | 2025-10-10 | BMS以15亿美元收购Orbital Therapeutics | 并购 | 环状RNA体内CAR-T（首个适应症为自免） |
 | 2025-11 | J&J宣布以30.5亿美元现金收购Halda Therapeutics（2025-12-29完成） | 并购 | RIPTAC诱导邻近平台进入前列腺癌 |
+| 2026-01-12 | AbbVie获得荣昌生物RC148（PD-1×VEGF）大中华区以外权利，首付6.5亿美元，里程碑至多49.5亿美元 | 授权 | AbbVie进入PD-1×VEGF赛道，成为继Pfizer、BMS之后的又一大型买方 |
 | 2026-01-21 | J&J 2025年报：总收入942亿美元；Darzalex 143.5亿美元（+23%） | 财务 | CD38单抗稳居第二大肿瘤药 |
 | 2026-01-29 | Roche 2025年报：集团615亿瑞郎（+7% CER）；Tecentriq约36亿瑞郎 | 财务 | Phesgo替代Perjeta，转换率超50% |
 | 2026-02-03 | Merck 2025年报：Keytruda家族316.8亿美元（+7%） | 财务 | 单品仍居全球肿瘤药首位 |
@@ -283,35 +294,48 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 | 2026-03-25 | Merck宣布以每股53美元（约67亿美元）收购Terns | 并购 | CML变构BCR::ABL1抑制剂TERN-701 |
 | 2026-04-07 | Gilead宣布以31.5亿美元首付（里程碑至多18.5亿美元）收购Tubulis | 并购 | NaPi2b ADC TUB-040与ADC平台 |
 | 2026-04-27 | Astellas FY2025：Xtandi 9608亿日元（+5%）达峰，预计FY2026下降约5% | 财务/政策 | IRA价格（2027年生效）与美国独占期到期叠加 |
-| 2026-04-28 | Gilead完成收购Arcellx（每股115美元现金+5美元CVR，约78亿美元） | 并购 | BCMA CAR-T anito-cel（PDUFA 2026-12-23） |
+| 2026-04-28 | Gilead完成收购Arcellx（每股115美元现金+5美元CVR，约78亿美元） | 并购 | BCMA CAR-T anito-cel（Zenddmya，2026-12-21获FDA加速批准） |
+| 2026-05-12 | BMS与恒瑞达成13个早期项目合作（首付6亿美元，潜在总额至多152亿美元） | 授权 | 恒瑞4个肿瘤项目与BMS 4个免疫项目互授区域权利，另有5个共同研发项目 |
 | 2026-05-13 | BeOne的sonrotoclax（Beqalzi）获FDA加速批准（R/R MCL） | FDA批准 | 中国起源BCL-2抑制剂进入美国 |
 | 2026-05-28 | Pfizer与信达生物达成12项目合作（首付6.5亿美元，至多105亿美元） | 授权 | ADC/多特异性抗体早期平台 |
 | 2026-06 | GSK宣布以每股124美元（约106亿美元）收购Nuvalent | 并购 | 宣布时ROS1/ALK抑制剂均处FDA审评；zidesamtinib（Jideytro）2026-07-22获批，neladalkib（Nelkarmi）2026-11-17获加速批准 |
 | 2026-06-22 | 科济药业satri-cel获NMPA批准（Claudin18.2 CAR-T） | 中国批准 | 全球首个实体瘤CAR-T |
 | 2026-07-06 | Novartis以11亿美元首付（至多15亿美元）收购Myricx Bio | 并购 | NMT抑制剂载荷ADC（临床前） |
-| 2026-08-03 | Curium宣布以含CVR最高约80亿美元收购Lantheus | 并购 | 放射性药物供应链整合（见第9章） |
+| 2026-07-14 | AstraZeneca以6亿美元首付（里程碑至多9亿美元）获得迪哲医药Zegfrovy全球权利 | 授权 | EGFR外显子20插入NSCLC已上市产品 |
+| 2026-08-03 | Curium宣布以含CVR最高约80亿美元收购Lantheus | 并购 | 放射性药物供应链整合（见第9章）；股东已于2026-10-14批准，FTC于10-21发出二次问询，预计2027上半年完成 |
 | 2026-10 | Merck/科伦博泰sac-TMT TroFuse-005 PFS与OS双阳性，BLA获优先审评（PDUFA 2027-06-15） | 关键读出/监管 | 中国起源TROP2 ADC首个美国注册节点 |
 | 2026-10-19 | Roche与翰森签署第二项ADC合作（首付4亿美元，里程碑超150亿美元） | 授权 | 中国ADC平台型授权 |
 | 2026-11-13 | AstraZeneca durvalumab联合enfortumab vedotin（VOLGA）获FDA批准用于不适合/拒绝顺铂的MIBC围手术期 | FDA批准 | Imfinzi围手术期膀胱癌适应症扩展（见[第13章](13-fda-policy.md)） |
-| 2026-11-14 | Ivonescimab（Akeso/Summit）美国BLA PDUFA日期：FDA发出完全回应函（CRL），Summit于2026-11-15公告 | 监管节点 | 仅延缓进展而无OS获益不支持获益-风险；PD-1×VEGF赛道首个美国监管决定为负面 |
+| 2026-11-14 | Ivonescimab（Akeso/Summit）美国BLA PDUFA日期：FDA发出完全回应函（CRL），Summit于2026-11-15公告 | 监管节点 | OS未达显著、PFS改善有限、93% PFS事件来自中国患者；PD-1×VEGF赛道首个美国监管决定为负面 |
 | 2026-11-14 | 国家医保局公布2026年版国家医保目录（新增107种，含51个1类新药）与商保创新药目录（共28种） | 中国准入 | 百济神州sonrotoclax、百利天恒iza-bren进入医保；药明巨诺relma-cel成首个进入基本医保的CAR-T；2027-01-01执行 |
 | 2026-11-16 | Eli Lilly宣布以至多15亿美元收购Calytrix Bio | 并购 | 突变CALR双表位抗体（临床前），ET/MF；继Ajax（约23亿美元）后再补MPN |
 | 2026-11-16 | Roche口服SERD giredestrant（Wilserdly）联合依维莫司获FDA批准（ESR1突变ER+/HER2−晚期乳腺癌，evERA） | FDA批准 | 早于原PDUFA（2026-12-18）获批 |
 | 2026-11-17 | Neladalkib（Nelkarmi，Nuvalent/GSK）获FDA加速批准用于ALK TKI经治的ALK阳性NSCLC（ALKOVE-1） | FDA批准 | GSK–Nuvalent并购的第二个获批资产 |
 | 2026-11-19 | Merck与Isomorphic Labs就一个未披露肿瘤靶点达成AI小分子发现合作 | 合作 | 条款未披露；Isomorphic两日前完成50亿美元C轮融资 |
-| 2026-11-23 | CMS公布IPAY 2028谈判价格：Erleada（J&J）7,004、Kisqali（Novartis）8,650、Verzenio（Lilly）8,650、Lenvima（Eisai/Merck）12,985美元/30天 | 政策/定价 | 较2025年标价降43%–51%，2028-01-01生效 |
+| 2026-11-23 | CMS公布IPAY 2028谈判价格：Erleada（J&J）7,004、Kisqali（Novartis）8,650、Verzenio（Lilly）8,650、Lenvima（Eisai/Merck）12,985美元/30天 | 政策/定价 | 较2025年Medicare 30天用量总费用低43%–51%，2028-01-01生效 |
 | 2026-11-23 | Giredestrant获批中高复发风险ER+/HER2− I–III期早期乳腺癌术后辅助单药（lidERA） | FDA批准 | 首个获批早期乳腺癌辅助适应症的口服SERD |
 | 2026-11-25 | Bayer以1.5亿美元首付（里程碑至多31亿美元）获得翰森HS-20122大中华区以外权利 | 授权 | EGFR×c-Met双抗ADC（I期）；待反垄断审批 |
+| 2026-11-30 | Summit/Akeso公布HARMONi-3鳞癌队列顶线：ivonescimab+化疗对比pembrolizumab+化疗，PFS HR 0.70，中位延长4.0个月（n=603） | 关键读出（顶线） | 对照为PD-1加化疗的全球随机双盲试验；期中OS仅见有利趋势、尚未成熟 |
+| 2026-12-03 | Tirabrutinib（Velexbru，Ono/Deciphera）获FDA加速批准（既往含大剂量甲氨蝶呤方案治疗后的PCNSL） | FDA批准 | PROSPECT ORR 68%；FDA首个专门用于PCNSL的药物 |
+| 2026-12-08 | J&J企业业务回顾：2026–2032年销售年复合增长目标7%–9%，17个产品潜在年销售可达50亿美元 | 财务/战略 | 含Tecvayli、Talvey与Carvykti；Darzalex峰值预计逾150亿美元 |
+| 2026-12-09 | Sanofi研发重整：聚焦免疫、罕见病和疫苗，临床项目由77个减至61个，并回避新的肿瘤项目 | 战略 | 肿瘤不再是其优先领域 |
+| 2026-12-10 | J&J：teclistamab单药（MajesTEC-9）与talquetamab+daratumumab±泊马度胺（MonumenTAL-3）获FDA批准用于较早线多发性骨髓瘤 | FDA批准 | 双抗进入二线；talquetamab单药同日转传统批准（见[第5章](05-bispecific.md)） |
+| 2026-12-10 | BMS宣布以18亿美元现金收购Halia Therapeutics | 并购 | 口服NLRP3抑制剂ofirnoflast，较低危MDS |
+| 2026-12-17 | Gilead行使选择权，以8,000万美元收购Tentarix一项肿瘤免疫项目并完成交割 | 并购（项目） | 开发候选物阶段的靶向免疫激动蛋白 |
+| 2026-12-21 | Anito-cel（Zenddmya，Kite/Gilead）获FDA加速批准（≥3线治疗后RRMM） | FDA批准 | 第三个BCMA CAR-T；早于PDUFA日期（12-23）两天 |
+| 2026-12-21 | J&J与Veraxa就BiTAC条件激活TCE平台合作（首付3,500万美元，潜在总额至多11亿美元）；Ipsen引进Corellia血液瘤ADC（至多8.8亿美元，首付未披露） | 授权 | 早期资产、低首付结构 |
+| 2026-12-22 | AstraZeneca终止volrustomig（PD-1×CTLA-4）全部肿瘤开发；GSK确认暂停mo-rez（B7-H4 ADC）全部试验入组 | 开发中止/暂停 | 前者因HNSCC III期无效性分析；后者重新评估剂量，影响五项III期 |
+| 2026-12-22 | FDA受理Merck/Moderna intismeran autogene（V940）+Keytruda黑色素瘤辅助治疗申请并授予优先审评，目标日期2027-06-28 | 监管节点 | INTerpath-001复发或死亡风险降低42%（见[第11章](11-neoantigen.md)） |
 
 第一，PD-1专利悬崖已从远期风险变为当期战略约束。Keytruda 2025年仍增长7%至316.8亿美元，Opdivo约100亿美元，但两者都在2028年前后面临美国独占期到期；Merck和BMS的对策高度相似：皮下剂型（Keytruda Qlex、Opdivo Qvantig）争取迁移患者，围术期/早期适应症延长使用，并通过授权获取PD-(L)1×VEGF等下一代骨架。Qlex首年仅约0.4亿美元，说明皮下迁移需要时间，真正的检验在2027–2028年。
 
 第二，增长与侵蚀并存，决定了外部交易的紧迫度。AstraZeneca肿瘤收入+14%、Darzalex +23%、Kisqali +57%、BeOne +40%，而BMS的Revlimid −49%、Pfizer的Ibrance −6%、Adcetris −17%、AbbVie肿瘤板块仅+1.5%（Imbruvica下滑）。仿制药、IRA谈判价格和下一代同类竞争（如BTK领域）共同压缩成熟品牌，迫使收入结构偏旧的公司更早买入平台。
 
-第三，交易标的从“单一资产”转向“可复用平台+近期收入”。双抗（Merus）、诱导邻近（Halda）、体内CAR-T（Capstan/Interius/Orbital/Orna/Kelonia）、临近上市的CAR-T（Arcellx）和精准/罕见肿瘤资产（SpringWorks/Blueprint，以及2026年GSK–Nuvalent、Merck–Terns）都兼具平台延展性或近期收入；与此同时，中国资产凭借临床速度和成本优势成为授权主来源之一，BeOne与传奇生物在2025年分别实现GAAP盈利和特许经营盈利，提升了中国起源创新药的全球议价能力。PD-(L)1×VEGF双抗的价值仍待监管与OS证据检验：中国HARMONi-A与HARMONi-6报告OS获益，而多区域HARMONi的OS未达统计学显著，FDA已以缺乏OS获益为由对ivonescimab发出CRL（PDUFA 2026-11-14，Summit于2026-11-15公告），这直接考验Pfizer、BMS等同类授权资产的估值逻辑，后续关键在于各自全球III期能否证明OS获益（详见[第5章](05-bispecific.md)）。
+第三，交易标的从“单一资产”转向“可复用平台+近期收入”。双抗（Merus）、诱导邻近（Halda）、体内CAR-T（Capstan/Interius/Orbital/Orna/Kelonia）、临近上市的CAR-T（Arcellx）和精准/罕见肿瘤资产（SpringWorks/Blueprint，以及2026年GSK–Nuvalent、Merck–Terns）都兼具平台延展性或近期收入；与此同时，中国资产凭借临床速度和成本优势成为授权主来源之一，BeOne与传奇生物在2025年分别实现GAAP盈利和特许经营盈利，提升了中国起源创新药的全球议价能力。PD-(L)1×VEGF双抗的价值仍待监管与OS证据检验：中国HARMONi-A与HARMONi-6报告OS获益，而多区域HARMONi的OS未达统计学显著，FDA已以OS未达显著、PFS改善有限和美国人群外推性不足为由对ivonescimab发出CRL（PDUFA 2026-11-14，Summit于2026-11-15公告），这直接考验Pfizer、BMS、AbbVie等同类授权资产的估值逻辑。2026-11-30公布的HARMONi-3鳞癌队列顶线（对比pembrolizumab+化疗，PFS HR 0.70）部分修复了信心，但期中OS尚未成熟，后续关键仍在于各自全球III期能否证明OS获益（详见[第5章](05-bispecific.md)）。
 
 > **临床/研究亮点：** **Keytruda Qlex首年0.4亿美元 vs Keytruda家族316.8亿美元。**皮下剂型的价值不在首年销量，而在于2028年美国独占期到期前把多少患者迁移到受独立专利和给药便利保护的新剂型；这一比例将决定Merck在生物类似药进入后的收入“着陆坡度”。
 
-**2026-11-13至2026-12-03增补：**本窗口对大型药企格局影响最大的是两项外部决定：FDA对ivonescimab发出CRL（2026-11-14 PDUFA），使PD-(L)1×VEGF“下一代IO骨架”的美国注册路径更依赖OS证据，BMS/BioNTech（BNT327）、Pfizer（SSGJ-707）等同类布局的估值将更多取决于各自全球III期OS；CMS公布IPAY 2028谈判价格（2026-11-23），Novartis的Kisqali、Lilly的Verzenio、J&J的Erleada和Eisai/Merck的Lenvima将自2028年起以较2025年标价低43%–51%的价格进入Medicare。同期FDA批准了Roche的giredestrant（11-16晚期、11-23辅助）、GSK经Nuvalent并购获得的neladalkib（11-17加速批准）和AstraZeneca的durvalumab+EV围手术期MIBC（11-13），并购资产与自研SERD均已转化为标签（详见[第13章](13-fda-policy.md)）。交易端未出现大型肿瘤并购，以Lilly–Calytrix（至多15亿美元）和Bayer–翰森（首付1.5亿美元）为代表的早期资产交易为主；中国2026年版医保目录（2026-11-14）则为BeOne的sonrotoclax等出海企业提供国内放量基础。待观察：anito-cel（Gilead/Arcellx）PDUFA 2026-12-23与sac-TMT PDUFA 2027-06-15。
+**2026-11-13至2026-12-23增补：**这六周对大型药企格局的影响集中在三处。第一是骨髓瘤：J&J的teclistamab和talquetamab于2026-12-10进入二线，Gilead/Kite的anito-cel（Zenddmya）于12-21以四线及以后的加速批准上市，Gilead收购Arcellx（约78亿美元）的首个回报落地，但起点落后于双抗。第二是PD-(L)1×VEGF：FDA以OS未达显著、PFS改善有限和美国人群外推性不足为由对ivonescimab发出CRL（函件日期11-13），半个月后HARMONi-3鳞癌队列又报告PFS优于pembrolizumab加化疗，这一类药物的美国注册价值将由成熟OS决定，直接关系BMS/BioNTech、Pfizer、AbbVie的同类布局。第三是开发风险集中暴露：AstraZeneca终止volrustomig，GSK暂停mo-rez全部试验入组，Sanofi宣布回避新的肿瘤项目。监管端，Roche的giredestrant（11-16晚期、11-23辅助）、GSK的neladalkib（11-17加速批准）、AstraZeneca的durvalumab+EV（11-13）和Ono/Deciphera的tirabrutinib（12-03加速批准）相继获批，Merck/Moderna的个体化mRNA疗法申请获优先审评（详见[第13章](13-fda-policy.md)）。支付端，CMS于11-23公布的IPAY 2028谈判价格使Kisqali、Verzenio、Erleada和Lenvima自2028年起较2025年Medicare总费用口径低43%–51%。交易端以中小规模为主，最大一笔为BMS–Halia（18亿美元），其次为Lilly–Calytrix（至多15亿美元）；Telix–ITM已获股东批准但尚未交割，Curium–Lantheus仍在FTC二次问询中。待观察：sac-TMT（PDUFA 2027-06-15）与intismeran autogene（目标日期2027-06-28）的审评，以及mo-rez剂量评估结果。
 
 ## 主要参考来源
 
@@ -370,8 +394,34 @@ Novartis的Kymriah是首个FDA批准CAR-T，证明从学术载体到全球商业
 - The ASCO Post. FDA approves adjuvant giredestrant monotherapy for early-stage breast cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
 - AJMC. FDA grants accelerated approval to neladalkib for previously treated ALK-positive NSCLC. 2026. [News](https://www.ajmc.com/view/fda-grants-accelerated-approval-to-neladalkib-for-previously-treated-alk-positive-nsclc)
 - OncLive. FDA approves durvalumab plus enfortumab vedotin for cisplatin-ineligible MIBC. 2026. [News](https://www.onclive.com/view/fda-approves-durvalumab-plus-enfortumab-vedotin-for-cisplatin-ineligible-mibc)
+- U.S. FDA. FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma)
+- U.S. FDA. FDA approves teclistamab for relapsed or refractory multiple myeloma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma)
+- U.S. FDA. FDA approves two additional multiple myeloma indications for talquetamab-tgvs. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs)
+- U.S. FDA. FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma)
+- BioPharma Dive. FDA approves Gilead multiple myeloma cell therapy Zenddmya. 2026. [News](https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/)
+- BioPharma Dive. ASH 2026: results from Gilead, Disc and Incyte. 2026. [News](https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/)
+- BioPharma Dive. Bristol Myers to acquire Halia Therapeutics. 2026. [News](https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/)
+- BioPharma Dive. Bristol Myers and Hengrui sign China biotech drugs deal. 2026. [News](https://www.biopharmadive.com/news/bristol-myers-hengrui-china-biotech-drugs-deal/819937/)
+- Caixin Global. AbbVie bets big on Chinese cancer drug in $5.6 billion licensing deal. 2026. [News](https://www.caixinglobal.com/2026-01-15/abbvie-bets-big-on-chinese-cancer-drug-in-56-billion-licensing-deal-102403773.html)
+- Dizal. Global exclusive license agreement with AstraZeneca for Zegfrovy. 2026. [Press release](https://www.biospace.com/press-releases/dizal-announces-global-exclusive-license-agreement-with-astrazeneca-for-zegfrovy)
+- OncLive. Ivonescimab plus chemo meets PFS end point in first-line squamous NSCLC. 2026. [News](https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc)
+- BioSpace. AstraZeneca scraps volrustomig after phase 3 setbacks. 2026. [News](https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks)
+- pharmaphorum. GSK suspends phase 3 trials of Hansoh-sourced cancer ADC. 2026. [News](https://pharmaphorum.com/news/gsk-suspends-phase-3-trials-hansoh-sourced-cancer-adc)
+- BioSpace. J&J, Veraxa chase new cancer therapies with $1B deal. 2026. [News](https://www.biospace.com/deals/j-j-veraxa-chase-new-cancer-therapies-with-1b-deal)
+- BioSpace. Ipsen's $880M Corellia ADC deal pads blood cancer push. 2026. [News](https://www.biospace.com/business/ipsens-880m-corellia-adc-deal-pads-blood-cancer-push)
+- BioSpace. Pfizer crafts $250M molecular glue partnership with China's HitGen. 2026. [News](https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen)
+- BioSpace. FDA accepts Merck, Moderna's cancer vaccine. 2026. [News](https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment)
+- Tentarix Biotherapeutics. Gilead's exercise of option to acquire immuno-oncology program. 2026. [Press release](https://www.biospace.com/press-releases/tentarix-announces-gileads-exercise-of-option-to-acquire-immuno-oncology-program)
+- Erasca. Form 8-K: exclusive license agreements with Apeiron (PRMT5). 2026. [SEC filing](https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-20261214.htm)
+- BioPharma Dive. Sanofi narrows research focus and cuts pipeline. 2026. [News](https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/)
+- BioPharma Dive. Johnson & Johnson 2027 pharmaceutical sales outlook. 2026. [News](https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/)
+- AstraZeneca. Full year and Q4 2025 results (Form 6-K). 2026. [SEC filing](https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm)
+- Lantheus. Form 10-Q for the quarter ended September 30, 2026 (Curium merger status). 2026. [SEC filing](https://www.sec.gov/Archives/edgar/data/0001521036/000119312526448622/lnth-20260930.htm)
+- 钛媒体. 2026年中国创新药对外授权统计. 2026. [News](https://www.tmtpost.com/8244613.html)
+- U.S. Department of the Treasury. Proposed rule to implement the Comprehensive Outbound Investment National Security Act. 2026. [Press release](https://home.treasury.gov/news/press-releases/sb0667)
+- Centers for Medicare & Medicaid Services. Medicare Drug Price Negotiation Program: negotiated prices for initial price applicability year 2028. 2026. [CMS](https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf)
 
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

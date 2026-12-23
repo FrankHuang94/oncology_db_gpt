@@ -1,6 +1,6 @@
 # 第00章：总览与导言
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -87,7 +87,7 @@
 
 里程碑日期需要区分首次发现、首个人体研究、监管批准和改变指南四个层次。例如氮芥的抗肿瘤观察早于1960年，本时间轴从联合化疗建立治愈范式的年代开始；ADC概念也早于首个产品批准。时间轴标记监管或临床实践中的代表节点，而不是宣称某一年突然发明了整类技术。
 
-2025—2026年的新节点延续了“模块化工程”主线，并把几类长期停留在概念阶段的技术推上标签：2025年9月皮下帕博利珠单抗获批，主力PD-1药物进入皮下给药时代；2026年5月vepdegestrant成为首个获FDA批准的PROTAC蛋白降解剂；2026年8月daraxonrasib成为首个获批的RAS(ON)抑制剂，溶瘤HSV联合nivolumab（RP1）获加速批准用于抗PD-1后黑色素瘤；2026年9—10月，按ctDNA检出*ESR1*突变换药的camizestrant和用于dMMR局部晚期直肠癌器官保留的dostarlimab先后获加速批准。
+2025—2026年的新节点延续了“模块化工程”主线，并把几类长期停留在概念阶段的技术推上标签：2025年9月皮下帕博利珠单抗获批，主力PD-1药物进入皮下给药时代；2026年5月vepdegestrant成为首个获FDA批准的PROTAC蛋白降解剂；2026年8月daraxonrasib成为首个获批的RAS(ON)抑制剂，溶瘤HSV联合nivolumab（RP1）获加速批准用于抗PD-1后黑色素瘤；2026年9—10月，按ctDNA检出*ESR1*突变换药的camizestrant和用于dMMR局部晚期直肠癌器官保留的dostarlimab先后获加速批准；2026年12月，tirabrutinib成为FDA首个专门用于原发性中枢神经系统淋巴瘤的药物，anito-cel（Zenddmya）成为第三个获批的BCMA CAR-T。
 
 > **图示：癌症治疗关键里程碑（1960—2026）**
 > 悬停节点查看事件说明。节点形状区分细胞毒/内分泌、靶向与抗体、免疫与细胞、放射性药物四类事件。
@@ -101,13 +101,13 @@
 
 OncoAtlas把FDA标签、同行评议的关键试验和权威综述作为核心来源。监管批准回答“在什么适应症和条件下收益风险可接受”，随机对照试验回答“在特定研究人群中相对对照是否改善预设终点”，机制研究回答“为何可能有效或耐药”，公司管线披露则回答“开发者计划做什么”。这四类证据不能互换：公司演示稿中的早期瀑布图不能等同于成熟随机试验，体外协同也不能直接证明临床联合获益。
 
-全站内容版本为2026.Q4.1（证据截止2026-12-03）：2026.Q4版（证据截止2026-11-12）在2025.Q2版基础上补入2025年7月至2026年11月的FDA批准、关键试验读出、交易和政策变化，2026.Q4.1再增量补入2026-11-13至2026-12-03的监管决定、交易与定价政策；快速演进的批准状态、价格、公司归属和临床阶段可能在此后改变。本轮更新中无法由一手来源逐项复核的日期或数字，以“[待核实]”标出。结构化数据提供“last_verified”字段，不确定的预计读出或阶段以“待核实”标记。临床决策必须查询最新版处方信息、指南和试验登记；投资判断还需核对公司财报、监管文件和交易条款。本数据库的目标是建立可追溯的学习框架，而不是替代医生、药师、统计学家或证券专业人士的判断。
+全站内容版本为2026.Q4.2（证据截止2026-12-23）：2026.Q4版（证据截止2026-11-12）在2025.Q2版基础上补入2025年7月至2026年11月的FDA批准、关键试验读出、交易和政策变化，2026.Q4.1与2026.Q4.2先后增量补入2026-11-13至2026-12-23的监管决定、ASH与SABCS等会议数据、交易与定价政策，并补记此前漏收的批准；快速演进的批准状态、价格、公司归属和临床阶段可能在此后改变。本轮更新中无法由一手来源逐项复核的日期或数字，以“[待核实]”标出。结构化数据提供“last_verified”字段，不确定的预计读出或阶段以“待核实”标记。临床决策必须查询最新版处方信息、指南和试验登记；投资判断还需核对公司财报、监管文件和交易条款。本数据库的目标是建立可追溯的学习框架，而不是替代医生、药师、统计学家或证券专业人士的判断。
 
 > **使用边界：** 本网站仅用于教育和研究。任何疗效数字都依赖入组标准、对照、随访和统计方案；不同试验之间的“横向比较”只能用于提出问题，不能在缺乏头对头随机证据时宣布优劣。
 
-## 00.6 2025下半年—2026年关键进展（截至2026-12-03）
+## 00.6 2025下半年—2026年关键进展（截至2026-12-23）
 
-2025年7月至2026年11月，癌症治疗的变化同时发生在疾病负担数据、治疗模式和监管环境三个层面。下表只列出对全书框架有代表性的节点，具体证据分别见各章“关键进展”小节与[第13章](13-fda-policy.md)的批准回顾。
+2025年7月至2026年12月，癌症治疗的变化同时发生在疾病负担数据、治疗模式和监管环境三个层面。下表只列出对全书框架有代表性的节点，具体证据分别见各章“关键进展”小节与[第13章](13-fda-policy.md)的批准回顾。
 
 ### 表00-2：2025下半年—2026年全书层面关键事件
 
@@ -120,6 +120,7 @@ OncoAtlas把FDA标签、同行评议的关键试验和权威综述作为核心�
 | 2025-09 | GBD 2023癌症负担估计在The Lancet发表 | 疾病负担 | 2023年约1,850万新发、1,040万死亡（不含非黑色素瘤皮肤癌）；41.7%死亡可归因于可改变风险因素 |
 | 2025全年 | AACR统计FDA肿瘤学批准逾50项，第四季度20项 | 监管统计 | 政府停摆期间批准节奏未明显中断（见[第13章](13-fda-policy.md)） |
 | 2026-01-13 | ACS发布《Cancer statistics, 2026》 | 疾病负担 | 美国5年相对生存率首次达到70%；预计2026年新发约211万、死亡约62.6万例 |
+| 2026-03-09 | Tazemetostat（Tazverik）因继发性血液肿瘤撤市，FDA于2026-06撤销其批准 | 安全/加速批准 | 确证试验暴露单臂数据难以识别的长期风险（见[第14章](14-emerging-routes.md)） |
 | 2026-05-01 | Vepdegestrant获批ESR1突变ER+/HER2−晚期乳腺癌 | 新模式 | 首个获批PROTAC，蛋白降解从概念走向标签（见[第7章](07-protac-deg.md)） |
 | 2026-07 | IARC/ACS发布GLOBOCAN 2024估计 | 疾病负担 | 2024年全球约2,060万新发、980万死亡；2050年新发预计约3,440万例 |
 | 2026-07-14 | Selpercatinib组织不限RET融合实体瘤转传统批准 | 精准医学 | 组织不限适应症完成确认（见[第6章](06-targeted-therapy.md)） |
@@ -128,17 +129,21 @@ OncoAtlas把FDA标签、同行评议的关键试验和权威综述作为核心�
 | 2026-09-04 | Camizestrant基于SERENA-6获加速批准 | ctDNA指导治疗 | 按ctDNA分子进展换药进入标签 |
 | 2026-10-19 | Dostarlimab获加速批准用于dMMR/MSI-H局部晚期直肠癌 | 器官保留 | 免疫治疗替代放化疗与手术的路径 |
 | 2026-11-14 | 中国公布2026年版国家医保目录与商保创新药目录 | 支付/准入 | 新增107种（51个1类新药）；CAR-T（瑞基奥仑赛）首次进入基本医保，2027-01-01执行（见[第15章](15-market-landscape.md)） |
-| 2026-11-15 | Summit公告ivonescimab（PD-1×VEGF）美国BLA收到FDA完全回应函 | 监管 | 仅延缓进展而无OS获益不足以支持批准（见[第5章](05-bispecific.md)、[第12章](12-pipelines.md)） |
+| 2026-11-15 | Summit公告ivonescimab（PD-1×VEGF）美国BLA收到FDA完全回应函 | 监管 | OS未达显著、PFS改善有限且93%事件来自中国患者，不足以支持批准（见[第5章](05-bispecific.md)、[第12章](12-pipelines.md)） |
 | 2026-11-23 | Giredestrant获批ER+/HER2−早期乳腺癌术后辅助（lidERA） | 新药/早期治疗 | 首个获批早期乳腺癌辅助适应症的口服SERD（见[第13章](13-fda-policy.md)） |
-| 2026-11-23 | CMS公布IPAY 2028 Medicare谈判价格 | 支付/政策 | 13个药物（首轮含Part B）；Erleada、Kisqali、Verzenio、Lenvima较2025年标价降43%–51%，2028-01-01生效（见[第15章](15-market-landscape.md)） |
+| 2026-11-23 | CMS公布IPAY 2028 Medicare谈判价格 | 支付/政策 | 13个药物（首轮含Part B）；Erleada、Kisqali、Verzenio、Lenvima较2025年Medicare 30天用量总费用低43%–51%，2028-01-01生效（见[第15章](15-market-landscape.md)） |
+| 2026-12-03 | Tirabrutinib（Velexbru）获加速批准 | 新药 | FDA首个专门用于原发性中枢神经系统淋巴瘤的药物，ORR 68%（见[第6章](06-targeted-therapy.md)） |
+| 2026-12-10 | Teclistamab单药与talquetamab联合daratumumab（±泊马度胺）获批用于较早线多发性骨髓瘤 | 双抗前移 | 两项III期PFS HR分别为0.29和0.28/0.33；teclistamab的OS HR 0.60（见[第5章](05-bispecific.md)） |
+| 2026-12-21 | Anito-cel（Zenddmya）获加速批准用于≥3线治疗后的多发性骨髓瘤 | 细胞治疗 | 第三个BCMA CAR-T；ORR 95%，中位DOR 25.6个月（见[第3章](03-car-t.md)） |
+| 2026-12-22 | FDA受理个体化mRNA疗法intismeran autogene（V940）+Keytruda黑色素瘤辅助治疗申请并授予优先审评 | 个体化免疫治疗 | 目标日期2027-06-28；INTerpath-001复发或死亡风险降低42%（见[第11章](11-neoantigen.md)） |
 
 **负担数据：两套口径并行。** GLOBOCAN 2024（2026年发布）取代GLOBOCAN 2022成为新的跨国比较基准，GBD 2023则提供更长时间序列、风险因素归因和2050年预测。两者差异提醒读者：引用“全球新发病例数”时必须注明数据库、年份和是否计入非黑色素瘤皮肤癌；对治疗研发而言，更重要的结论是一致的——人口老龄化将使绝对病例继续增长，而约四成死亡与可改变风险因素相关，预防和早筛仍与新药同等重要。
 
-**治疗模式：从“新靶点”走向“新形态”。** 第13章按统一口径收录2025年48项（上半年为代表性记录，下半年逐项核对）和2026年截至12月3日55项重大肿瘤批准决定（2026.Q4.1补入6项）。增量不只来自新靶点，更多来自新的药物形态和使用方式：蛋白降解剂、RAS(ON)抑制剂、皮下抗体与双抗、溶瘤病毒联合，以及以ctDNA或MRD为依据的换药和辅助治疗。与此同时，dMMR直肠癌、BCG初治NMIBC和围手术期MIBC等批准把免疫治疗推向早期与器官保留场景，治疗目标从“延长晚期生存”进一步扩展到“提高治愈率并保留器官功能”。
+**治疗模式：从“新靶点”走向“新形态”。** 第13章按统一口径收录2025年57项和2026年截至12月23日62项重大肿瘤批准决定（2026.Q4.2补齐了2025年上半年和2026年此前漏收的条目）。增量不只来自新靶点，更多来自新的药物形态和使用方式：蛋白降解剂、RAS(ON)抑制剂、皮下抗体与双抗、溶瘤病毒联合，以及以ctDNA或MRD为依据的换药和辅助治疗。与此同时，dMMR直肠癌、BCG初治NMIBC和围手术期MIBC等批准把免疫治疗推向早期与器官保留场景，双抗在多发性骨髓瘤中进入一线治疗后即可使用的阶段，治疗目标从“延长晚期生存”进一步扩展到“提高治愈率并保留器官功能”。
 
-**监管环境：更快，也更透明。** CNPV试点、REMS简化、完全回应函公开和AI辅助审评改变了产品上市的时间与信息环境，但批准标准本身没有降低；ODAC反对后获批与单臂证据被拒并存，说明阅读监管决定时仍需回到具体证据（见[第13章](13-fda-policy.md)）。
+**监管环境：更快，也更透明。** CNPV试点、REMS简化、完全回应函公开和AI辅助审评改变了产品上市的时间与信息环境，但批准标准本身没有降低，部分机制的延续性也不确定（据媒体报道CNPV自2026年4月后未再发放新券，FDA称试点仍在进行）；ODAC反对后获批与单臂证据被拒并存，说明阅读监管决定时仍需回到具体证据（见[第13章](13-fda-policy.md)）。
 
-**2026-11-13至2026-12-03增补：**本窗口没有改变全书框架的新疾病负担统计发布（最新基准仍为2026年7月的GLOBOCAN 2024与WHO全球癌症状况报告），变化集中在监管证据标准和支付端：FDA以缺乏OS获益为由拒绝首个PD-1×VEGF双抗的美国申请，表明新机制IO药物仅凭PFS获益而OS不显著难以获批；美国IPAY 2028谈判价格与中国2026年版双目录在十天内相继公布，分别从Medicare降价和CAR-T进入基本医保两个方向重塑肿瘤药的商业曲线。窗口内FDA另有5项肿瘤批准（含首个获批早期乳腺癌辅助的口服SERD giredestrant、ALK抑制剂neladalkib和围手术期durvalumab+EV），详见[第13章](13-fda-policy.md)；交易与授权见[第12章](12-pipelines.md)和[第15章](15-market-landscape.md)；ASH 2026年会（12月）的正式报告晚于本版截止。
+**2026-11-13至2026-12-23增补：**本窗口没有出现改变全书框架的新疾病负担统计（最新基准仍为2026年7月的GLOBOCAN 2024与WHO全球癌症状况报告），变化集中在三条线。其一是血液肿瘤：12月的四项批准全部属于这一领域，双抗（teclistamab、talquetamab）进入骨髓瘤二线，anito-cel以四线及以后的标签成为第三个BCMA CAR-T，tirabrutinib填补了原发性中枢神经系统淋巴瘤的药物空白；ASH 2026进一步充实了BCMA双抗、menin抑制剂和体内CAR-T的数据（见[第3章](03-car-t.md)、[第5章](05-bispecific.md)和[第14章](14-emerging-routes.md)）。其二是证据标准：FDA拒绝首个PD-1×VEGF双抗的美国申请，理由涉及OS未达显著、PFS改善幅度以及以中国患者为主的数据对美国人群的适用性；随后公布的HARMONi-3鳞癌队列在与pembrolizumab加化疗的直接比较中达到PFS终点，OS仍待成熟。实体瘤方面，首个获批早期乳腺癌辅助的口服SERD giredestrant、ALK抑制剂neladalkib和围手术期durvalumab+EV均在11月获批（详见[第13章](13-fda-policy.md)）。其三是支付端：美国IPAY 2028谈判价格与中国2026年版双目录在十天内相继公布，分别从Medicare降价和CAR-T进入基本医保两个方向重塑肿瘤药的商业曲线。交易与授权见[第12章](12-pipelines.md)和[第15章](15-market-landscape.md)。
 
 ## 主要参考来源
 
@@ -166,7 +171,7 @@ OncoAtlas把FDA标签、同行评议的关键试验和权威综述作为核心�
 
 - American Association for Cancer Research. FDA Approvals in Oncology: July–September 2026. 2026. [AACR](https://www.aacr.org/blog/2026/10/05/fda-approvals-in-oncology-july-september-2026/)
 
-- Centers for Medicare & Medicaid Services. Medicare Drug Price Negotiation Program: third cycle fact sheet. 2026. [CMS](https://www.cms.gov/files/document/fact-sheet-medicare-drug-price-negotiation-third-cycle.pdf)
+- Centers for Medicare & Medicaid Services. Medicare Drug Price Negotiation Program: negotiated prices for initial price applicability year 2028. 2026. [CMS](https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf)
 
 - 光明网. 2026年版国家基本医保药品目录发布 新增107种药品. 2026. [News](https://m.gmw.cn/2026-11/14/content_1304586055.htm)
 
@@ -176,7 +181,19 @@ OncoAtlas把FDA标签、同行评议的关键试验和权威综述作为核心�
 
 - The ASCO Post. FDA approves adjuvant giredestrant monotherapy for early-stage breast cancer. 2026. [News](https://ascopost.com/articles/2026/11-november/fda-approves-adjuvant-giredestrant-monotherapy-for-early-stage-breast-cancer/)
 
+- U.S. Food and Drug Administration. FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma)
+
+- U.S. Food and Drug Administration. FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma)
+
+- U.S. Food and Drug Administration. FDA approves teclistamab for relapsed or refractory multiple myeloma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma)
+
+- U.S. Food and Drug Administration. FDA alerts health care providers and patients about increased risk of new blood cancers with Tazverik. 2026. [FDA](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerts-health-care-providers-and-patients-about-increased-risk-new-blood-cancers-tazverik)
+
+- BioSpace. FDA accepts Merck, Moderna's cancer vaccine. 2026. [News](https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment)
+
+- OncLive. Ivonescimab plus chemo meets PFS end point in first-line squamous NSCLC. 2026. [News](https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc)
+
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

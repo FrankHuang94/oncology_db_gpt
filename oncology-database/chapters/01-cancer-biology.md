@@ -1,6 +1,6 @@
 # 第01章：癌症生物学基础
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -41,12 +41,14 @@ DNA损伤应答（DNA Damage Response，**DDR**）包含碱基切除、核苷酸
 | 胰腺导管腺癌 | 90 | 70 | <1 | 6 | <1 | 1 | 1 | 3 |
 | 结直肠癌 | 42 | 58 | 3 | 3 | <1 | 2 | 4（扩增） | 18 |
 | 乳腺癌（全部亚型） | 1 | 35 | 1 | 5 | <1 | 1 | 15（扩增） | 35 |
-| 高级别浆液性卵巢癌 | 1 | 96 | 1 | 20 | <1 | 2[待核实] | 3 | 2（突变） |
-| 转移性去势抵抗前列腺癌 | 1 | 45 | <1 | 12 | <1 | 1[待核实] | <1 | 5 |
-| 胃癌 | 8 | 48 | 5（扩增为主） | 5[待核实] | <1 | 4（扩增） | 15（扩增） | 15 |
-| 子宫内膜癌 | 20 | 30 | 3[待核实] | 5[待核实] | <1 | 2[待核实] | 4 | 50 |
-| 皮肤黑色素瘤 | 2 | 15 | 4[待核实] | 6[待核实] | <1 | 2 | 2 | 3 |
-| 胶质母细胞瘤（IDH野生型） | 1 | 30 | 55（扩增/突变） | 1 | <1 | 3 | 1[待核实] | 10 |
+| 高级别浆液性卵巢癌 | 1 | 96 | 2† | 20 | <1 | 5† | 4† | 2（突变） |
+| 转移性去势抵抗前列腺癌 | 1 | 45 | 5† | 12 | <1 | 5† | 5† | 5 |
+| 胃癌 | 8 | 48 | 5（扩增为主） | 6† | <1 | 4（扩增） | 15（扩增） | 15 |
+| 子宫内膜癌 | 20 | 30 | 8† | 8† | <1 | 11† | 12† | 50 |
+| 皮肤黑色素瘤 | 2 | 15 | 8† | 2† | <1 | 11† | 7† | 3 |
+| 胶质母细胞瘤（IDH野生型） | 1 | 30 | 55（扩增/突变） | 1 | <1 | 3 | 1† | 10 |
+
+注：†为2026-12-23经cBioPortal公共API重新计算的数值，取同时具备突变与拷贝数数据的样本：TCGA PanCancer Atlas（卵巢浆液性癌n=511、胃癌n=434、子宫内膜癌n=511、皮肤黑色素瘤n=363、胶质母细胞瘤n=380，含少量IDH突变或状态未注明者）及SU2C-PCF 2019（mCRPC，n=444）。EGFR、MET、HER2计非同义突变或GISTIC高水平扩增（+2）；BRCA1/2只计体细胞截短突变或纯合缺失（−2），不含胚系变异。子宫内膜癌和黑色素瘤的数值主要由高突变负荷背景下的错义突变贡献，不等于可用药驱动改变。未标†的单元格仍为教学近似值，两类数值口径不同，不宜逐格比较。
 
 频率表回答“哪里常见”，却不回答“是否依赖”：*TP53*几乎普遍存在于高级别浆液性卵巢癌却难以直接靶向，*EGFR*在胶质母细胞瘤中高频扩增但EGFR抑制剂疗效有限，而肺腺癌中仅约4%的*ALK*融合却产生了深度、持久的药物依赖。驱动改变如何转化为肿瘤的整体能力，需要用癌症标志框架来组织。
 
@@ -150,13 +152,13 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 
 这些基础概念将在后续章节反复出现：第2章聚焦免疫选择，第6章讨论驱动和耐药，第14章扩展DDR合成致死。
 
-## 01.6 2025下半年—2026年关键进展（截至2026-12-03）
+## 01.6 2025下半年—2026年关键进展（截至2026-12-23）
 
-本章的基础概念在2025—2026年多次直接转化为FDA标签。下表只选取与本章生物学主题对应的代表性决定，详细试验数据见相应治疗章节。
+本章的基础概念在2025—2026年多次直接转化为FDA标签。下表只选取与本章生物学主题对应的代表性FDA决定和少数关键读出，详细试验数据见相应治疗章节。
 
 ### 表1-5：2025下半年—2026年生物学概念的临床转化节点
 
-**按本章概念归类的代表性FDA决定**
+**按本章概念归类的代表性FDA决定与关键读出**
 
 | 日期 | 事件 | 对应概念 | 意义/备注 |
 | --- | --- | --- | --- |
@@ -168,12 +170,15 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 | 2026-11-16 | Giredestrant联合依维莫司获批*ESR1*突变ER+/HER2−晚期乳腺癌 | 信号通路冗余与旁路激活 | 口服SERD针对突变ER，依维莫司阻断PI3K/AKT/mTOR旁路；以ctDNA检测*ESR1*突变（FoundationOne Liquid CDx），见[第6章](06-targeted-therapy.md) |
 | 2026-11-17 | Neladalkib获加速批准用于ALK TKI经治的ALK阳性NSCLC | 获得性耐药与克隆演化 | 针对序贯ALK TKI压力下出现的靶内耐药突变（含G1202R及复合突变）设计，体现“按耐药谱选择下一代药物” |
 | 2026-11-24 | Bezuclastinib联合sunitinib获批伊马替尼经治晚期GIST | 空间异质性与多克隆耐药 | 伊马替尼耐药后不同病灶可出现不同的*KIT*二次突变；两种互补抑制剂分别覆盖活化环与ATP结合口袋突变，PEAK中PFS 16.5对9.2个月（HR 0.50） |
+| 2026-12-03 | Tirabrutinib获加速批准用于复发/难治原发中枢神经系统淋巴瘤 | 谱系信号依赖与药物屏障 | BTK位于B细胞受体与MyD88信号的下游汇合点，抑制剂疗效同时取决于通路依赖和入脑暴露；首个专门用于该病的FDA批准（见[第6章](06-targeted-therapy.md)） |
+| 2026-12-11 | SABCS 2026：camizestrant一线III期SERENA-4未达PFS终点；EMBER-3中ESR1突变人群OS数值改善 | 时间异质性与克隆选择 | 未筛选人群中换用SERD使新发*ESR1*突变由40%降至3%，PFS却无显著差异（HR 0.90），说明压制一条耐药路线不等于消除其他耐药克隆 |
+| 2026-12 | SABCS 2026：TRADE-DXd中T-DXd进展后换用同载荷的Dato-DXd，28例无客观缓解 | 交叉耐药 | TROP-2表达多数仍高（17/18样本），提示耐药可能更多来自载荷或胞内过程，而非靶抗原丢失（见[第4章](04-adc.md)） |
 
 这些决定的共同点是：生物标志物不再只是一次性的“入组门票”。*ESR1*突变在治疗过程中出现、ctDNA随时间重复检测、TMB阈值随确认数据修订，说明01.3节强调的时间异质性和01.4节强调的检测情境依赖，已经成为监管标签的一部分。
 
 *KRAS*的变化则改写了“不可成药”的含义。从2021年KRAS G12C共价抑制剂到2026年RAS(ON)多选择性抑制剂，成药性来自对蛋白构象和结合界面的重新理解，而不是驱动基因本身变得“更重要”。不过，胰腺癌中RAS通路的反馈激活和旁路耐药提示，癌基因成瘾仍需与组合策略和耐药监测一并讨论。
 
-**2026-11-13至2026-12-03增补：**本窗口的三项靶向药批准都可用本章“耐药即克隆选择”的框架理解：*ESR1*突变加PI3K/mTOR旁路代表同一肿瘤内的通路冗余，ALK复合突变代表序贯TKI压力下的靶内演化，GIST中多病灶、多位点的*KIT*二次突变则是空间异质性的典型例子。对应的治疗策略分别是“双通路阻断”“按耐药谱换代”和“互补抑制剂组合”，说明01.3节的异质性概念已直接决定药物组合设计和标签人群。
+**2026-11-13至2026-12-23增补：**本窗口的靶向药批准与读出都可用本章“耐药即克隆选择”的框架理解：*ESR1*突变加PI3K/mTOR旁路代表同一肿瘤内的通路冗余，ALK复合突变代表序贯TKI压力下的靶内演化，GIST中多病灶、多位点的*KIT*二次突变则是空间异质性的典型例子，对应策略分别是“双通路阻断”“按耐药谱换代”和“互补抑制剂组合”。12月的两项数据又划出了这一框架的边界：SERENA-4表明，提前压制*ESR1*突变并不能自动转化为一线PFS获益，肿瘤仍可经其他路线进展；TRADE-DXd表明，抗体药物换了靶点但保留同一载荷时，耐药可由载荷机制延续。因此，预测疗效既要看“靶点是否存在”，也要看“当前耐药由哪一层机制驱动”。
 
 ## 主要参考来源
 
@@ -203,7 +208,17 @@ CD8+ T细胞杀伤首先要求肿瘤蛋白被蛋白酶体切割，肽段经TAP�
 
 - OncLive. FDA Approves Bezuclastinib Plus Sunitinib for Previously Treated GIST. 2026. [OncLive](https://www.onclive.com/view/fda-approves-bezuclastinib-plus-sunitinib-for-previously-treated-gist)
 
+- cBioPortal for Cancer Genomics. TCGA PanCancer Atlas studies and SU2C/PCF Metastatic Prostate Adenocarcinoma 2019 (public API, accessed 2026-12-23). [cBioPortal](https://www.cbioportal.org/)
+
+- U.S. FDA. FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma)
+
+- OncLive. First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer. 2026. [OncLive](https://www.onclive.com/view/first-line-camizestrant-plus-palbociclib-misses-pfs-end-point-in-er-her2-advanced-breast-cancer)
+
+- OncLive. Final EMBER-3 Analysis Shows Numerical OS Gain With Imlunestrant in ESR1-Mutated Breast Cancer. 2026. [OncLive](https://www.onclive.com/view/final-ember-3-analysis-shows-numerical-os-gain-with-imlunestrant-in-esr1-mutated-breast-cancer)
+
+- OncoDaily. TRADE-DXd Trial: 0% Objective Response Rate With Dato-DXd After T-DXd in Breast Cancer. 2026. [OncoDaily](https://oncodaily.com/breast-oncology/trade-dxd-trial)
+
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

@@ -1,6 +1,6 @@
 # 第06章：靶向小分子治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -58,11 +58,11 @@ KRAS在GDP与GTP结合态之间切换，GTP态招募RAF、PI3K和RALGDS。蛋白
 
 Sotorasib（AMG 510）和adagrasib（MRTX849）在既往治疗KRAS G12C NSCLC中建立临床活性。结直肠癌单药反应较低，因为EGFR反馈迅速恢复RAS–MAPK信号；sotorasib加panitumumab、adagrasib加cetuximab通过同步阻断上游反馈提高疗效。这是组织背景改变同一突变药理的典型。但缓解率提高并不等于生存获益：adagrasib+cetuximab的确证性III期KRYSTAL-10（n=461）对比化疗未改善PFS（7.5对8.1个月）或OS（21.6对21.7个月），FDA于2026-09-01撤销了该结直肠癌加速批准适应症。耐药包括KRAS二级突变、G12C扩增、新RAS突变、NRAS/BRAF/MAP2K1改变、MET扩增及组织学转变。
 
-G12D以带负电的天冬氨酸替换甘氨酸，没有可直接利用的半胱氨酸，且switch-II口袋构象与反应性不同；G12V为疏水缬氨酸，同样缺少共价把手。MRTX1133以高亲和非共价方式靶向G12D，zoldonrasib等RAS(ON)抑制剂尝试结合活化复合物；G12V选择性项目仍处早期。Pan-KRAS/Pan-RAS策略、RAS(ON)多突变抑制剂和蛋白降解尝试扩大覆盖，但正常RAS信号的治疗窗成为核心。
+G12D以带负电的天冬氨酸替换甘氨酸，没有可直接利用的半胱氨酸，且switch-II口袋构象与反应性不同；G12V为疏水缬氨酸，同样缺少共价把手。MRTX1133以高亲和非共价方式靶向G12D，zoldonrasib等RAS(ON)抑制剂尝试结合活化复合物；G12V选择性项目仍处I期（如RMC-5127，NCT07349537）。Pan-KRAS/Pan-RAS策略、RAS(ON)多突变抑制剂和蛋白降解尝试扩大覆盖，但正常RAS信号的治疗窗成为核心。
 
-RAS(ON)路线在2026年首次转化为确证性生存获益。三元复合物型多选择性RAS(ON)抑制剂daraxonrasib（RMC-6236）在III期RASolute 302中用于一线治疗后进展的转移性胰腺导管腺癌（PDAC），中位OS 13.2对6.7个月（HR 0.40），中位PFS 7.2对3.6个月，ORR 31.6%对11.2%。FDA于2026-08-26批准daraxonrasib（Rasonque）用于既往至少一线系统治疗、或不适合多药方案的转移性PDAC，审评借助局长国家优先审评券（CNPV）程序显著提速，且未要求伴随诊断。常见不良反应为皮疹、口腔炎、恶心和腹泻，说明“正常RAS治疗窗”在该剂量下可被管理；但一线、辅助及非PDAC的KRAS突变瘤中能否复制，需要后续III期回答。
+RAS(ON)路线在2026年首次转化为确证性生存获益。三元复合物型多选择性RAS(ON)抑制剂daraxonrasib（RMC-6236）在III期RASolute 302中用于一线治疗后进展的转移性胰腺导管腺癌（PDAC），中位OS 13.2对6.7个月（HR 0.40），中位PFS 7.2对3.6个月，ORR 31.6%对11.2%。FDA于2026-08-26批准daraxonrasib（Rasonque）用于既往至少一线系统治疗、或不适合多药方案的转移性PDAC，审评借助局长国家优先审评券（CNPV）程序显著提速，且未要求伴随诊断。常见不良反应为皮疹、口腔炎、恶心和腹泻，说明“正常RAS治疗窗”在该剂量下可被管理；2026-11欧盟委员会亦批准其用于既往至少一线系统治疗的转移性胰腺癌，不论是否检出RAS突变。一线（RASolute 303，NCT07491445）、辅助（RASolute 304，NCT07252232）及非PDAC的KRAS突变瘤中能否复制，仍需后续III期回答。
 
-G12C类内部也出现代际分化。Divarasib在III期Krascendo 1（n=338，经治KRAS G12C NSCLC）中与sotorasib或adagrasib头对头比较，中位PFS 9.8对5.7个月、中位OS 17.7对12.0个月（进展风险降低42%，死亡风险降低44%），ORR 58.4%对32.3%，2026-07-01公布顶线、ESMO 2026发表全文，尚待监管申报；olomorasib的一线III期SUNRAY-01首个随机数据预计在2027年上半年。RAS(ON)方向，G12C(ON)共价三元复合物抑制剂elironrasib于2025-07获突破性疗法认定，在既往KRAS G12C(OFF)抑制剂治疗后的NSCLC中确认ORR 42%（2025-10数据）；G12D选择性zoldonrasib于2026-01-08获突破性疗法认定，用于经PD-(L)1和铂类治疗的KRAS G12D NSCLC，I期推荐剂量下ORR 61%（n=18）。相反，非共价G12D抑制剂MRTX1133因药代动力学“高度变异且不理想”，BMS已于2025年在I期后终止其研究。
+G12C类内部也出现代际分化。Divarasib在III期Krascendo 1（n=338，经治KRAS G12C NSCLC）中与sotorasib或adagrasib头对头比较，中位PFS 9.8对5.7个月、中位OS 17.7对12.0个月（进展风险降低42%，死亡风险降低44%），ORR 58.4%对32.3%，2026-07-01公布顶线、ESMO 2026发表全文；截至2026-12-23未检索到FDA受理公告，Roche在2026-09投资者材料中把美欧获批列为2027年里程碑。其一线III期Krascendo 2（NCT06793215，联合帕博利珠单抗对帕博利珠单抗+化疗）正在入组；olomorasib的一线III期SUNRAY-01首个随机数据预计在2027年上半年。RAS(ON)方向，G12C(ON)共价三元复合物抑制剂elironrasib于2025-07获突破性疗法认定，在既往KRAS G12C(OFF)抑制剂治疗后的NSCLC中确认ORR 42%（2025-10数据）；G12D选择性zoldonrasib于2026-01-08获突破性疗法认定，用于经PD-(L)1和铂类治疗的KRAS G12D NSCLC，I期推荐剂量下ORR 61%（n=18），并已直接进入一线III期：RASolve 308（NCT07777822，联合帕博利珠单抗+化疗，NSCLC）、RASolute 305（NCT07621718，联合化疗，PDAC）、RASolute 309（NCT07805954，联合daraxonrasib对吉西他滨+白蛋白结合型紫杉醇，PDAC）均在入组，RASonate 312（NCT07989293，联合西妥昔单抗+化疗，CRC）尚未开始入组。相反，非共价G12D抑制剂MRTX1133因药代动力学“高度变异且不理想”，BMS已于2025年在I期后终止其研究。
 
 SHP2和SOS1抑制剂从上游降低RAS核苷酸交换，可增加GDP态G12C比例并延缓反馈；它们也可能与EGFR、MEK或免疫治疗组合。联合不是越多越好：皮疹、腹泻、骨髓抑制和肝毒性可能重叠，且KRAS等位基因、共突变*STK11*/*KEAP1*/*TP53*和组织背景影响获益。
 
@@ -77,17 +77,17 @@ SHP2和SOS1抑制剂从上游降低RAS核苷酸交换，可增加GDP态G12C比�
 | --- | --- | --- | --- | --- | --- |
 | G12C | Sotorasib | GDP态S-IIP共价 | NSCLC/CRC组合 | 已批准 | 反馈与多类二级耐药 |
 | G12C | Adagrasib | GDP态S-IIP共价 | NSCLC（CRC组合2026-09撤销） | 已批准（NSCLC） | 胃肠、肝和QT风险；KRYSTAL-10阴性 |
-| G12C | Divarasib | GDP态共价 | NSCLC/实体瘤 | III期Krascendo 1阳性（2026，优于sotorasib/adagrasib）；待申报 | 开放标签设计；一线数据待证 |
-| G12C | Olomorasib | GDP态共价 | NSCLC | III期SUNRAY-01（随机数据预计2027上半年） | 前线组合治疗窗 |
-| G12C RAS(ON) | Elironrasib/RMC-6291 | 活性态G12C三元复合物共价 | NSCLC（含G12C(OFF)经治） | I/Ib期；2025-07获BTD | 耐药后活性待随机验证 |
+| G12C | Divarasib | GDP态共价 | NSCLC/实体瘤 | III期Krascendo 1阳性（2026，优于sotorasib/adagrasib），未见FDA受理公告；一线III期Krascendo 2入组中 | 开放标签设计；一线数据待证 |
+| G12C | Olomorasib | GDP态共价 | NSCLC | III期SUNRAY-01（一线转移性，随机数据预计2027上半年）、SUNRAY-02（切除后/不可切除，NCT06890598） | 前线组合治疗窗 |
+| G12C RAS(ON) | Elironrasib/RMC-6291 | 活性态G12C三元复合物共价 | NSCLC（含G12C(OFF)经治） | I/II期（NCT06128551）；2025-07获BTD | 耐药后活性待随机验证 |
 | G12D | MRTX1133 | 非共价选择性 | 胰腺/结直肠等 | 已终止（2025，PK不理想） | 临床暴露和反馈 |
-| G12D RAS(ON) | Zoldonrasib/RMC-9805 | 活性复合物抑制 | NSCLC/胰腺等 | I期；2026-01获BTD（经治G12D NSCLC） | 成熟疗效待证 |
-| 多RAS突变 | Daraxonrasib/RMC-6236 | RAS(ON)多选择 | 胰腺/NSCLC | FDA批准（2026-08，经治转移性PDAC）；其他适应症III期 | 皮疹/口腔炎；一线与其他癌种待证 |
-| G12V | 多项选择性项目 | 非共价/RAS(ON) | 胰腺/结直肠 | 临床前/I期 | 缺少共价把手 |
-| SOS1 | BI-1701963等 | 阻断GEF–KRAS | KRAS突变实体瘤 | I期 | 单药活性与冗余 |
-| SHP2 | TNO155/RMC-4630等 | 变构抑制 | RTK/RAS驱动肿瘤 | I/II期 | 毒性和旁路 |
+| G12D RAS(ON) | Zoldonrasib/RMC-9805 | 活性复合物抑制 | NSCLC/胰腺/结直肠 | III期（一线NSCLC：RASolve 308；一线PDAC：RASolute 305/309）；2026-01获BTD（经治G12D NSCLC） | 尚无随机数据 |
+| 多RAS突变 | Daraxonrasib/RMC-6236 | RAS(ON)多选择 | 胰腺/NSCLC | FDA批准（2026-08，经治转移性PDAC）；欧盟批准（2026-11）；其他适应症III期 | 皮疹/口腔炎；一线与其他癌种待证 |
+| G12V | RMC-5127、ASP5834等 | RAS(ON)/选择性抑制 | 胰腺/结直肠 | I期 | 缺少共价把手 |
+| SOS1 | BI-1701963等 | 阻断GEF–KRAS | KRAS突变实体瘤 | I期；NCT04111458已停止入组，三项联合试验终止 | 单药活性与冗余 |
+| SHP2 | TNO155/RMC-4630等 | 变构抑制 | RTK/RAS驱动肿瘤 | I/II期多已终止（TNO155两项）或完成（RMC-4630） | 毒性和旁路 |
 
-表6-3中G12C、G12D和RAS(ON)项目已于2026.Q4按公司披露和注册信息复核；G12V、SOS1和SHP2行沿用2025.Q2公开信息 [待核实]。
+表6-3各行已于2026-12-23按ClinicalTrials.gov登记状态复核；SOS1与SHP2路线明显收缩，单药与联合试验均有终止。
 
 EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶、细胞周期和凋亡网络。
 
@@ -101,7 +101,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 
 ### 表6-1：已上市靶向小分子全景
 
-**四十七个代表性已上市靶向小分子（含2025—2026年新批准，截至2026.Q4）**
+**五十二个代表性已上市靶向小分子（含2025—2026年新批准，截至2026-12-23）**
 
 | 靶点 | 药物 | 类型/代际 | 机制 | 代表适应症 | 关键耐药 | 上市公司 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | ALK | Alectinib | 二代 | 选择性ALK | ALK+ NSCLC | G1202R等 | Roche |
 | ALK | Brigatinib | 二代 | ALK多突变覆盖 | ALK+ NSCLC | 复合突变 | Takeda |
 | ALK/ROS1 | Lorlatinib | 三代大环 | 脑穿透ALK/ROS1 | ALK+ NSCLC | 复合ALK突变 | Pfizer |
-| ALK | Neladalkib | ALK选择性/TRK节省 | 脑穿透ALK抑制，设计覆盖G1202R及复合突变 | ALK TKI经治ALK+ NSCLC（2026-11加速） | 数据积累中 | Nuvalent（GSK） |
+| ALK | Neladalkib | ALK选择性/TRK节省 | 脑穿透ALK抑制，设计覆盖G1202R及复合突变 | ALK+ NSCLC：alectinib为唯一既往ALK TKI后，或≥2种ALK TKI及含铂化疗后（2026-11加速） | 数据积累中 | Nuvalent（GSK） |
 | ROS1 | Entrectinib | 多靶点 | ROS1/TRK/ALK | ROS1 NSCLC/NTRK肿瘤 | 溶剂前沿突变 | Roche |
 | ROS1 | Repotrectinib | 下一代大环 | ROS1/TRK | ROS1 NSCLC/NTRK肿瘤 | 复合突变 | BMS |
 | ROS1 | Taletrectinib | 下一代ROS1/TRK | ROS1抑制、CNS活性 | ROS1+ NSCLC（2025-06） | 长期耐药谱待积累 | Nuvation Bio |
@@ -130,6 +130,7 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | BRAF | Dabrafenib | Type I | BRAF V600 | 黑色素瘤/NSCLC等 | MAPK再激活 | Novartis |
 | BRAF | Encorafenib | Type I | BRAF V600 | 黑色素瘤/BRAF V600E mCRC（一线组合2026-02转传统批准） | EGFR反馈 | Pfizer |
 | MEK1/2 | Trametinib | 变构 | MEK1/2抑制 | BRAF V600组合 | MAPK旁路 | Novartis |
+| MEK1/2 | Mirdametinib | 变构 | MEK1/2抑制 | NF1相关丛状神经纤维瘤（2025-02） | 数据积累中 | SpringWorks（Merck KGaA） |
 | KRAS G12C | Sotorasib | 共价 | GDP态S-IIP | NSCLC/CRC组合 | 靶内/旁路 | Amgen |
 | KRAS G12C | Adagrasib | 共价 | GDP态S-IIP | NSCLC（CRC组合适应症2026-09撤销） | 靶内/旁路 | BMS |
 | RAS(ON) | Daraxonrasib | 三元复合物多选择 | 阻断活化RAS与效应器结合 | 经治转移性PDAC（2026-08） | 数据积累中 | Revolution Medicines |
@@ -149,11 +150,12 @@ EGFR和KRAS是代表案例，临床靶向治疗还覆盖融合激酶、代谢酶
 | ClpP/DRD2 | Dordaviprone | imipridone类 | ClpP激活+DRD2拮抗 | H3 K27M弥漫性中线胶质瘤（2025-08加速） | 数据积累中 | Jazz |
 | FLT3 | Gilteritinib | Type I | FLT3 ITD/TKD | 复发/难治AML | RAS/MAPK、F691L | Astellas |
 | BCR-ABL | Imatinib | Type II | 非活性构象 | CML/GIST | T315I等 | Novartis |
-| KIT | Bezuclastinib | 选择性KIT抑制剂 | 覆盖KIT活化环（外显子17/18）突变，与覆盖ATP结合口袋突变的sunitinib互补 | 伊马替尼经治晚期GIST（联合sunitinib，2026-11） | 数据积累中 | Cogent Biosciences |
+| KIT | Bezuclastinib | 选择性KIT抑制剂 | 覆盖KIT活化环（外显子17/18）突变，与覆盖ATP结合口袋突变的sunitinib互补 | 伊马替尼经治晚期GIST（联合sunitinib，2026-11；肝毒性黑框警告） | 数据积累中 | Cogent Biosciences |
 | BCR-ABL | Asciminib | 变构STAMP | 肉豆蔻酰口袋 | CML | ABL变构位点/复合突变 | Novartis |
 | HIF-2α | Belzutifan | 首创HIF-2α抑制剂 | 阻断HIF-2α转录活性 | VHL相关肿瘤；晚期ccRCC；联合pembrolizumab辅助（2026-06）；联合lenvatinib（2026-09） | 数据积累中 | Merck |
 | BTK | Zanubrutinib | 共价 | C481结合 | CLL/MCL/WM等 | C481/PLCG2 | BeOne（原BeiGene） |
 | BTK | Pirtobrutinib | 非共价 | 可逆BTK | R/R CLL/SLL（2025-12转传统批准）、初治CLL/SLL（2026-10）、MCL | BTK非C481突变 | Eli Lilly |
+| BTK | Tirabrutinib | 共价 | C481结合，入脑活性 | 含大剂量甲氨蝶呤方案后复发/难治PCNSL（2026-12-03加速） | 数据积累中 | Deciphera（Ono） |
 | BCL-2 | Sonrotoclax | 下一代BH3模拟物 | 选择性BCL-2抑制 | ≥2线含BTKi后R/R MCL（2026-05加速） | 数据积累中 | BeOne |
 
 全景表中的CDK4/6路径已改变HR阳性乳腺癌自然史，但三种药物不是按“代际”排列。
@@ -179,11 +181,13 @@ Palbociclib、ribociclib和abemaciclib是三种药，不是“一、二、三代
 | Abemaciclib后线 | 连续 | MONARCH 2 | OS改善 | 腹泻、VTE | CBC/LFT |
 | Abemaciclib早期 | 连续2年 | monarchE | iDFS/DRFS改善；OS随访 | 腹泻、VTE | 风险分层与依从性 |
 | Palbociclib HR+/HER2+维持 | 3周用/1周停+抗HER2+内分泌 | PATINA | PFS 44.3对29.1个月（HR 0.76）；OS未在批准公告中报告 | 中性粒细胞减少（3级55.9%） | CBC |
-| Abemaciclib+imlunestrant | 连续+口服SERD | EMBER-3 | ESR1m亚组PFS 11.1对5.5个月（对imlunestrant单药，HR 0.53）；OS未成熟 | 腹泻、中性粒细胞减少 | ESR1检测/CBC/LFT |
+| Abemaciclib+imlunestrant | 连续+口服SERD | EMBER-3 | ESR1m亚组PFS 11.1对5.5个月（对imlunestrant单药，HR 0.53）；SABCS 2026更新全人群10.9对5.5个月（HR 0.59），联合组OS仍未成熟 | 腹泻、中性粒细胞减少 | ESR1检测/CBC/LFT |
 
 内分泌耐药中最常见的可测机制之一是*ESR1*配体结合域突变，它使雌激素受体在低雌激素环境下保持活性，削弱芳香化酶抑制剂（AI）的效果。2025—2026年FDA围绕这一节点批准了三种逻辑不同的药物：口服选择性雌激素受体降解剂（SERD）imlunestrant（2025-09-25单药，EMBER-3 ESR1突变人群PFS 5.5对3.8个月，HR 0.62；2026-09-18联合abemaciclib）；ER PROTAC vepdegestrant（2026-05-01，VERITAC-2 ESR1突变人群PFS 5.0对2.1个月，HR 0.57，见[第07章](07-protac-deg.md)）；以及以ctDNA监测为前提的camizestrant（2026-09-04加速批准）。三者的伴随诊断均为血浆Guardant360 CDx。
 
 SERENA-6在一线AI+CDK4/6抑制剂治疗期间定期检测ctDNA，出现*ESR1*突变而影像尚未进展时，即把AI换为camizestrant并保留CDK4/6抑制剂，中位PFS 16.0对9.2个月（HR 0.44）。这是FDA首次批准以ctDNA耐药突变而非影像进展触发换药的方案；ODAC曾于2026年4月以6:3投票反对，FDA随后延期审评补充ctDNA分析，最终给予加速批准，反映监管对“提前换药”能否转化为总生存和生活质量获益仍有保留。PIK3CA野生型人群则由静脉PI3K/mTOR抑制剂gedatolisib（Revtorpyk，2026-07-14）补位，VIKTORIA-1野生型队列中gedatolisib+氟维司群PFS 7.4对2.0个月；giredestrant联合依维莫司（evERA）已于2026-11-16获FDA批准（Wilserdly，较PDUFA目标日2026-12-18提前约4周），ESR1突变人群中位PFS 10.0对5.5个月（HR 0.38），伴随诊断为FoundationOne Liquid CDx。2026-11-23，giredestrant又凭lidERA（n=4170）获批中高复发风险I–III期ER+/HER2−早期乳腺癌辅助单药（不要求ESR1突变），侵袭性复发或死亡风险降低30%，成为首个同时覆盖早期与晚期乳腺癌的口服SERD。
+
+SABCS 2026进一步界定了口服SERD的适用边界。一线未经分子筛选的III期SERENA-4（n=1371）中，camizestrant+哌柏西利对阿那曲唑+哌柏西利中位PFS 30.9对27.6个月（HR 0.90，95% CI 0.79–1.03，P=0.123），未达主要终点，尽管治疗后新发*ESR1*突变仅3%对40%；EMBER-3最终OS分析中，ESR1突变人群imlunestrant对标准内分泌治疗为34.4对23.2个月（HR 0.65），但名义P=0.0093未跨过预设界值0.0000054。两者合并提示：SERD的获益集中在已出现*ESR1*突变的耐药阶段，“预防突变出现”尚未转化为一线PFS获益。PI3K/AKT方向，中国III期AFFIRM-205（n=261，PIK3CA/AKT1/PTEN改变）中AKT抑制剂afuresertib+氟维司群对安慰剂+氟维司群中位PFS 7.6对2.0个月（HR 0.33），OS待成熟，对照未含其他通路抑制剂；PTEN缺失mHSPC的CAPItello-281更新分析OS为57.4对46.5个月（HR 0.82，描述性）。
 
 细胞周期药让癌细胞停止增殖，BH3模拟物则把存活依赖直接转化为线粒体凋亡。
 
@@ -196,6 +200,8 @@ CLL细胞高度依赖BCL-2，venetoclax可造成快速深度杀伤，也带来�
 耐药包括*BCL2* G101V降低药物结合、MCL-1/BCL-xL上调、线粒体代谢重编程和克隆演化。BH3 profiling可功能性测量细胞对不同抗凋亡蛋白的依赖，但常规临床标准化仍有限。MCL-1直接抑制曾受心脏安全窗挑战，替代策略包括CDK9抑制降低短寿命MCL-1转录或通过组合改变依赖。
 
 BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合进入一线：acalabrutinib+venetoclax基于III期AMPLIFY于2026-02-19获FDA批准用于无del(17p)/*TP53*突变的初治CLL/SLL，对照为FCR或BR化学免疫治疗，36个月PFS 76.5%对66.5%。其二，下一代BCL-2抑制剂sonrotoclax（BeOne，Beqalzi）于2026-05-13获加速批准，用于至少两线（含BTK抑制剂）治疗后的复发/难治套细胞淋巴瘤，单臂BGB-11417-201研究（n=103）ORR 52%，确证试验为CELESTIAL-RRMCL。Sonrotoclax相对venetoclax在效力、TLS风险和耐药突变覆盖上的差异化，仍需随机研究证明。
+
+ASH 2026为固定疗程和BTK/BCL-2组合补充了长期数据。AMPLIFY 5年OS率为90.9%（acalabrutinib+venetoclax）对80.7%（FCR/BR），HR 0.47；III期BRUIN CLL-322（NCT04965493）全体经治人群中，pirtobrutinib联合venetoclax+利妥昔单抗（PVR）对VR的24个月PFS率为86.9%对71.8%（HR 0.547），ASH 2026的探索性亚组分析显示仅经一线治疗者获益方向一致（HR 0.466，名义P值）；sonrotoclax+zanubrutinib在初治CLL/SLL的I/Ib期320 mg队列（n=86）第48周外周血uMRD4率87%（ITT）、3年PFS 100%，对照venetoclax+acalabrutinib的III期（NCT07277231）已启动。急性髓系白血病中，sonrotoclax+阿扎胞苷CR/CRi 71%，但≥3级感染达56%，仍为Ib/II期数据。
 
 > **图示：线粒体凋亡与BCL-2家族**
 > 促凋亡激活以绿色箭头表示，抗凋亡抑制以红色终止符表示。Venetoclax解除BCL-2对BH3蛋白的扣留。
@@ -237,7 +243,7 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | cobas EGFR Mutation Test v2 | 组织/血浆PCR | EGFR | Osimertinib等 | NSCLC | 血浆阴性反射组织 |
 | therascreen KRAS RGQ PCR | 组织PCR | KRAS G12C/特定标签 | Adagrasib/Sotorasib组合依标签 | NSCLC/CRC | 具体版本和标签配对 |
 | VENTANA ALK D5F3 | 组织IHC | ALK | Alectinib等 | NSCLC | 融合蛋白代理 |
-| FoundationOne CDx | 组织NGS | 多基因 | 多种靶向药 | 多癌种 | 每个药有独立CDx声明 |
+| FoundationOne CDx | 组织NGS | 多基因 | 多种靶向药（2026-12新增taletrectinib、repotrectinib的ROS1声明） | 多癌种 | 每个药有独立CDx声明 |
 | FoundationOne Liquid CDx | 血浆NGS | 多基因 | 多种靶向药 | 多癌种 | 低肿瘤分数假阴性 |
 | Guardant360 CDx | 血浆NGS | EGFR/KRAS/ESR1等 | Imlunestrant、vepdegestrant、camizestrant等 | NSCLC/乳腺癌等 | 版本与适应症绑定；SERENA-6用于治疗中监测 |
 | Oncomine Dx Target Test | 组织DNA/RNA NGS | RET/BRAF/EGFR/HER2等 | Selpercatinib、zongertinib、sevabertinib等 | NSCLC/甲状腺等 | 融合需RNA质量 |
@@ -249,9 +255,9 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 
 > **临床/研究亮点：** **组织学转化说明“基因仍在，疾病已变”。**部分EGFR突变肺腺癌在osimertinib后转为小细胞肺癌，原始EGFR突变可能仍可检测，但EGFR蛋白依赖下降、RB1/TP53背景和神经内分泌程序主导。只看ctDNA会漏掉治疗决策最重要的形态变化。
 
-## 06.7 2025下半年—2026年关键进展（截至2026-12-03）
+## 06.7 2025下半年—2026年关键进展（截至2026-12-23）
 
-本节汇总2025-07-01至2026-12-03期间与本章相关的FDA批准和关键监管事件。日期为FDA决定日；“加速”指加速批准，“传统”指常规批准，单臂研究的长期获益仍以确证试验为准。表中同时纳入影响标准治疗的关键III期读出、突破性疗法认定和适应症撤销；CDK2/CDK4选择性抑制剂、突变选择性PI3Kα等早期管线本轮未逐项复核，未列入本表。
+本节汇总2025-07-01至2026-12-23期间与本章相关的FDA批准和关键监管事件。日期为FDA决定日；“加速”指加速批准，“传统”指常规批准，单臂研究的长期获益仍以确证试验为准。表中同时纳入影响标准治疗的关键III期读出、突破性疗法认定和适应症撤销；CDK2/CDK4选择性抑制剂、突变选择性PI3Kα等早期管线本轮未逐项复核，未列入本表；其中CDK4选择性抑制剂BGB-43395已启动对照现有CDK4/6抑制剂的一线III期KANDELA-302（NCT07492641）。
 
 ### 表6-7：2025下半年—2026年靶向小分子关键事件
 
@@ -262,7 +268,7 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | 2025-07-02 | Sunvozertinib（Zegfrovy）用于铂后EGFR exon20ins NSCLC | 新分子/加速 | WU-KONG1B ORR 46%；Oncomine Dx Express Test为CDx |
 | 2025-08-06 | Dordaviprone（Modeyso）用于H3 K27M弥漫性中线胶质瘤 | 新分子/加速 | 50例汇总ORR 22%；确证试验ACTION |
 | 2025-08-08 | Zongertinib（Hernexeos）用于经治HER2 TKD突变非鳞NSCLC | 新分子/加速 | Beamion LUNG-1 ORR 75%（n=71）；ADC经治队列44% |
-| 2025-09-07 | FLAURA2最终OS公布（WCLC 2025） | 关键III期数据 | Osimertinib+化疗OS 47.5对37.6个月（HR 0.77） |
+| 2025-09-07 | FLAURA2最终OS公布（WCLC 2025） | 关键III期数据 | Osimertinib+化疗OS 47.5对37.6个月（HR 0.77）；ESMO Asia 2026更新5年OS率41.0%对26.9% |
 | 2025-09-25 | Imlunestrant（Inluriyo）用于ESR1m ER+/HER2−晚期乳腺癌 | 新分子/传统 | EMBER-3 PFS 5.5对3.8个月（HR 0.62） |
 | 2025-10-24 | Revumenib扩展至R/R NPM1突变AML | 适应症扩展 | AUGMENT-101 CR+CRh 23.1%；见[第14章](14-emerging-routes.md) |
 | 2025-11-13 | Ziftomenib（Komzifti）用于R/R NPM1突变AML | 新分子 | CR+CRh 21.4%；分化综合征黑框警告 |
@@ -271,7 +277,7 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | 2026-01-08 | Zoldonrasib获突破性疗法认定（经治KRAS G12D NSCLC） | BTD | I期推荐剂量ORR 61%（n=18） |
 | 2026-02-19 | Acalabrutinib+venetoclax用于初治CLL/SLL | 适应症扩展 | AMPLIFY；首个全口服固定疗程一线方案 |
 | 2026-02-24 | Encorafenib+西妥昔单抗+化疗用于BRAF V600E mCRC | 加速转传统 | BREAKWATER（mFOLFOX6组）OS 30.3对15.1个月 |
-| 2026-02-26 | Zongertinib扩展至未经系统治疗HER2突变NSCLC | 适应症扩展/加速 | 确证试验Beamion LUNG-2 |
+| 2026-02-26 | Zongertinib扩展至未经系统治疗HER2突变NSCLC | 适应症扩展/加速 | 确证试验Beamion LUNG-2（NCT06151574，已停止入组） |
 | 2026-05-01 | Vepdegestrant（Veppanu）用于ESR1m乳腺癌 | 新分子/首个PROTAC | VERITAC-2 ESR1m PFS 5.0对2.1个月（HR 0.57） |
 | 2026-05-13 | Sonrotoclax（Beqalzi）用于R/R MCL | 新分子/加速 | ORR 52%；确证试验CELESTIAL-RRMCL |
 | 2026-06-12 | Capivasertib+阿比特龙用于PTEN缺失mHSPC | 适应症扩展 | CAPItello-281 rPFS 33.2对25.7个月（HR 0.81）；PTEN IHC伴随诊断 |
@@ -281,10 +287,10 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | 2026-07-14 | Selpercatinib RET融合泛实体瘤转传统批准 | 加速转传统 | LIBRETTO-001非肺/甲状腺队列ORR 47% |
 | 2026-07-14 | Gedatolisib（Revtorpyk）用于PIK3CA野生型HR+/HER2−乳腺癌 | 新分子 | VIKTORIA-1双药PFS 7.4对2.0个月 |
 | 2026-07-22 | Zidesamtinib（Jideytro）用于ROS1 TKI经治NSCLC | 新分子 | ARROS-1 ORR 49%（1种既往TKI）/38%（≥2种）；Nuvalent已被GSK收购 |
-| 2026-08-26 | Daraxonrasib（Rasonque）用于经治转移性PDAC | 新分子/首个RAS(ON)药物 | RASolute 302 OS 13.2对6.7个月（HR 0.40）；CNPV提速 |
+| 2026-08-26 | Daraxonrasib（Rasonque）用于经治转移性PDAC | 新分子/首个RAS(ON)药物 | RASolute 302 OS 13.2对6.7个月（HR 0.40）；CNPV提速；2026-11获欧盟委员会批准 |
 | 2026-09-01 | Adagrasib+西妥昔单抗CRC加速批准适应症撤销 | 撤销 | 确证试验KRYSTAL-10 PFS/OS均未改善 |
 | 2026-09-04 | Camizestrant（Etcamah）+CDK4/6i用于ctDNA检出ESR1m | 新分子/加速 | SERENA-6 PFS 16.0对9.2个月（HR 0.44）；ODAC曾6:3反对 |
-| 2026-09-09 | Sevabertinib扩展至未经系统治疗HER2突变NSCLC | 适应症扩展/加速 | 确证试验SOHO-02 |
+| 2026-09-09 | Sevabertinib扩展至未经系统治疗HER2突变NSCLC | 适应症扩展/加速 | SOHO-01初治队列（n=73）ORR 75%、中位PFS 13.5个月（2026-12发表于NEJM）；确证试验SOHO-02（NCT06452277） |
 | 2026-09-18 | Imlunestrant+abemaciclib用于ESR1m乳腺癌 | 适应症扩展 | EMBER-3 ESR1m亚组PFS 11.1对5.5个月 |
 | 2026-09-23 | Lirafugratinib（Lyrfigtu）用于经治FGFR2融合/重排胆管癌 | 新分子 | REFOCUS（FGFRi初治）ORR 46%，中位DOR 11.8个月 |
 | 2026-09-24 | Belzutifan+lenvatinib用于PD-(L)1经治晚期ccRCC | 适应症扩展 | LITESPARK-011对卡博替尼PFS 14.6对10.6个月（HR 0.74） |
@@ -293,8 +299,15 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 | 2026-11-16 | Giredestrant（Wilserdly）+依维莫司用于ESR1m ER+/HER2−晚期乳腺癌 | 新分子 | evERA（n=373）ESR1m人群PFS 10.0对5.5个月（HR 0.38）；较PDUFA目标日（2026-12-18）提前约4周；FoundationOne Liquid CDx |
 | 2026-11-17 | Neladalkib（Nelkarmi）用于ALK+ NSCLC：alectinib为唯一既往ALK TKI后进展，或≥2种ALK TKI及含铂化疗后 | 新分子/加速 | ALKOVE-1 ORR 49%（alectinib后，n=67）/32%（≥2种TKI+化疗）；一线III期ALKAZAR（对alectinib）进行中 |
 | 2026-11-23 | Giredestrant单药用于中高复发风险I–III期ER+/HER2−早期乳腺癌辅助 | 适应症扩展 | lidERA（n=4170）：侵袭性复发或死亡风险降低30%；优先审评；不要求ESR1突变 |
-| 2026-11-24 | Bezuclastinib（Ekitna）+sunitinib用于伊马替尼经治晚期GIST | 新分子 | PEAK（n=413）PFS 16.5对9.2个月（HR 0.50）；ORR 46%对26%；早于PDUFA目标日（2026-11-30） |
-| 2026-12-18（PDUFA） | Tirabrutinib用于复发/难治原发中枢神经系统淋巴瘤（PCNSL）NDA审评中（加速批准路径） | 待决定 | II期PROSPECT（NCT04947319）；截至2026-12-03尚无FDA决定 |
+| 2026-11-24 | Bezuclastinib（Ekitna）+sunitinib用于伊马替尼经治晚期GIST | 新分子 | PEAK（n=413）PFS 16.5对9.2个月（HR 0.50）；ORR 46%对26%；肝毒性黑框警告；早于PDUFA目标日（2026-11-30） |
+| 2026-11-30 | Savolitinib（Orpathys）+osimertinib NDA获FDA优先审评：osimertinib进展后MET过表达/扩增EGFRm NSCLC（报道日） | 监管受理 | III期SAFFRON（NCT05261399）对含铂化疗：PFS 7.6对5.4个月（HR 0.55），OS 17.8对12.9个月（HR 0.68）；预计2027年第二季度决定 |
+| 2026-11-30 | Zidesamtinib sNDA获FDA受理：扩展至含TKI初治的全部ROS1+晚期NSCLC（报道日） | 监管受理 | ARROS-1 TKI初治队列ORR 94%（n=94）；PDUFA 2027-07-23 |
+| 2026-12-03 | Tirabrutinib（Velexbru）用于既往≥1线（含大剂量甲氨蝶呤方案）后复发/难治PCNSL | 新分子/加速 | PROSPECT A部分（NCT04947319，n=47）ORR 68%（95% CI 53–81），中位DOR 9.3个月；480 mg每日一次空腹；首个专门获批用于PCNSL的药物；确证III期IGNITE（NCT07104032，对利妥昔单抗+替莫唑胺） |
+| 2026-12-08 | Bezuclastinib非晚期系统性肥大细胞增多症NDA：FDA要求附带ETASU的REMS（报道日） | 审评延期预期 | 因潜在严重肝损伤风险；公司预计原PDUFA日期（2026-12-30）将延后；依据II期SUMMIT（NCT05186753） |
+| 2026-12-11 | SABCS 2026：camizestrant一线III期SERENA-4未达PFS终点；EMBER-3最终OS数值获益但未达统计学显著 | 关键III期数据 | SERENA-4 PFS 30.9对27.6个月（HR 0.90，P=0.123）；EMBER-3 ESR1m人群OS 34.4对23.2个月（HR 0.65，名义P=0.0093） |
+| 2026-12-13 | ASH 2026全体大会：ivosidenib+强化疗用于初诊IDH1突变AML（HOVON150/AMLSG29-18） | 关键III期数据 | EFS中位未达到对10.8个月（HR 0.32），OS HR 0.49，3年OS率76.8%对56.8%；同步发表于NEJM；该适应症尚未获批 |
+| 2026-12-13 | ASH 2026全体大会：zanubrutinib+利妥昔单抗用于不适合移植的初治MCL（MANGROVE） | 关键III期数据/审评中 | 对BR：PFS中位未达到对39.2个月（HR 0.57），OS HR 0.71（期中未达显著）；sNDA已于2026-11获优先审评，PDUFA日期未披露 |
+| 2026-12 | ASH 2026：pirtobrutinib+venetoclax+利妥昔单抗用于既往一线治疗后的CLL/SLL（BRUIN CLL-322亚组） | III期探索性亚组 | 对VR：24个月PFS率86.8%对70.0%（n=135/143，HR 0.466，名义P=0.0014）；OS未成熟；全体人群此前已报告HR 0.547 |
 
 > **临床/研究亮点：** **RASolute 302让“不可成药”RAS获得总生存证据。**Daraxonrasib在二线转移性胰腺癌把中位OS从6.7个月延长到13.2个月（HR 0.40），并在无需伴随诊断的情况下获批，因为PDAC绝大多数由RAS突变驱动。它的意义不只是又一个KRAS药，而是证明直接抑制活化态RAS可在最难治的RAS驱动肿瘤中带来随机生存获益。
 
@@ -302,11 +315,11 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 
 **KRAS从“首个可成药”进入“类内竞争与纠错”。**RAS(ON)抑制剂获得首个OS获批，divarasib在头对头III期中同时改善PFS和OS，而adagrasib+cetuximab因确证试验失败被撤销CRC适应症，MRTX1133因药代问题终止。G12C领域的评价标准已从“有没有缓解”转向“与现有G12C抑制剂相比是否更好”，G12D和多RAS抑制剂则由突破性疗法认定加速推进。
 
-**ESR1突变成为内分泌治疗的新分水岭。**同一*ESR1*突变人群在一年内出现口服SERD单药、SERD+CDK4/6抑制剂、PROTAC和ctDNA引导提前换药四种已获批策略，且都依赖血浆ctDNA检测。临床选择将取决于前线治疗史、是否保留CDK4/6抑制剂、*PIK3CA*状态和检测时机，而不是单纯“哪种降解ER更强”。Giredestrant已于2026-11先后获批晚期（联合依维莫司）和早期辅助适应症，口服SERD由此进入可治愈阶段；SERENA-6的总生存数据将决定这一格局是否继续分化。
+**ESR1突变成为内分泌治疗的新分水岭。**同一*ESR1*突变人群在一年多内出现口服SERD单药、SERD+CDK4/6抑制剂、SERD+mTOR抑制剂、PROTAC和ctDNA引导提前换药五种已获批策略，且都依赖血浆ctDNA检测。临床选择将取决于前线治疗史、是否保留CDK4/6抑制剂、*PIK3CA*状态和检测时机，而不是单纯“哪种降解ER更强”。Giredestrant已于2026-11先后获批晚期（联合依维莫司）和早期辅助适应症，口服SERD由此进入可治愈阶段；但SERENA-4显示，未按*ESR1*突变筛选时在一线替换AI并不改善PFS，SERENA-6的总生存数据将决定ctDNA引导换药能否站稳。
 
-**血液肿瘤靶向药向“固定疗程、可替换机制”演进。**Pirtobrutinib从共价BTKi耐药后的补救药进入一线，acalabrutinib+venetoclax提供全口服固定疗程，sonrotoclax与menin抑制剂把BCL-2和表观遗传依赖扩展到套细胞淋巴瘤和NPM1突变AML。共同问题是长期毒性、耐药突变（BTK非C481、BCL2、MEN1）和序贯顺序，需要随机研究和真实世界数据持续回答。
+**血液肿瘤靶向药向“固定疗程、可替换机制”演进。**Tirabrutinib把BTK抑制带入复发/难治PCNSL，pirtobrutinib从共价BTKi耐药后的补救药进入一线，acalabrutinib+venetoclax提供全口服固定疗程，sonrotoclax与menin抑制剂把BCL-2和表观遗传依赖扩展到套细胞淋巴瘤和NPM1突变AML。共同问题是长期毒性、耐药突变（BTK非C481、BCL2、MEN1）和序贯顺序，需要随机研究和真实世界数据持续回答。
 
-**2026-11-13至2026-12-03增补：**本窗口FDA在本章领域批准4项：giredestrant在一周内先后获批ESR1突变晚期（联合依维莫司）与早期辅助（lidERA）适应症，口服SERD首次进入可治愈阶段，并以FoundationOne Liquid CDx形成与Guardant360 CDx并行的ctDNA伴随诊断；neladalkib以单臂ALKOVE-1获加速批准，延续“先后线、再一线”的路径；bezuclastinib+sunitinib以随机III期PEAK成为伊马替尼后GIST的新选择，说明针对KIT二次突变异质性的互补抑制剂组合可转化为随机PFS获益。待决事项包括tirabrutinib R/R PCNSL（PDUFA 2026-12-18）、zipalertinib经治EGFR exon20ins NSCLC（PDUFA 2027-02-27）以及2026-11-09受理的gedatolisib PIK3CA突变人群sNDA（PDUFA 2027-06-25）。ASH 2026（2026-12-12至15）摘要中menin抑制剂集中于一线联合和移植后维持，均为摘要级单臂数据，以会议报告为准。
+**2026-11-13至2026-12-23增补：**本窗口FDA在本章领域批准5项：giredestrant在一周内先后获批ESR1突变晚期（联合依维莫司）与早期辅助（lidERA）适应症，口服SERD首次进入可治愈阶段；neladalkib以单臂ALKOVE-1获加速批准；bezuclastinib+sunitinib凭随机III期PEAK成为伊马替尼后GIST的新选择，但带肝毒性黑框警告，同一风险也使其系统性肥大细胞增多症申请需附REMS、审评预计延期；tirabrutinib以n=47的单臂数据成为首个专门用于PCNSL的获批药物，确证依赖III期IGNITE。SABCS 2026显示口服SERD的获益依赖*ESR1*突变选择，SERENA-4在未筛选的一线人群失败。ASH 2026则由两项全体大会III期主导：ivosidenib联合强化疗改善初诊IDH1突变AML的EFS与OS，zanubrutinib+利妥昔单抗在初治MCL中PFS优于BR。FLT3方向证据不一致：随机II期PrE0905中gilteritinib+强化疗较midostaurin延长EFS（HR 0.63，次要终点），更大的III期HOVON156（n=768）4年OS率59%对60%（HR 1.02），未显示OS获益。Menin抑制剂enzomenib在复发/难治KMT2A重排急性白血病II期队列（n=56）CR/CRh 55%，Sumitomo计划在美日申报。待决事项包括savolitinib+osimertinib（2027年第二季度）、zipalertinib经治EGFR exon20ins NSCLC（PDUFA 2027-02-27；联合化疗一线NDA已于2026-11完成提交）、gedatolisib PIK3CA突变人群sNDA（PDUFA 2027-06-25）、zidesamtinib扩展至TKI初治人群（PDUFA 2027-07-23）、zanubrutinib+利妥昔单抗初治MCL（日期未披露）以及divarasib的首次申报。
 
 ## 主要参考来源
 
@@ -364,8 +377,35 @@ BCL-2赛道在2026年出现两类变化。其一，固定疗程全口服组合�
 - Targeted Oncology. FDA Accepts NDA for Zipalertinib in EGFR Exon 20-Mutant Lung Cancer. 2026. [News](https://www.targetedonc.com/view/fda-accepts-nda-for-zipalertinib-in-egfr-exon-20-mutant-lung-cancer)
 - OncLive. Gedatolisib sNDA Accepted by FDA for PIK3CA-Mutated HR+/HER2– Advanced Breast Cancer. 2026. [News](https://www.onclive.com/view/gedatolisib-snda-accepted-by-fda-for-pik3ca-mutated-hr-her2-advanced-breast-cancer)
 - OncoDaily. Talha Badar: Menin Inhibitors at ASH 2026 Across AML Treatment. 2026. [News](https://oncodaily.com/science/talha-badar-aml-636217)
+- U.S. FDA. FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma)
+- OncLive. NCCN Guidelines Add Tirabrutinib as Category 2A Option for Relapsed/Refractory PCNSL. 2026. [News](https://www.onclive.com/view/nccn-guidelines-add-tirabrutinib-as-category-2a-option-for-relapsed-refractory-pcnsl)
+- OncLive. FDA Will Require REMS for Bezuclastinib in Nonadvanced Systemic Mastocytosis; PDUFA Date Is Expected to Be Extended. 2026. [News](https://www.onclive.com/view/fda-will-require-rems-for-bezuclastinib-in-nonadvanced-systemic-mastocytosis)
+- OncLive. FDA Grants Priority Review to Savolitinib Plus Osimertinib for MET-Driven, EGFR-Mutated NSCLC. 2026. [News](https://www.onclive.com/view/fda-grants-priority-review-to-savolitinib-plus-osimertinib-for-met-driven-egfr-mutated-nsclc)
+- OncLive. Osimertinib Plus Chemotherapy Sustains OS Benefit at 5 Years in EGFR-Mutated Advanced NSCLC. 2026. [News](https://www.onclive.com/view/osimertinib-plus-chemotherapy-sustains-os-benefit-at-5-years-in-egfr-mutated-advanced-nsclc)
+- CancerNetwork. Sevabertinib Shows Durable First-Line Activity in HER2-Mutant NSCLC. 2026. [News](https://www.cancernetwork.com/view/sevabertinib-shows-durable-first-line-activity-in-her2-mutant-nsclc)
+- OncLive. Accepted sNDA Aims to Expand FDA Approval of Zidesamtinib in Advanced ROS1-Positive NSCLC. 2026. [News](https://www.onclive.com/view/accepted-snda-aims-to-expand-fda-approval-of-zidesamtinib-in-advanced-ros1-positive-nsclc)
+- OncLive. NDA Submission Is Completed for Zipalertinib Plus Chemotherapy in Frontline EGFR Exon 20 Insertion–Positive NSCLC. 2026. [News](https://www.onclive.com/view/nda-submission-completed-for-zipalertinib-plus-chemotherapy-in-frontline-egfr-exon-20-insertion)
+- OncLive. Daraxonrasib Gains EC Approval in Previously Treated Metastatic Pancreatic Cancer. 2026. [News](https://www.onclive.com/view/daraxonrasib-gains-ec-approval-in-previously-treated-metastatic-pancreatic-cancer)
+- Life Science Daily News. Divarasib Approval: When Could Roche’s KRAS Inhibitor Reach Patients?. 2026. [News](https://lifesciencedaily.news/divarasib-approval-krascendo-1-timeline/)
+- OncLive. First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer. 2026. [News](https://www.onclive.com/view/first-line-camizestrant-plus-palbociclib-misses-pfs-end-point-in-er-her2-advanced-breast-cancer)
+- OncLive. Final EMBER-3 Analysis Shows Numerical OS Gain With Imlunestrant in ESR1-Mutated Breast Cancer. 2026. [News](https://www.onclive.com/view/final-ember-3-analysis-shows-numerical-os-gain-with-imlunestrant-in-esr1-mutated-breast-cancer)
+- OncoDaily. AFFIRM-205 Trial: Afuresertib Cuts Progression Risk by 67% in Advanced Breast Cancer. 2026. [News](https://oncodaily.com/breast-oncology/affirm-205-trial)
+- OncLive. Updated CAPItello-281 Data Support OS Advantage With Capivasertib in PTEN-Deficient mHSPC. 2026. [News](https://www.onclive.com/view/updated-capitello-281-data-support-os-advantage-with-capivasertib-in-pten-deficient-mhspc)
+- OncLive. BGB-43395 Takes On CDK4/6 Inhibitors Head-to-Head in First-Line HR+/HER2– Metastatic Breast Cancer. 2026. [News](https://www.onclive.com/view/bgb-43395-takes-on-cdk4-6-inhibitors-head-to-head-in-first-line-hr-her2-metastatic-breast-cancer)
+- OncLive. MANGROVE Supports Zanubrutinib/Rituximab as Potential Global Standard in Older Patients With Untreated MCL. 2026. [News](https://www.onclive.com/view/mangrove-supports-zanubrutinib-rituximab-as-potential-global-standard-in-older-untreated-mcl)
+- OncLive. FDA Grants Priority Review to Zanubrutinib Plus Rituximab for Previously Untreated MCL. 2026. [News](https://www.onclive.com/view/fda-grants-priority-review-to-zanubrutinib-plus-rituximab-for-previously-untreated-mcl)
+- OncLive. HOVON150 Data Support Adding Ivosidenib to Intensive Chemo in Newly Diagnosed IDH1-Mutated AML. 2026. [News](https://www.onclive.com/view/hovon150-data-support-adding-ivosidenib-to-intensive-chemo-in-newly-diagnosed-idh1-mutated-aml)
+- OncLive. Pirtobrutinib Plus Venetoclax/Rituximab Improves PFS in Second-Line CLL/SLL. 2026. [News](https://www.onclive.com/view/pirtobrutinib-plus-venetoclax-rituximab-improves-pfs-in-second-line-cll-sll-bruin-cll-322)
+- OncLive. AMPLIFY: Acalabrutinib/Venetoclax Show Sustained OS in Untreated CLL at 5 Years. 2026. [News](https://www.onclive.com/view/amplify-acalabrutinib-venetoclax-sustains-os-5-year-data-show-sustained-os-in-untreated-cll-at-5-years)
+- OncLive. Sonrotoclax Combo Maintains Deep Responses in Treatment-Naive CLL/SLL. 2026. [News](https://www.onclive.com/view/sonrotoclax-plus-zanubrutinib-maintains-deep-durable-responses-in-treatment-naive-cll-sll)
+- ASCO Post. ASH 2026: Gilteritinib Improves Event-Free Survival in Patients With FLT3-Mutated AML. 2026. [News](https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/)
+- Targeted Oncology. ASH 2026: Frontline AML Data on Venetoclax, FLT3, and Sonrotoclax. 2026. [News](https://www.targetedonc.com/view/ash-2026-frontline-aml-venetoclax-gilteritinib-sonrotoclax)
+- ApexOnco. ASH 2026 – Sumitomo makes its menin move. 2026. [News](https://www.apexonco.com/ash-2026-sumitomo-makes-its-menin-move)
+- OncLive. FDA Approves FoundationOne CDx as Companion Diagnostic for Taletrectinib in ROS1+ NSCLC. 2026. [News](https://www.onclive.com/view/fda-approves-foundationone-cdx-as-companion-diagnostic-for-taletrectinib-in-ros1-nsclc)
+- CancerNetwork. FDA Approves FoundationOne CDx for Repotrectinib in ROS1+ Advanced NSCLC. 2026. [News](https://www.cancernetwork.com/view/fda-approves-foundationone-cdx-for-repotrectinib-in-ros1-advanced-nsclc)
+- ClinicalTrials.gov. RASolve 308 (NCT07777822), RASolute 305 (NCT07621718), RASolute 309 (NCT07805954), RASonate 312 (NCT07989293). 2026. [Registry](https://clinicaltrials.gov/study/NCT07777822)
 
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

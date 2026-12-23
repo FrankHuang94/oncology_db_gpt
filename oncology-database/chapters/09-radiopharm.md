@@ -1,6 +1,6 @@
 # 第09章：放射性药物治疗
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -101,11 +101,11 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 
 靶向α治疗（Targeted Alpha Therapy，**TAT**）以高LET和短射程在单细胞尺度沉积能量。相较177Lu，225Ac可能对微小转移、低氧和部分DNA修复完整细胞更有效，也能减少毫米级交叉照射。然而高LET没有“免费午餐”：唾液腺等正常PSMA表达组织只需较少衰变即可受损，口干症是225Ac-PSMA开发中的突出限制。
 
-早期225Ac-PSMA-617病例系列显示深度PSA下降和影像缓解，包括部分177Lu后进展患者，但多为选择性强、样本较小的单中心或回顾性研究。最佳活度、给药间隔、子体剂量学和长期肾脏/骨髓风险尚未由大型随机研究确定。将“高LET”直接翻译成“临床优于β”是不充分的，必须等待头对头或可靠对照证据。
+早期225Ac-PSMA-617病例系列显示深度PSA下降和影像缓解，包括部分177Lu后进展患者，但多为选择性强、样本较小的单中心或回顾性研究。最佳活度、给药间隔、子体剂量学和长期肾脏/骨髓风险尚未由大型随机研究确定；回答这一问题的随机试验已在入组，包括Novartis的PSMAcTION（NCT06780670，II/III期，经治mCRPC）、AcTFirst（NCT06855277，III期，联合ARPI）和AstraZeneca的VECTRA-01（NCT07611110，III期，177Lu-PSMA及紫杉类经治mCRPC，n=670）。将“高LET”直接翻译成“临床优于β”是不充分的，必须等待头对头或可靠对照证据。
 
 225Ac供应来自229Th发生器、质子照射232Th或其他加速器/反应堆路线，全球产量、纯度和废物处理制约试验扩展。半衰期虽利于跨区域运输，但放射化学需在有限时间内完成，医院还需具备热室、质控、剂量校准和废物许可。核素生产不是后台采购问题，而是产品可及性和商业规模的组成部分。
 
-企业通过不同靶点与载体分散风险：Fusion Pharmaceuticals（后被AstraZeneca收购）开发α发射偶联物，RayzeBio被BMS收购后推进SSTR2等项目，Janssen研究225Ac标记hK2抗体，RadioMedix与Orano Med探索212Pb-DOTAMTATE。2026-10-12，BMS宣布RYZ101（225Ac-DOTATATE）III期ACTION-1在既往177Lu标记SSA治疗后进展的SSTR阳性GEP-NET中，于计划期中分析达到BICR评估PFS主要终点（对照为研究者选择的高剂量SSA、依维莫司或舒尼替尼），这是225Ac放射性配体首个公布阳性的III期研究；具体疗效数字尚未公布，OS仍在随访，BMS将与FDA讨论申报路径。抗体循环更久、肿瘤停留高，但骨髓暴露也更长；小分子清除快，却可能出现肾脏或唾液腺摄取。
+企业通过不同靶点与载体分散风险：Fusion Pharmaceuticals（后被AstraZeneca收购）开发α发射偶联物，RayzeBio被BMS收购后推进SSTR2等项目，Janssen研究225Ac标记hK2抗体，RadioMedix与Orano Med探索212Pb-DOTAMTATE。2026-10-12，BMS宣布RYZ101（225Ac-DOTATATE）III期ACTION-1在既往177Lu标记SSA治疗后进展的SSTR阳性GEP-NET中，于计划期中分析达到BICR评估PFS主要终点（对照为研究者选择的高剂量SSA、依维莫司或舒尼替尼），这是225Ac放射性配体首个公布阳性的III期研究；截至2026-12-23未检索到HR或中位PFS等具体疗效数字，OS仍在随访，BMS将与FDA讨论申报路径。抗体循环更久、肿瘤停留高，但骨髓暴露也更长；小分子清除快，却可能出现肾脏或唾液腺摄取。
 
 ### 表9-4：α与β放射性核素治疗临床特性比较
 
@@ -130,64 +130,68 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 
 靶点扩展需满足高肿瘤摄取、低关键器官表达和足够内化/停留。SSTR2在神经内分泌肿瘤已验证；FAP在多种肿瘤基质表达广，但正常修复组织和快速洗脱影响治疗窗；HER2与DLL3可借助抗体或肽，CAIX在肾癌有较高表达。抗体、肽、小分子各有不同循环时间，需与核素半衰期匹配，而非只追逐热门靶点。
 
-读管线表时应区分“放射性配体已进入患者”与“公司宣布平台”。早期项目的剂量递增首先回答器官剂量和推荐活度，ORR只是探索；同一项目换核素后属于新的药理实体。下表以2026-11-12（2026.Q4）公开状态为截点（2026.Q4.1增量复核至2026-12-03未见状态变化），阶段变化快的项目保留审慎措辞。
+读管线表时应区分“放射性配体已进入患者”与“公司宣布平台”。早期项目的剂量递增首先回答器官剂量和推荐活度，ORR只是探索；同一项目换核素后属于新的药理实体。下表各治疗项目的试验状态已于2026-12-23按ClinicalTrials.gov登记信息和公司公告复核，阶段变化快的项目保留审慎措辞。
 
 ### 表9-3：放射性药物临床管线
 
 **二十个代表性治疗放射性药物项目**
 
-| 项目 | 公司 | 核素 | 靶点/载体 | 适应症 | 阶段（2026.Q4） | 关键开发问题 |
+| 项目 | 公司 | 核素 | 靶点/载体 | 适应症 | 阶段（截至2026-12-23） | 关键开发问题 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pluvicto | Novartis | 177Lu | PSMA小分子 | 前列腺癌 | 已批准；2026-07扩展至mHSPC | 治疗排序、容量与早线长期毒性 |
 | Lutathera | Novartis/AAA | 177Lu | SSTR2肽 | GEP-NET | 已批准；2026年出现等效产品 | 更早线、个体剂量学与等效竞争 |
 | PNT2002 | Lantheus（源自POINT，现属Lilly） | 177Lu | PSMA-I&T小分子 | mCRPC | III期SPLASH完成；不申报NDA | OS受交叉混杂、未显示获益 |
 | PNT2003 | Lantheus（源自POINT） | 177Lu | SSTR2（DOTATATE等效） | GEP-NET | ANDA暂定批准（2026-03） | 专利遏制期后上市；与Bexlutry等效竞争 |
-| RYZ101 | RayzeBio/BMS | 225Ac | SSTR2肽 | GEP-NET/SCLC | III期ACTION-1达PFS主要终点（2026-10） | 申报路径；α供应、肾脏与血液毒性 |
-| FPI-2265 | Fusion/AstraZeneca | 225Ac | PSMA-I&T | mCRPC | II/III期（AlphaBreak） | 既往177Lu后活性；读出时间[待核实] |
-| FPI-1434 | Fusion/AZ | 225Ac | IGF-1R抗体 | 实体瘤 | I期/项目状态需复核 | 抗体骨髓暴露 |
-| JNJ-69086420 | Janssen | 225Ac | hK2抗体 | 前列腺癌 | I期 | 剂量递增与长期安全 |
-| AlphaMedix | RadioMedix/Orano Med | 212Pb | SSTR2肽 | 神经内分泌瘤 | II期 | 发生器供应和子体剂量学 |
+| RYZ101 | RayzeBio/BMS | 225Ac | SSTR2肽 | GEP-NET/SCLC | III期ACTION-1（NCT05477576）达PFS主要终点（2026-10）；完整数据未公布 | 申报路径；α供应、肾脏与血液毒性 |
+| AZD2265（原FPI-2265） | AstraZeneca（收购Fusion） | 225Ac | PSMA-I&T | mCRPC | III期VECTRA-01（NCT07611110，入组中，主要完成预计2029-06）；AlphaBreak（NCT06402331）登记为II期，已停止入组 | 既往177Lu后活性；对标准治疗的rPFS与OS；口干症 |
+| FPI-1434 | Fusion/AZ | 225Ac | IGF-1R抗体 | 实体瘤 | I期终止（NCT03746431） | 抗体骨髓暴露 |
+| JNJ-69086420 | Janssen | 225Ac | hK2抗体 | 前列腺癌 | I期，已停止入组（NCT04644770） | 剂量递增与长期安全 |
+| AlphaMedix | RadioMedix/Orano Med | 212Pb | SSTR2肽 | 神经内分泌瘤 | II期，已停止入组（ALPHAMEDIX02，NCT05153772） | 发生器供应和子体剂量学 |
 | VMT01 | Perspective Therapeutics | 212Pb | MC1R肽 | 黑色素瘤 | I/II期 | 色素/靶表达选择 |
 | VMT-α-NET | Perspective | 212Pb | SSTR2 | 神经内分泌瘤 | I/II期 | 与177Lu序贯 |
-| TLX591 | Telix | 177Lu | PSMA抗体 | 前列腺癌 | III期开发 | 抗体循环与骨髓剂量 |
-| TLX250 | Telix | 177Lu | CAIX抗体 | 肾细胞癌 | II期 | 诊疗配对；89Zr诊断剂TLX250-CDx于2025-08获CRL（CMC） |
-| 177Lu-FAP-2286 | Clovis/Novartis资产 | 177Lu | FAP肽 | 实体瘤 | I/II期 | 肿瘤停留与正常修复组织 |
+| TLX591 | Telix | 177Lu | PSMA抗体 | 前列腺癌 | III期ProstACT Global（NCT06520345，入组中） | 抗体循环与骨髓剂量 |
+| TLX250 | Telix | 177Lu | CAIX抗体 | 肾细胞癌 | III期LUTEON（NCT07197580，入组中；第一部分为剂量确定） | 诊疗配对；89Zr诊断剂TLX250-Px（Zircaix）2025-08获CRL，2026-12已重新提交BLA |
+| 177Lu-FAP-2286 | Novartis（源自Clovis） | 177Lu | FAP肽 | 实体瘤 | I/II期LuMIERE，已停止入组（NCT04939610） | 肿瘤停留与正常修复组织 |
 | 225Ac-PSMA-I&T | 学术/多方 | 225Ac | PSMA小分子 | mCRPC | I期 | 推荐活度与口干症 |
-| ITM-11（177Lu-edotreotide） | ITM（Telix拟收购） | 177Lu | SSTR2肽 | GEP-NET | NDA获CRL（2026-08，CMC） | 第三方设施整改与再提交 |
+| ITM-11（177Lu-edotreotide） | ITM（Telix拟收购，待交割） | 177Lu | SSTR2肽 | GEP-NET | NDA获CRL（2026-08，CMC）；已与FDA举行Type A会议，未见再提交公告 | 第三方设施整改与再提交 |
 | 177Lu-PSMA-I&T（zadavotide guraxetan） | Curium | 177Lu | PSMA小分子 | mCRPC | III期ECLIPSE达主要终点 | 6周期方案与申报时间 |
-| OncoACP3 | Philochem/RayzeBio（BMS） | 225Ac（治疗）/68Ga（诊断） | ACP3小分子 | 前列腺癌 | 诊断I期；治疗IND准备（2025） | 新靶点验证 |
-| Iomab-B | Actinium Pharmaceuticals | 131I | CD45抗体 | AML移植前调理 | III期/监管讨论 | 桥接移植与终点解释 |
+| OncoACP3 | Philochem/RayzeBio（BMS） | 225Ac（治疗）/68Ga（诊断） | ACP3小分子 | 前列腺癌 | 诊断I期已完成（NCT06840535）；治疗IND准备（2025） | 新靶点验证 |
+| Iomab-B | Actinium Pharmaceuticals | 131I | CD45抗体 | AML移植前调理 | III期SIERRA已停止入组（NCT02665065）；监管讨论 | 桥接移植与终点解释 |
 | Betalutin | Nordic Nanovector | 177Lu | CD37抗体 | NHL | 项目停止 | 商业与临床开发失败教训 |
 
 > **临床/研究亮点：** **Lutathera展示受体靶向可跨成人与儿科扩展。**2024年FDA基于NETTER-P药代、剂量学和安全数据，并外推NETTER-1成人疗效，将其用于12岁及以上SSTR阳性GEP-NET患者；这也说明儿科放射药批准需要专门器官剂量证据。
 
-## 09.6 2025下半年—2026年关键进展（截至2026-12-03）
+## 09.6 2025下半年—2026年关键进展（截至2026-12-23）
 
-本节补记2025-07-01至2026-12-03期间放射性药物领域的监管决定、关键读出与交易。三条主线清晰可见：PSMA放射性配体前移至激素敏感阶段；177Lu-DOTATATE出现首批等效产品，而多项新申请因CMC或第三方设施问题收到CRL；行业整合从大型药企“买平台”转向核药公司之间“买同位素产能与全链条”。日期以FDA文件、公司公告或会议报道为准。
+本节补记2025-07-01至2026-12-23期间放射性药物领域的监管决定、关键读出与交易。三条主线清晰可见：PSMA放射性配体前移至激素敏感阶段；177Lu-DOTATATE出现首批等效产品，而多项新申请因CMC或第三方设施问题收到CRL；行业整合从大型药企“买平台”转向核药公司之间“买同位素产能与全链条”。日期以FDA文件、公司公告或会议报道为准。
 
 ### 表9-5：2025下半年—2026年放射性药物关键事件
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
-| 2025-08 | Telix 89Zr-girentuximab（TLX250-CDx，Zircaix）获CRL | FDA CRL | 主要涉及临床与商业工艺可比性及两家第三方生产商Form 483；2025-12 Type A会议后准备再提交 |
+| 2025-08 | Telix 89Zr-girentuximab（TLX250-CDx，Zircaix）获CRL | FDA CRL | 主要涉及临床与商业工艺可比性及两家第三方生产商Form 483；2025-12 Type A会议后准备再提交，2026-12重新提交（见下） |
 | 2025-11 | FDA受理ITM-11（n.c.a. 177Lu-edotreotide）NDA，PDUFA 2026-08-28 | 监管受理 | COMPETE III期（n=309，G1/G2 GEP-NET）：中位PFS 23.9 vs 14.1个月（对照依维莫司） |
 | 2026-03-02 | Lantheus PNT2003（177Lu-DOTATATE）ANDA获暂定批准 | FDA暂定批准 | 首个获暂定批准的Lutathera放射性等效产品；正式批准受30个月遏制期约束 |
 | 2026-07-31 | Pluvicto联合ARPI获批PSMA阳性mHSPC（标签称mAPMN/S） | FDA批准（适应症扩展） | PSMAddition；较目标日期提前约1个月 |
-| 2026-08-03 | Curium宣布收购Lantheus | 并购 | 每股102.50美元现金+最高12美元CVR，总值最高约80亿美元；预计2027上半年完成 |
+| 2026-08-03 | Curium宣布收购Lantheus | 并购 | 每股102.50美元现金+最高12美元CVR，总值最高约80亿美元；Lantheus股东已于2026-10-14批准；预计2027上半年完成 |
 | 2026-08-07 | ITM-11 NDA获CRL | FDA CRL | 涉及CMC及第三方商业生产设施检查，未提出临床或安全性问题；ITM计划再提交 |
 | 2026-09-14 | Curium Bexlutry（177Lu-DOTATATE）经505(b)(2)获批 | FDA批准 | 首个“放射性配体等效”产品；Novartis对专利判决上诉 |
-| 2026-09 | Telix宣布以16.5亿美元首付收购ITM | 并购 | 约12.5亿美元Telix股票并承担约3.02亿美元净债务；ITM-11相关或有对价最高7亿美元；预计2026年底完成 |
+| 2026-09 | Telix宣布以16.5亿美元首付收购ITM | 并购 | 约12.5亿美元Telix股票并承担约3.02亿美元净债务；ITM-11相关或有对价最高7亿美元；交割以ITM-11再提交NDA或双方认可的审批路径进展为条件 |
 | 2026-10-12 | RYZ101 III期ACTION-1期中分析达PFS主要终点 | 关键读出 | 首个阳性的225Ac放射性配体III期；177Lu-SSA后进展人群；数据待会议公布 |
+| 2026-11 | 64Cu-SAR-bisPSMA获FDA突破性疗法认定：生化复发前列腺癌PSMA PET（报道日2026-11-12） | 监管认定（诊断） | 64Cu约12.7小时半衰期可支持次日延迟显像 |
+| 2026-12-01 | Telix股东大会通过收购ITM的全部决议 | 并购进展 | ITM股东将持有合并后约23.7%股份；ITM已与FDA举行Type A会议，称短期内可重新提交ITM-11；截至2026-12-23未见交割或再提交公告 |
+| 2026-12-16 | Telix向FDA重新提交TLX250-Px（Zircaix，89Zr-girentuximab）BLA | 监管申报 | 回应2025-08 CRL全部事项；关键证据为III期ZIRCON；公司目标2027年获批，尚未公布受理或PDUFA日期 |
+| 2026-12-16 | AKY-2519（Aktis，225Ac标记B7-H3微型蛋白）获FDA快速通道：ARPI、紫杉类和Pluvicto经治mCRPC | 监管认定 | Ib期BActinium-1（NCT07581184）入组中，初步数据预计2027年；非PSMA靶点的“Pluvicto后”路线 |
 
 **PSMA治疗完成“全程覆盖”，但证据重心转向长期安全与序贯。**Pluvicto在VISION（紫杉类后）、PSMAfore（紫杉类前）之后，又凭PSMAddition进入激素敏感阶段。越早使用，暴露于累积辐射的生存时间越长，PSMA PET阳性人群越大，核医学中心容量和核素供应越成为可及性瓶颈。与此同时，同类177Lu-PSMA-I&T出现分化：SPLASH因交叉混杂未能显示OS获益而被放弃申报，ECLIPSE则达到主要终点，说明同靶点放射性配体的注册成败同样取决于对照设计和交叉处理，而不只是配体结构。
 
 **SSTR赛道同时出现“等效化”和“α升级”。**Bexlutry与PNT2003使177Lu-DOTATATE从单一品牌走向等效竞争，价格和供应可靠性将成为医院选择变量；ITM-11则以无载体添加177Lu和随机对照依维莫司的COMPETE数据寻求差异化，却因CMC与第三方设施问题获CRL。RYZ101在177Lu-SSA进展后取得阳性III期，为“β后用α”的序贯提供首个随机证据，但其肾脏、血液学和长期安全性仍待完整数据。
 
-**CMC已成为核药监管的主要失败点，整合因此加速。**TLX250-CDx、ITM-11以及Lantheus诊断剂LNTH-2501（68Ga-edotreotide，2026-06-26公告，早于2026-06-29 PDUFA日期）的CRL均指向工艺可比性或第三方设施，而非临床疗效。短半衰期产品依赖同位素供应、放射性标记和限时配送多个外部环节，任何一个设施的检查缺陷都会阻断批准。Curium–Lantheus与Telix–ITM两笔交易的共同逻辑正是把同位素生产、放射性标记、诊断与治疗产品纳入同一体系；与2023–2024年Lilly、BMS、AstraZeneca和Novartis的“平台收购”相比，2026年的整合更像供应链和制造能力的纵向整合。
+**CMC已成为核药监管的主要失败点，整合因此加速。**TLX250-CDx（现称TLX250-Px）、ITM-11以及Lantheus诊断剂LNTH-2501（68Ga-edotreotide，2026-06-26公告，早于2026-06-29 PDUFA日期）的CRL均指向工艺可比性或第三方设施，而非临床疗效。短半衰期产品依赖同位素供应、放射性标记和限时配送多个外部环节，任何一个设施的检查缺陷都会阻断批准。Curium–Lantheus与Telix–ITM两笔交易的共同逻辑正是把同位素生产、放射性标记、诊断与治疗产品纳入同一体系；与2023–2024年Lilly、BMS、AstraZeneca和Novartis的“平台收购”相比，2026年的整合更像供应链和制造能力的纵向整合。
 
 > **临床/研究亮点：** **Bexlutry标志放射性药物进入“等效竞争”时代。**它与Lutathera活性成分相同，经505(b)(2)途径依靠文献和桥接数据获批，而非重新开展随机III期；但核素来源、放化纯度、比活度和配送时效仍可能造成产品间差异，临床切换时需核对标签剂量、肾保护方案和供应可靠性。
 
-**2026-11-13至2026-12-03增补：**本窗口未检索到放射性药物领域的FDA决定、关键III期读出或新的大型交易，表9-5未新增事件。下一步关注：Telix–ITM交易交割（Telix股东大会日期各来源不一致，目标2026年底前完成）及ITM-11再提交时间；Curium–Lantheus交易（Lantheus 10-Q称预计2027年上半年完成）；RYZ101 ACTION-1完整数据的会议发布；FPI-2265（AlphaBreak）读出时间仍未确认。
+**2026-11-13至2026-12-23增补：**本窗口没有放射性药物的FDA批准或新的III期读出，进展集中在监管再提交与交易推进。Telix在CRL后约16个月重新提交TLX250-Px BLA，说明CMC类缺陷虽不涉及疗效，整改周期仍以年计；ITM-11已完成Type A会议但尚未公告再提交，而Telix–ITM交割正以此为条件，股东批准（2026-12-01）只消除了部分不确定性。Curium–Lantheus已获Lantheus股东批准，仍预计2027年上半年完成。临床开发上，“177Lu之后怎么办”成为主战场：AstraZeneca把FPI-2265更名为AZD2265，并以III期VECTRA-01在177Lu-PSMA经治人群中对比标准治疗；Aktis则以B7-H3换靶点，试图绕开PSMA丢失和口干症。ESMO 2026报告的法国真实世界研究PSMA-REACH中，ARPI和紫杉类经治mCRPC接受Pluvicto的中位OS为13.1个月（n=439，中位随访仅6.8个月），研究者认为与VISION总体一致，可作为评估后续方案的现实参照。下一步关注ACTION-1完整数据及申报路径、ITM-11再提交、TLX250-Px受理与PDUFA日期。
 
 ## 主要参考来源
 
@@ -214,8 +218,18 @@ PSMA-617与PSMA-I&T都包含结合PSMA活性口袋的尿素基团、连接区和
 - Lantheus. Lantheus Receives Complete Response Letter from FDA for LNTH-2501 (Ga 68 edotreotide). 2026. [Press release](https://investor.lantheus.com/node/17071)
 - OncLive. FDA Issues CRL to PET Diagnostic Imaging Kit for Gallium-68 Edotreotide in SSTR+ NETs. 2026. [News](https://www.onclive.com/view/fda-issues-crl-to-pet-diagnostic-imaging-kit-for-gallium-68-edotreotide-in-sstr-nets)
 - Lantheus Holdings. Form 10-Q (quarter ended 2026-06-30): Curium merger expected timing. 2026. [SEC](https://www.sec.gov/Archives/edgar/data/0001521036/000119312526336795/lnth-20260630.htm)
+- Telix Pharmaceuticals. Telix Files TLX250-Px (Zircaix) BLA with U.S. FDA. 2026. [Press release](https://telixpharma.com/news-views/telix-files-tlx250-px-zircaix-bla-with-u-s-fda/)
+- Telix Pharmaceuticals. General Meeting: Chair and CEO addresses (ITM acquisition). 2026. [ASX](https://announcements.asx.com.au/asxpdf/20261201/pdf/0779rxwvfwr8c3.pdf)
+- Telix Pharmaceuticals. Results of General Meeting. 2026. [ASX](https://announcements.asx.com.au/asxpdf/20261201/pdf/077b1snd230d9r.pdf)
+- Lantheus Holdings. Form 8-K: stockholder approval of Curium merger. 2026. [SEC](https://www.sec.gov/Archives/edgar/data/0001521036/000119312526421732/d183496d8k.htm)
+- ClinicalTrials.gov. AZD2265 compared with standard of care in PSMA-positive mCRPC (VECTRA-01), NCT07611110. 2026. [Registry](https://clinicaltrials.gov/study/NCT07611110)
+- ClinicalTrials.gov. 177Lu-TLX250 in advanced relapsed or recurrent ccRCC (LUTEON), NCT07197580. 2026. [Registry](https://clinicaltrials.gov/study/NCT07197580)
+- ClinicalTrials.gov. AAA817 versus standard of care in previously treated PSMA-positive mCRPC (PSMAcTION), NCT06780670. 2026. [Registry](https://clinicaltrials.gov/study/NCT06780670)
+- Targeted Oncology. FDA Grants Fast Track Designation to AKY-2519 for mCRPC. 2026. [News](https://www.targetedonc.com/view/aky-2519-fast-track-designation-mcrpc-b7-h3-radioconjugate)
+- OncLive. Lutetium Lu 177 Vipivotide Tetraxetan Shows Real-World Efficacy in mCRPC (PSMA-REACH). 2026. [News](https://www.onclive.com/view/psma-reach-reports-13-1-month-median-os-with-lutetium-lu-177-vipivotide-tetraxetan-in-mcrpc)
+- OncLive. FDA Grants Breakthrough Therapy Designation to 64Cu-SAR-bisPSMA for PSMA PET in Biochemically Recurrent Prostate Cancer. 2026. [News](https://www.onclive.com/view/fda-grants-breakthrough-therapy-designation-to-64cu-sar-bispsma-for-psma-pet-in-biochemically)
 
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

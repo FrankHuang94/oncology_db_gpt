@@ -1,6 +1,6 @@
 # 第02章：肿瘤免疫治疗——免疫检查点抑制剂
 
-> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.1 · 证据截止：2026-12-03。
+> OncoAtlas 癌症治疗前沿知识数据库 · 内容版本：2026.Q4.2 · 证据截止：2026-12-23。
 
 ## 学习目标
 
@@ -34,7 +34,7 @@ LAG-3与MHC-II及FGL1等配体相关，常与PD-1共同标记慢性刺激下的�
 
 ## 02.2 已批准免疫检查点抑制剂全览
 
-截至2026年第四季度（证据截止2026-12-03），PD-1/PD-L1与CTLA-4药物已经覆盖数十个适应症，并持续向围手术期、早期治愈和器官保留场景扩展；但“同靶点”不等于标签可互换。抗体亚型、Fc设计、剂量、联合伙伴和证据包不同；同一药物也可能在某癌种要求PD-L1阈值，在另一癌种不要求。下表将美国FDA状态和其他主要监管机构状态分开，避免把中国或欧盟批准误写成FDA批准。具体用药必须以最新版标签为准。2025-09获批的皮下帕博利珠单抗（Keytruda Qlex）与此前的Tecentriq Hybreza、Opdivo Qvantig一样属于新剂型，表中并入原分子行。
+截至2026年第四季度（证据截止2026-12-23），PD-1/PD-L1与CTLA-4药物已经覆盖数十个适应症，并持续向围手术期、早期治愈和器官保留场景扩展；但“同靶点”不等于标签可互换。抗体亚型、Fc设计、剂量、联合伙伴和证据包不同；同一药物也可能在某癌种要求PD-L1阈值，在另一癌种不要求。下表将美国FDA状态和其他主要监管机构状态分开，避免把中国或欧盟批准误写成FDA批准。具体用药必须以最新版标签为准。2025-09获批的皮下帕博利珠单抗（Keytruda Qlex）与此前的Tecentriq Hybreza、Opdivo Qvantig一样属于新剂型，表中并入原分子行。
 
 ### 表2-1：主要已批准ICI药物全览
 
@@ -190,12 +190,14 @@ ICI加ADC把靶向递送的细胞毒性与免疫解除抑制连接。恩诺单�
 
 ### 表2-6：新兴检查点靶点与临床管线
 
-**十二个新兴免疫检查点或共刺激靶点的代表项目**
+**十四个新兴免疫检查点或共刺激靶点的代表项目**
 
 | 靶点 | 代表药物 | 公司 | 组合 | 阶段（截至2026.Q4） | 关键问题 |
 | --- | --- | --- | --- | --- | --- |
 | LAG-3 | Relatlimab | BMS | Nivolumab | 已批准（晚期黑色素瘤）；辅助RELATIVITY-098未达RFS主要终点（2025-02） | 预测标志物与最优序贯 |
 | LAG-3 | Fianlimab | Regeneron | Cemiplimab | 一线黑色素瘤III期PFS未达统计学显著（2026-05）；对比Opdualag研究进行中 | 第二个LAG-3能否差异化 |
+| LAG-3（可溶性融合蛋白，激活MHC-II+抗原呈递细胞） | Eftilagimod alfa | Immutep | Pembrolizumab±化疗 | NSCLC III期TACTI-004因无效提前终止（注册库2026-12更新）；HNSCC单臂TACTI-003队列B mOS 17.6月 | 单臂信号未能在随机研究复现 |
+| CTLA-4（Fc增强） | Botensilimab | Agenus | Balstilimab | MSS结直肠癌III期BATTMAN已终止（2026-07，n=21，申办方停止资助）；新辅助III期ROBBIN（NCT07958080）尚未入组 | 缺乏随机证据；开发重心移至早期MSS结肠癌 |
 | TIGIT | Domvanalimab | Arcus/Gilead | Zimberelimab | STAR-221（2025-12）与STAR-121（2026-04）均因无效终止 | 多项阴性试验后的患者选择 |
 | TIGIT | Belrestotug | GSK/iTeos | Dostarlimab | 已终止开发（2025-05，GALAXIES Lung-201 PFS未达标） | Fc功能与CD226轴 |
 | TIGIT | Tiragolumab/Vibostolimab | Roche/Merck | Atezolizumab/Pembrolizumab | 均已终止：Merck 2024-12（KEYVIBE-003/007达无效标准）；Roche 2025年移出管线 | TIGIT赛道整体未获验证 |
@@ -207,17 +209,17 @@ ICI加ADC把靶向递送的细胞毒性与免疫解除抑制连接。恩诺单�
 | OX40 | 多项目 | 多家公司 | PD-1阻断 | 早期/重评 | 激动时序与受体占有 |
 | CD73/A2A | Oleclumab/Quemliclustat | AZ/Arcus | ICI/化疗 | II/III期 | 腺苷通路冗余 |
 
-> **使用边界：** LAG-3、TIGIT与4-1BB各行已按2024–2026年公司公告和专业媒体报道更新；其余各行沿用2025.Q2状态，使用前请回到公司公告与ClinicalTrials.gov复核。
+> **使用边界：** LAG-3、TIGIT、CTLA-4与4-1BB各行已按2024–2026年公司公告和专业媒体报道更新；其余各行沿用2025.Q2状态，使用前请回到公司公告与ClinicalTrials.gov复核。
 
 > **临床/研究亮点：** **EV-302体现“机制合理+随机验证”。**Enfortumab vedotin递送MMAE造成快速肿瘤杀伤，帕博利珠单抗解除PD-1抑制；随机研究相对铂类化疗的显著生存改善使组合成为实践改变，而不仅是早期缓解率信号。联合后仍须区分ADC皮疹/神经病与免疫性皮炎或神经毒性。
 
-## 02.7 2025下半年—2026年关键进展（截至2026-12-03）
+## 02.7 2025下半年—2026年关键进展（截至2026-12-23）
 
-2025年7月至2026年11月，本次检索未见新的PD-1/PD-L1单抗分子在FDA首次获批，变化主要发生在三个方向：一是成熟ICI向围手术期、早期治愈与器官保留场景前移；二是皮下制剂与新适应症同步获批；三是加速批准经确证后转换或收窄。与此同时，TIGIT等“第二检查点”项目在III期大面积受挫。下表按FDA决定日期列出本章相关事件；联合ADC或双抗的方案另见[第4章](04-adc.md)和[第5章](05-bispecific.md)。
+2025年7月至2026年12月，本次检索未见新的PD-1/PD-L1单抗分子在FDA首次获批，变化主要发生在三个方向：一是成熟ICI向围手术期、早期治愈与器官保留场景前移；二是皮下制剂与新适应症同步获批；三是加速批准经确证后转换或收窄。与此同时，TIGIT等“第二检查点”项目在III期大面积受挫。下表按FDA决定日期列出本章相关事件；联合ADC或双抗的方案另见[第4章](04-adc.md)和[第5章](05-bispecific.md)。
 
 ### 表2-7：2025下半年—2026年ICI关键事件
 
-**二十一项FDA决定与管线事件；数值来自FDA公告、公司新闻稿或专业媒体报道，以最新标签为准**
+**二十六项监管决定与管线事件；数值来自FDA公告、公司新闻稿或专业媒体报道，以最新标签为准**
 
 | 日期 | 事件 | 类型 | 意义/备注 |
 | --- | --- | --- | --- |
@@ -239,21 +241,26 @@ ICI加ADC把靶向递送的细胞毒性与免疫解除抑制连接。恩诺单�
 | 2026-08-25 | 替雷利珠单抗+zanidatamab+化疗用于HER2阳性胃/GEJ/食管腺癌一线 | 适应症扩展 | HERIZON-GEA-01；HER2双表位抗体部分见第5章 |
 | 2026-10-08 | 阿替利珠单抗（静脉及皮下Hybreza）+氟尿嘧啶类/奥沙利铂用于III期dMMR结肠癌辅助 | 适应症扩展 | ATOMIC：3年DFS 86.3% vs 76.2%（HR约0.50） |
 | 2026-10-16 | 帕博利珠单抗TMB-H实体瘤加速批准转常规，阈值限定≥13 mut/Mb | 转换/标签收窄 | 合并ORR 36%；10至<13 mut/Mb人群疗效未获确证 |
-| 2026-10-19 | 多塔利单抗用于初治II–III期dMMR/MSI-H局部晚期直肠癌 | 加速批准 | AZUR-1（n=154）单臂、不接受放化疗和手术；缓解数值各报道不一，以标签为准 |
+| 2026-10-19 | 多塔利单抗用于初治II–III期dMMR/MSI-H局部晚期直肠癌 | 加速批准 | AZUR-1（NCT05723562，n=154）单臂；持续12个月cCR率：独立中心评审47%（116例可评估），研究者评估68%（144例）；ORR 79% |
 | 2026-11-13 | 度伐利尤单抗+EV新辅助、膀胱切除后度伐利尤单抗单药辅助，用于不适合或拒绝顺铂的MIBC | 适应症扩展 | VOLGA（NCT04960709，随机开放，对照为单纯根治性膀胱切除）：EFS HR 0.51（中位未达到 vs 12.1月），OS HR 0.58；≥3级不良事件71.1% vs 50.2%；优先审评，较PDUFA日期提前约6周 |
 | 2026-11-15 | Summit公告FDA就ivonescimab+化疗（EGFR-TKI治疗后EGFR突变NSCLC）发出完全回应函（CRL） | 监管（CRL） | PDUFA日期为2026-11-14，据Fierce报道CRL落款2026-11-13；FDA认为HARMONi的OS未达统计学显著时有效性未确立，PFS获益不足以支持批准；并指出约93%的PFS事件来自中国入组；PD-1×VEGF双抗见第5章 |
+| 2026-11-30 | 全球III期HARMONi-3鳞癌队列：ivonescimab+化疗的PFS优于帕博利珠单抗+化疗 | III期顶线 | n=603，HR 0.70，中位延长4.0月；OS仅为有利趋势；若被证实将直接挑战KEYNOTE-407建立的标准，见第5章 |
+| 2026-12-03 | FDA受理帕博利珠单抗（静脉/皮下）单药用于dMMR晚期/复发子宫内膜癌一线的sBLA | 监管受理 | KEYNOTE-C93：对比含铂双药化疗，mPFS 38.2 vs 8.4月（HR 0.57），OS HR 0.77未达显著；PDUFA 2027-07-18 |
+| 2026-12-10 | CHMP支持帕博利珠单抗+化疗±放疗用于高复发风险dMMR子宫内膜癌术后辅助 | EMA积极意见 | 待欧盟委员会决定 |
+| 2026-12-14至16 | ESMO免疫肿瘤学大会：efti+帕博利珠单抗一线PD-L1阴性HNSCC（TACTI-003队列B）最终结果 | II期数据（单臂） | n=33：mOS 17.6月、确认ORR 32.3%、≥3级治疗相关不良事件15.2%；与KEYNOTE-048的比较属历史对照 |
+| 2026-12-22 | FDA受理个体化mRNA疫苗intismeran autogene联合帕博利珠单抗辅助治疗黑色素瘤的BLA并授予优先审评 | 监管受理 | INTerpath-001 RFS HR 0.58；PDUFA 2027-06-28，见[第11章](11-neoantigen.md) |
 
 最显著的变化是ICI从“晚期挽救”进入“可切除/可治愈”场景。MIBC中，EV+帕博利珠单抗先在不适合顺铂人群（KEYNOTE-905）、再在适合顺铂人群（KEYNOTE-B15）改写以膀胱切除和铂类为核心的标准；胃/GEJ癌MATTERHORN、皮肤鳞癌C-POST、非肌层浸润性膀胱癌（Non-Muscle-Invasive Bladder Cancer，**NMIBC**）POTOMAC分别把PD-(L)1加入围手术期化疗、术后放疗后辅助和BCG灌注。这些研究多以无事件生存（Event-Free Survival，**EFS**）或无病生存（Disease-Free Survival，**DFS**）为主要终点，OS成熟度不一，解读时需区分“延迟复发”与“提高治愈率”。
 
-dMMR/MSI-H正从晚期泛癌种标志物变成早期治疗分层工具。ATOMIC在III期dMMR结肠癌中把阿替利珠单抗加入辅助化疗；AZUR-1则以多塔利单抗单药替代放化疗和手术，以持续临床完全缓解（clinical Complete Response，**cCR**）获得加速批准，把“器官保留”变成监管终点，也要求长期随访确认局部再生长可被挽救性手术控制。IMvigor011则以膀胱切除后循环肿瘤DNA（ctDNA）分子残留病选择MIBC辅助阿替利珠单抗人群，并同步批准Signatera伴随诊断，把液体活检变成ICI辅助治疗的入组门槛。另一方面，TMB-H常规批准把阈值从10提高至≥13 mut/Mb，说明确证性证据不仅能让加速批准“转正”，也能修正生物标志物切点。
+dMMR/MSI-H正从晚期泛癌种标志物变成早期治疗分层工具。ATOMIC在III期dMMR结肠癌中把阿替利珠单抗加入辅助化疗；AZUR-1则以多塔利单抗单药替代放化疗和手术，以持续临床完全缓解（clinical Complete Response，**cCR**）获得加速批准，把“器官保留”变成监管终点。FDA公告显示，独立中心评审的12个月持续cCR率为47%，研究者评估为68%，另有38例已获中心评审cCR但随访未满12个月；中位随访26.3个月时，达到cCR或接近cCR者未见疾病进展。这一终点也要求长期随访确认局部再生长可被挽救性手术控制。IMvigor011则以膀胱切除后循环肿瘤DNA（ctDNA）分子残留病选择MIBC辅助阿替利珠单抗人群，并同步批准Signatera伴随诊断，把液体活检变成ICI辅助治疗的入组门槛。另一方面，TMB-H常规批准把阈值从10提高至≥13 mut/Mb，说明确证性证据不仅能让加速批准“转正”，也能修正生物标志物切点。
 
 给药形式上，Keytruda Qlex获批后，2025-11以来帕博利珠单抗的新适应症均同时覆盖静脉与皮下产品；阿替利珠单抗的IMforte和ATOMIC批准也覆盖皮下Tecentriq Hybreza。皮下制剂正在成为PD-(L)1生命周期管理的默认配置，其价值主要在椅旁时间和医疗资源，而非疗效差异。
 
-新检查点方面，TIGIT成为反面教材：Merck于2024-12因KEYVIBE-003/007达到OS无效标准终止vibostolimab（同时停止LAG-3抗体favezelimab），GSK/iTeos于2025-05终止belrestotug，Roche在2025年将tiragolumab移出管线（SKYSCRAPER-01最终OS、-03、-06等均未达标），Arcus/Gilead的STAR-221与STAR-121分别于2025-12和2026-04因无效终止——主要TIGIT项目均未在III期证明获益。LAG-3方面，Opdualag辅助研究RELATIVITY-098未达RFS主要终点，Regeneron的fianlimab+cemiplimab一线黑色素瘤III期亦未达PFS统计学显著（2026-05），Opdualag仍是唯一获FDA批准的LAG-3方案。研发资源正向PD-(L)1×VEGF双抗和ICI+ADC组合集中——但前者首个美国申请（ivonescimab，EGFR突变NSCLC）已收到FDA完全回应函（Complete Response Letter，**CRL**；Summit于2026-11-15公告），理由是HARMONi总生存未达统计学显著，见[第5章](05-bispecific.md)。
+新检查点方面，TIGIT成为反面教材：Merck于2024-12因KEYVIBE-003/007达到OS无效标准终止vibostolimab（同时停止LAG-3抗体favezelimab），GSK/iTeos于2025-05终止belrestotug，Roche在2025年将tiragolumab移出管线（SKYSCRAPER-01最终OS、-03、-06等均未达标），Arcus/Gilead的STAR-221与STAR-121分别于2025-12和2026-04因无效终止——主要TIGIT项目均未在III期证明获益。LAG-3方面，Opdualag辅助研究RELATIVITY-098未达RFS主要终点，Regeneron的fianlimab+cemiplimab一线黑色素瘤III期亦未达PFS统计学显著（2026-05），Opdualag仍是唯一获FDA批准的LAG-3方案；另一条LAG-3路线、作为抗原呈递细胞激动剂的eftilagimod alfa，其NSCLC III期TACTI-004也因无效提前终止（NCT06726265，441例）。研发资源正向PD-(L)1×VEGF双抗和ICI+ADC组合集中——但前者首个美国申请（ivonescimab，EGFR突变NSCLC）已收到FDA完全回应函（Complete Response Letter，**CRL**；Summit于2026-11-15公告），理由是HARMONi总生存未达统计学显著；两周后全球HARMONi-3鳞癌队列报告PFS阳性，但OS尚未成熟，见[第5章](05-bispecific.md)。
 
-**2026-11-13至2026-12-03增补：**窗口期内本章最重要的两项FDA决定相隔仅两天。度伐利尤单抗+EV依据随机III期VOLGA获批用于不适合或拒绝顺铂的MIBC围手术期，使该人群在帕博利珠单抗+EV（KEYNOTE-905）之外有了第二套“PD-(L)1+EV”方案；VOLGA同时给出EFS HR 0.51与OS HR 0.58，但≥3级不良事件比例明显升高（71.1% vs 50.2%），选择时需权衡体能与毒性。2026-11-15，Summit公告FDA以HARMONi总生存未达统计学显著为由拒绝批准ivonescimab（CRL），并对以中国为主的入组构成提出质疑，表明PD-(L)1×VEGF双抗在美国获批的门槛是总生存而非仅PFS。下一观察点为ESMO免疫肿瘤大会（2026-12-14至16）以及ivonescimab对比帕博利珠单抗的全球III期HARMONi-3（鳞状队列PFS分析据报道预计2026年内）。
+**2026-11-13至2026-12-23增补：**窗口期内本章涉及的FDA新批准只有一项：度伐利尤单抗+EV依据随机III期VOLGA获批用于不适合或拒绝顺铂的MIBC围手术期（2026-11-13），使该人群在帕博利珠单抗+EV（KEYNOTE-905）之外有了第二套“PD-(L)1+EV”方案；VOLGA的EFS HR为0.51、OS HR为0.58，但≥3级不良事件比例明显升高（71.1% vs 50.2%）。竞争层面的信号更值得关注：FDA以HARMONi总生存未达统计学显著为由拒绝批准ivonescimab（CRL，2026-11-15公告），而2026-11-30公布的全球HARMONi-3鳞癌队列显示ivonescimab+化疗的PFS优于帕博利珠单抗+化疗（HR 0.70），这是帕博利珠单抗联合化疗的一线标准首次在多区域双盲III期中被PD-1×VEGF双抗在PFS上超越；在OS成熟和完整数据发表之前，不应据此改变标准治疗。申报方面，帕博利珠单抗单药用于dMMR子宫内膜癌一线（PDUFA 2027-07-18）以及联合intismeran autogene用于黑色素瘤辅助（PDUFA 2027-06-28）均已获FDA受理，CHMP支持其用于高危dMMR子宫内膜癌术后辅助。新检查点继续受挫：efti在ESMO免疫肿瘤学大会公布的单臂生存数据较好，但同一药物的III期TACTI-004已因无效终止；botensilimab的BATTMAN在申办方停止资助后终止，开发转向早期MSS结肠癌的新辅助研究。
 
-> **临床/研究亮点：** **AZUR-1把“免疫治疗替代手术”写进标签。**在初治II–III期dMMR/MSI-H局部晚期直肠癌中，多塔利单抗单药（500 mg每3周，共9周期）且不接受放化疗和手术，即以持续临床完全缓解获得FDA加速批准。其意义在于器官保留和生活质量，但也要求规范的内镜/MRI监测与挽救性手术通路；不同报道的缓解数值不一致，应以FDA标签为准。
+> **临床/研究亮点：** **AZUR-1把“免疫治疗替代手术”写进标签。**在初治II–III期dMMR/MSI-H局部晚期直肠癌中，多塔利单抗单药（500 mg每3周，共9周期）且不接受放化疗和手术，即以持续临床完全缓解获得FDA加速批准。其意义在于器官保留和生活质量，但也要求规范的内镜/MRI监测与挽救性手术通路；FDA公告同时列出两套口径（独立中心评审12个月持续cCR率47%、研究者评估68%），引用时必须注明评估者。
 
 ## 主要参考来源
 
@@ -311,8 +318,16 @@ dMMR/MSI-H正从晚期泛癌种标志物变成早期治疗分层工具。ATOMIC�
 - The ASCO Post. FDA Approves Durvalumab With Enfortumab Vedotin-ejfv for Muscle-Invasive Bladder Cancer. 2026. [ASCO Post](https://ascopost.com/news/november-2026/fda-approves-durvalumab-with-enfortumab-vedotin-ejfv-for-muscle-invasive-bladder-cancer/)
 - Targeted Oncology. FDA Does Not Approve Ivonescimab for EGFR-Mutant NSCLC (HARMONi). 2026. [Targeted Oncology](https://www.targetedonc.com/view/fda-does-not-approve-ivonescimab-for-egfr-mutant-nsclc-harmoni)
 - Fierce Pharma. FDA's complete response letter for Summit's ivonescimab cites China-heavy data beyond survival miss. 2026. [Fierce](https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss)
+- U.S. Food and Drug Administration. FDA grants accelerated approval to dostarlimab for locally advanced rectal cancer. 2026. [FDA](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer)
+- OncLive. Ivonescimab Plus Chemo Meets PFS End Point in First-Line Squamous NSCLC (HARMONi-3). 2026. [OncLive](https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc)
+- CancerNetwork. FDA Accepts sBLAs for Pembrolizumab Formulations in dMMR Advanced Endometrial Cancer (KEYNOTE-C93). 2026. [CancerNetwork](https://www.cancernetwork.com/view/fda-accepts-sblas-for-pembrolizumab-formulations-in-dmmr-advanced-endometrial-cancer)
+- European Medicines Agency. Keytruda: opinion on variation to marketing authorisation (adjuvant dMMR endometrial cancer). 2026. [EMA](https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3)
+- CancerNetwork. Efti Plus Pembrolizumab Yields 17.6-Month Median OS in PD-L1–Negative HNSCC (TACTI-003). 2026. [CancerNetwork](https://www.cancernetwork.com/view/efti-plus-pembrolizumab-yields-17-6-month-median-os-in-pd-l1-negative-hnscc)
+- ClinicalTrials.gov. TACTI-004: eftilagimod alfa plus pembrolizumab and chemotherapy in metastatic NSCLC (terminated for futility), NCT06726265. [Registry](https://clinicaltrials.gov/study/NCT06726265)
+- ClinicalTrials.gov. BATTMAN: botensilimab plus balstilimab in MSS colorectal cancer (terminated), NCT07152821. [Registry](https://clinicaltrials.gov/study/NCT07152821)
+- Agenus. Agenus Reports Second Quarter 2026 Results and Advances Phase 3 ROBBIN Trial of BOT+BAL in Neoadjuvant MSS Colon Cancer. 2026. [Press release](https://www.biospace.com/press-releases/agenus-reports-second-quarter-2026-results-and-advances-phase-3-robbin-trial-of-bot-bal-in-neoadjuvant-mss-colon-cancer)
 
 
 ---
 
-内容版本：2026.Q4.1（证据截止2026-12-03）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。
+内容版本：2026.Q4.2（证据截止2026-12-23）。下次更新建议：2027.Q2，重点复核 FDA 标签、临床阶段和公司交易状态。

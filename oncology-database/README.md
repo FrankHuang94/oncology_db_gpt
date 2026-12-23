@@ -145,6 +145,18 @@ oncology-database/
 
 ## 更新日志
 
+### 2026.Q4.2（证据截止 2026-12-23）
+
+- **增量更新**：补入2026-12-04至2026-12-23的进展，各章“关键进展”小节标题统一为“截至2026-12-23”，并将两次增量合并为“2026-11-13至2026-12-23增补”段落。
+- **FDA决定（第13章）**：新增tirabrutinib加速批准（PCNSL，12-03；上一版误列为待决）、teclistamab单药前移（MajesTEC-9，12-10）、talquetamab联合皮下daratumumab±泊马度胺并单药转常规（MonumenTAL-3，12-10）、anito-cel（Zenddmya）加速批准（12-21，第三个BCMA CAR-T）；新增2027年PDUFA日历与2026年全年回顾。
+- **与FDA官方清单逐项比对后的补录与更正**：补录Tregzi（Orca-T，2026-06-30）、Breyanzi滤泡性淋巴瘤与Tecelra转常规批准，以及2025年Grafapex、Gomekli、Enhertu（HER2低/超低表达）、Tevimbra食管鳞癌、Cabometyx神经内分泌瘤、Imfinzi MIBC、Vitrakvi与Zynyz转常规批准；更正Breyanzi边缘区淋巴瘤（2025-12-04）、Opdivo Qvantig（2024-12-27）、Tecartus转常规（2026-04-01）三处日期；补记tazemetostat撤市。
+- **试验编号更正**：全部试验编号经ClinicalTrials.gov复核，更正ivonescimab、belrestotug、PNT2002、divarasib、FPI-2265、evorpacept六行指向错误试验的编号，补全多数原标`[待核实]`的编号，并更新已终止/完成项目的状态。
+- **黑框警告复核**：药物表“黑框警告”列已与openFDA/DailyMed标签核对，清除全部待核实标记。
+- **临床、交易与支付**：纳入ASH 2026与SABCS 2026数据；intismeran autogene获优先审评（PDUFA 2027-06-28）；HARMONi-3鳞癌队列PFS达标（补录，2026-11-30）；补录AbbVie–荣昌生物、BMS–恒瑞、AstraZeneca–迪哲等交易；2025年Enhertu与Lynparza销售额以公司公告核定；CMS IPAY 2028谈判价格与官方事实表核对并更正比较口径。
+- **章节勘误**：第4章移除误列为TROP-2 ADC的TORL-1-23（靶点为CLDN6）；第1章表1-1原待核实单元格改以cBioPortal数据重算并以†标注口径；第7章核定tacabrutideg III期编号，并记录BMS将dezandrodeg移出管线。
+- **数据表**：FDA批准记录158条，药物90条、管线103条、公司80条、术语189条。
+- **待决事项**：zipalertinib（PDUFA 2027-02-27）、zanzalintinib+atezolizumab（2027-03-03）、camrelizumab+rivoceranib（2027-04-09）、varegacestat（2027-04-28）、mezigdomide（2027-05-13）、sac-TMT（2027-06-15）、intismeran autogene（2027-06-28）；完整清单见第13章表13-9。
+
 ### 2026.Q4.1（证据截止 2026-12-03）
 
 - **增量更新**：在2026.Q4基础上补入2026-11-13至2026-12-03的进展；各章“关键进展（截至2026-12-03）”小节的事件表新增行，并增加“2026-11-13至2026-12-03增补”分析段落，过时表述（PDUFA待决、审评中等）已按实际结果改写。
@@ -165,7 +177,7 @@ oncology-database/
 
 ## 数据口径与责任边界
 
-- 内容版本：2026.Q4.1（证据截止 2026-12-03）；各章“2025下半年—2026年关键进展”小节与数据表同步更新至 2026-12-03。
+- 内容版本：2026.Q4.2（证据截止 2026-12-23）；各章“2025下半年—2026年关键进展”小节与数据表同步更新至 2026-12-23。
 - 药物、临床试验、FDA 批准和公司信息优先参考 FDA、ClinicalTrials.gov、公司公告、NEJM、Nature、Lancet、JCO 等来源。
 - 本项目仅供教育和研究使用，不构成医疗建议、投资建议或监管意见。
 

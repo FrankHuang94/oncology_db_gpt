@@ -2,7 +2,7 @@
 
 本表整理 OncoAtlas 中常用的肿瘤学、药理学、临床试验和监管缩写，便于 GitHub 直接检索。
 
-## 数据表（共 179 条）
+## 数据表（共 189 条）
 
 | 术语 | 定义 |
 | --- | --- |
@@ -185,6 +185,16 @@
 | rPFS | radiographic Progression-Free Survival，影像学无进展生存期 |
 | scFv | Single-Chain Variable Fragment，单链抗体可变区片段 |
 | tLNP | targeted Lipid Nanoparticle，靶向脂质纳米颗粒 |
+| IEC-HS | Immune Effector Cell-Associated Hemophagocytic Lymphohistiocytosis-Like Syndrome，免疫效应细胞相关噬血细胞性淋巴组织细胞增多症样综合征；CAR-T黑框警告涉及的炎症毒性。 |
+| GVHD | Graft-versus-Host Disease，移植物抗宿主病；异基因移植后供者T细胞攻击受者组织所致。 |
+| MCD / MCED | Multi-Cancer (Early) Detection，多癌（早期）检测；一次采血筛查多种癌症信号，首个FDA批准产品为Galleri（2026-12-15）。 |
+| Project Confirm | FDA肿瘤卓越中心公开加速批准“进行中、已验证、已撤回”适应症清单的透明度项目。 |
+| GLOBE模型 | Global Benchmark for Efficient Drug Pricing；CMS于2026-09-30定稿的强制性Medicare Part B支付模型，以国际参考价格重新计算通胀回扣，2027-01-01启动。 |
+| COINS Act | Comprehensive Outbound Investment National Security Act；美国对外投资安全审查法律，2026-10-22的财政部拟议规则拟纳入生物技术。 |
+| MTA协同PRMT5抑制剂 | 优先结合PRMT5–MTA复合物的抑制剂，利用MTAP缺失细胞内MTA蓄积实现肿瘤选择性，如navlimetostat、vopimetostat。 |
+| KAT6抑制剂 | 抑制组蛋白乙酰转移酶KAT6A/B的表观遗传药物，主要在HR+/HER2−乳腺癌开发，如prifetrastat。 |
+| ETASU | Elements to Assure Safe Use，REMS中确保安全使用的强制要素（如处方者认证、监测要求） |
+| uMRD4 | Undetectable Minimal Residual Disease at 10⁻⁴，检测灵敏度10⁻⁴下未检出微小残留病 |
 
 ---
 
