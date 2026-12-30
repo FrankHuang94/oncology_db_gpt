@@ -5,6 +5,7 @@ OncoAtlas 是一个 Markdown 版癌症治疗前沿知识数据库，面向具有
 ## 阅读入口
 
 - [总目录 Index](index.md)
+- [高管速览 PDF（中文，47页，基于2026.Q4.2）](reports/OncoAtlas-executive-overview-zh.pdf)
 - [数据目录](data/README.md)
 - [药物数据库](data/drugs.md)
 - [管线数据库](data/pipelines.md)
