@@ -5,7 +5,7 @@ OncoAtlas 是一个 Markdown 版癌症治疗前沿知识数据库，面向具有
 ## 阅读入口
 
 - [总目录 Index](index.md)
-- [高管速览 PDF（中文，47页，基于2026.Q4.2）](reports/OncoAtlas-executive-overview-zh.pdf)
+- [高管速览 PDF 图解版（中文，66页，基于2026.Q4.2）](reports/OncoAtlas-executive-overview-zh.pdf)
 - [数据目录](data/README.md)
 - [药物数据库](data/drugs.md)
 - [管线数据库](data/pipelines.md)
@@ -156,6 +156,7 @@ oncology-database/
 - **临床、交易与支付**：纳入ASH 2026与SABCS 2026数据；intismeran autogene获优先审评（PDUFA 2027-06-28）；HARMONi-3鳞癌队列PFS达标（补录，2026-11-30）；补录AbbVie–荣昌生物、BMS–恒瑞、AstraZeneca–迪哲等交易；2025年Enhertu与Lynparza销售额以公司公告核定；CMS IPAY 2028谈判价格与官方事实表核对并更正比较口径。
 - **章节勘误**：第4章移除误列为TROP-2 ADC的TORL-1-23（靶点为CLDN6）；第1章表1-1原待核实单元格改以cBioPortal数据重算并以†标注口径；第7章核定tacabrutideg III期编号，并记录BMS将dezandrodeg移出管线。
 - **数据表**：FDA批准记录158条，药物90条、管线103条、公司80条、术语189条。
+- **定价勘误与图解版PDF（2026-12-30）**：第15章更正Medicare谈判年限（小分子满7年、生物药满11年可入选，约第9年和第13年执行谈判价），并补充罕见病条款；高管速览PDF更新为图解版（66页，新增17幅图解，附更正列表）。
 - **待决事项**：zipalertinib（PDUFA 2027-02-27）、zanzalintinib+atezolizumab（2027-03-03）、camrelizumab+rivoceranib（2027-04-09）、varegacestat（2027-04-28）、mezigdomide（2027-05-13）、sac-TMT（2027-06-15）、intismeran autogene（2027-06-28）；完整清单见第13章表13-9。
 
 ### 2026.Q4.1（证据截止 2026-12-03）

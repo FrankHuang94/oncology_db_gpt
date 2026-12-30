@@ -222,7 +222,7 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 
 结果付费曾被用于解决疗效不确定性，但实施需要定义响应时间点、数据归属、患者跨保险流动和退款机制。对于复发风险跨数年的辅助治疗，结果付费更难。双抗和小分子虽然单次价格低，但长期给药可累积更高成本，比较应使用完整疗程而非单瓶价格。
 
-美国《通胀削减法案》（Inflation Reduction Act，**IRA**）让Medicare对部分高支出单源药谈判价格。小分子通常在上市9年后、 biologics在13年后进入谈判窗口，可能影响肿瘤药生命周期策略：公司会更重视早期适应症快速扩张、固定剂量组合、皮下制剂和下一代替代。争议在于是否降低小分子投资回报，尤其是需要长时间扩展适应症的肿瘤药。
+美国《通胀削减法案》（Inflation Reduction Act，**IRA**）让Medicare对部分高支出单源药谈判价格。按现行法律，小分子自FDA首次批准起满7年、生物药满11年即可被选中，谈判价约两年后生效，即大约在第9年和第13年执行。2025年的法律（P.L. 119-21）又规定，药物仅有罕见病适应症的时期不计入该年限；KFF分析认为，这推迟了Keytruda和Opdivo的入选，两药2014年获批时均只有罕见病适应症，2015年起才有非罕见病适应症。上述规则可能影响肿瘤药生命周期策略：公司会更重视早期适应症快速扩张、固定剂量组合、皮下制剂和下一代替代。争议在于是否降低小分子投资回报，尤其是需要长时间扩展适应症的肿瘤药。
 
 截至2026.Q4，首轮（IPAY 2026）10个药物的谈判价格已于2026-01-01生效，其中肿瘤药为Imbruvica；第二轮（IPAY 2027）15个药物的谈判价格于2025年11月下旬公布，CMS估计较上年净支出节省约44%（约120亿美元），其中肿瘤药为Xtandi（30天用量7,004美元，2024年标价13,480美元）、Ibrance（7,871美元，标价15,741美元）、Pomalyst（8,650美元，标价21,744美元）和Calquence（8,600美元，标价14,228美元），将于2027-01-01生效——Astellas已在FY2026指引中计入Xtandi自2027年起的IRA降价与同年美国独占期到期，预计Xtandi收入下降约5%。CMS于2026-01-27公布第三轮（IPAY 2028）15个药物，首次纳入Part B（医院给药）药物（Botox、Cimzia、Entyvio、Orencia）；肿瘤药为Erleada、Kisqali、Lenvima和Verzenio（均为Part D口服药），Keytruda与Opdivo未入选，另有Tradjenta进入首次再谈判。2026-11-23，CMS公布第三轮谈判结果，共13个价格，2028-01-01生效。入选的15个药物加上再谈判的Tradjenta共16个，其中3个最终没有谈判价：Botox依AbbVie诉HHS案的法院命令暂不按入选药物处理（诉讼仍在进行），Xeljanz已有仿制药、Xolair已有生物类似药真实上市而退出。CMS估算，若这些价格在2025年已生效，可净节省约92亿美元（约45%；计入Part D制造商折扣计划后约55亿美元、33%）。四个肿瘤药的30天谈判价为Erleada 7,004美元（2025年Medicare 30天用量总费用14,253美元，−51%；CMS本轮以总费用而非标价作比较基准）、Lenvima 12,985美元（23,878美元，−46%）、Kisqali 8,650美元（15,120美元，−43%）和Verzenio 8,650美元（15,423美元，−44%）；Erleada与上一轮Xtandi谈判价相同、Kisqali与Verzenio彼此相同，同类口服肿瘤药的Medicare价格趋于一致。谈判价也会随后续年度调整甚至失效：CMS数据文件显示Imbruvica由2026年的9,319美元升至2028年的9,893美元，Pomalyst则在2027年适用8,650美元后自2028年起退出入选名单。PD-1/PD-L1等高支出静脉生物药虽暂未入选，但Part B已进入谈判框架，这也是Merck和BMS加速推广皮下剂型和下一代分子的原因之一。
 
@@ -257,7 +257,7 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 | Ibrance | CDK4/6小分子 | IPAY 2027谈判价7,871美元/30天（标价15,741）；2025年销售−6% | 竞争性折扣 | 可及性改善但创新回报争议 |
 | Pomalyst/Calquence | IMiD/BTK小分子 | IPAY 2027谈判价分别为8,650和8,600美元/30天；Pomalyst自2028年起退出入选名单 | 下一代CELMoD/固定疗程组合 | Medicare自付下降 |
 | Erleada/Kisqali/Verzenio/Lenvima | 口服小分子 | IPAY 2028谈判价（2026-11-23公布）：30天7,004/8,650/8,650/12,985美元，较2025年Medicare总费用低43%–51%，2028-01-01生效 | 加速早期适应症与组合 | Medicare自付下降 |
-| PARP抑制剂 | 口服小分子 | 9年窗口争议 | 精准亚组和组合 | 检测与支付绑定 |
+| PARP抑制剂 | 口服小分子 | 小分子年限较短的争议（满7年可入选，约第9年执行谈判价） | 精准亚组和组合 | 检测与支付绑定 |
 | PD-1/PD-L1抗体 | 生物制品 | IPAY 2028起Part B纳入谈判，但Keytruda、Opdivo未入选首批；GLOBE模型自2027年起以国际参考价计算Part B回扣 | 皮下制剂和新组合 | 长期可能降价 |
 | ADC | 生物制品/复杂制剂 | 高价但生物窗口较长 | 多适应症快速扩张 | 支付方要求OS/PFS强证据 |
 | CAR-T | 细胞治疗 | 谈判框架适用复杂 | 结果付费/中心效率 | 总护理成本仍高 |
@@ -420,6 +420,9 @@ CAR-T定价常被视为极端案例。Kymriah美国上市标价约47.5万美元�
 - Centers for Medicare & Medicaid Services. CMS finalizes new mandatory drug payment model (GLOBE). 2026. [Press release](https://www.cms.gov/newsroom/press-releases/cms-finalizes-new-mandatory-drug-payment-model-deliver-lower-drug-prices-beneficiaries-original)
 - DLA Piper. GLOBE finalized: key considerations. 2026. [Analysis](https://www.dlapiper.com/en/insights/publications/2026/12/globe-finalized-key-considerations)
 - Centers for Medicare & Medicaid Services. GUARD Model. 2026. [CMS](https://www.cms.gov/priorities/innovation/innovation-models/guard)
+- U.S. Code. 42 U.S.C. § 1320f-1: Selection of negotiation-eligible drugs as selected drugs. [Law](https://www.law.cornell.edu/uscode/text/42/1320f-1)
+- KFF. FAQs about the Inflation Reduction Act's Medicare Drug Price Negotiation Program. [Analysis](https://www.kff.org/medicare/issue-brief/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/)
+- KFF. People with Medicare will face higher costs for some orphan drugs due to changes in the new tax and budget law. [Analysis](https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/)
 - U.S. Department of the Treasury. Proposed rule to implement the COINS Act. 2026. [Press release](https://home.treasury.gov/news/press-releases/sb0667)
 - BioPharma Dive. 3 numbers showing what's at stake if China biotech deals are stifled. 2026. [News](https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/)
 - BioPharma Dive. This week in charts: the year in biotech M&A and IPOs. 2026. [News](https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/)
